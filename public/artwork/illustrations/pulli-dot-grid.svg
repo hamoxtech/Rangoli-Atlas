@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
 <title>A diamond grid of dots</title>
 <rect width="800" height="800" fill="#2b2420"/>
-<g fill="none" stroke="#f6efe2" stroke-width="6.24" stroke-linecap="round" stroke-linejoin="round"></g>
+<g fill="none" stroke-width="6.24" stroke-linecap="round" stroke-linejoin="round"></g>
 <g fill="#f6efe2"><circle cx="400.00" cy="112.00" r="5.62"/><circle cx="304.00" cy="208.00" r="5.62"/><circle cx="400.00" cy="208.00" r="5.62"/><circle cx="496.00" cy="208.00" r="5.62"/><circle cx="208.00" cy="304.00" r="5.62"/><circle cx="304.00" cy="304.00" r="5.62"/><circle cx="400.00" cy="304.00" r="5.62"/><circle cx="496.00" cy="304.00" r="5.62"/><circle cx="592.00" cy="304.00" r="5.62"/><circle cx="112.00" cy="400.00" r="5.62"/><circle cx="208.00" cy="400.00" r="5.62"/><circle cx="304.00" cy="400.00" r="5.62"/><circle cx="400.00" cy="400.00" r="5.62"/><circle cx="496.00" cy="400.00" r="5.62"/><circle cx="592.00" cy="400.00" r="5.62"/><circle cx="688.00" cy="400.00" r="5.62"/><circle cx="208.00" cy="496.00" r="5.62"/><circle cx="304.00" cy="496.00" r="5.62"/><circle cx="400.00" cy="496.00" r="5.62"/><circle cx="496.00" cy="496.00" r="5.62"/><circle cx="592.00" cy="496.00" r="5.62"/><circle cx="304.00" cy="592.00" r="5.62"/><circle cx="400.00" cy="592.00" r="5.62"/><circle cx="496.00" cy="592.00" r="5.62"/><circle cx="400.00" cy="688.00" r="5.62"/></g>
 </svg>

@@ -1,0 +1,72 @@
+"use client";
+
+import { useEffect, useId, useRef } from "react";
+import Icon from "@/components/ui/Icon";
+
+/**
+ * Instant search: results update as you type, no submit needed.
+ * Focuses itself when the page is opened at #search (the header search icon).
+ */
+export default function SearchBox({ value, onChange, suggestions }) {
+  const inputId = useId();
+  const inputRef = useRef(null);
+
+  useEffect(() => {
+    if (window.location.hash === "#search") inputRef.current?.focus();
+  }, []);
+
+  return (
+    <div id="search" className="scroll-mt-24">
+      <form role="search" onSubmit={(event) => event.preventDefault()}>
+        <label htmlFor={inputId} className="sr-only">
+          Search designs
+        </label>
+        <div className="flex items-center gap-3 border border-ink/20 bg-paper-raised px-4 focus-within:border-terracotta">
+          <Icon name="search" className="size-5 shrink-0 text-ink-muted" />
+          <input
+            ref={inputRef}
+            id={inputId}
+            type="search"
+            value={value}
+            onChange={(event) => onChange(event.target.value)}
+            onKeyDown={(event) => event.key === "Escape" && value && onChange("")}
+            placeholder="Search by name, dots, style or occasion"
+            autoComplete="off"
+            enterKeyHint="search"
+            className="h-13 w-full min-w-0 bg-transparent text-base placeholder:text-ink-muted/80 focus:outline-none [&::-webkit-search-cancel-button]:appearance-none"
+          />
+          {value && (
+            <button
+              type="button"
+              onClick={() => {
+                onChange("");
+                inputRef.current?.focus();
+              }}
+              aria-label="Clear search"
+              className="-mr-2 inline-flex size-11 shrink-0 items-center justify-center text-ink-muted hover:text-ink"
+            >
+              <Icon name="close" />
+            </button>
+          )}
+        </div>
+      </form>
+      {!value && suggestions.length > 0 && (
+        <p className="mt-3 flex flex-wrap items-center gap-x-1 gap-y-1 text-sm text-ink-muted">
+          <span className="mr-1">Try</span>
+          {suggestions.map((term, index) => (
+            <span key={term}>
+              <button
+                type="button"
+                onClick={() => onChange(term)}
+                className="min-h-8 font-semibold text-ink underline decoration-rule underline-offset-4 hover:text-terracotta hover:decoration-terracotta"
+              >
+                {term}
+              </button>
+              {index < suggestions.length - 1 && <span aria-hidden="true">,</span>}
+            </span>
+          ))}
+        </p>
+      )}
+    </div>
+  );
+}

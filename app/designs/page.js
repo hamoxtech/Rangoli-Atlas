@@ -1,63 +1,54 @@
+import { Suspense } from "react";
 import DesignGrid from "@/components/designs/DesignGrid";
+import ExploreGallery from "@/components/explore/ExploreGallery";
 import Container from "@/components/ui/Container";
-import EmptyState from "@/components/ui/EmptyState";
 import PageHeader from "@/components/ui/PageHeader";
-import SectionHeading from "@/components/ui/SectionHeading";
-import { DIFFICULTY_LEVELS } from "@/constants/designs";
-import { getDesigns, getDesignsByDifficulty, toDesignSummary } from "@/lib/data";
+import { getExploreConfig, getExploreRecords } from "@/lib/data";
+import { emptyState, findDesigns } from "@/lib/explore";
 import { formatDesignCount } from "@/lib/format";
 
 export const metadata = {
   title: "Explore designs",
-  description: "Browse Rangoli and Kolam designs from nine dots to forty-nine, grouped by difficulty.",
+  description:
+    "Search and filter Kolam and Rangoli designs by style, difficulty, dots across, colour and occasion. Every design is free to download.",
 };
 
-const LEVEL_COPY = {
-  beginner: "Small grids and a single line. Start here.",
-  intermediate: "Twenty-five dots and more, with turns inside the grid.",
-  advanced: "Large grids for a long morning or a festival doorstep.",
-};
+/**
+ * Shown in the static HTML until the gallery reads the URL in the browser:
+ * the first page of designs in the default order, so the page is never blank
+ * and search engines see real links.
+ */
+function StaticFirstPage({ records, config }) {
+  const { visible } = findDesigns(records, emptyState(config), config);
+  return (
+    <div className="lg:pl-[calc(15rem+3rem)]">
+      <div className="h-13 border border-ink/20 bg-paper-raised" aria-hidden="true" />
+      <p className="mt-6 border-b border-rule pb-4 font-semibold">{formatDesignCount(records.length)}</p>
+      <div className="mt-6">
+        <DesignGrid designs={visible} columns={3} eagerCount={3} />
+      </div>
+    </div>
+  );
+}
 
-export default function DesignsPage() {
-  const total = getDesigns().length;
-  const levels = DIFFICULTY_LEVELS.map((level) => ({
-    ...level,
-    designs: getDesignsByDifficulty(level.id).map(toDesignSummary),
-  })).filter((level) => level.designs.length > 0);
+export default function ExplorePage() {
+  // All filtering happens in the browser over this small static catalogue:
+  // instant results, no server or API needed.
+  const records = getExploreRecords();
+  const config = getExploreConfig();
 
   return (
     <>
       <PageHeader
-        eyebrow={formatDesignCount(total)}
-        title="Explore designs"
-        description="Grouped from easiest to hardest. Every design is free to download and credited to its maker."
-      >
-        {levels.length > 1 && (
-          <nav aria-label="Jump to difficulty" className="mt-6 flex flex-wrap gap-2">
-            {levels.map((level) => (
-              <a
-                key={level.id}
-                href={`#${level.id}`}
-                className="inline-flex min-h-11 items-center border border-ink/20 px-4 text-sm font-semibold hover:border-ink"
-              >
-                {level.label}
-              </a>
-            ))}
-          </nav>
-        )}
-      </PageHeader>
-      <Container className="space-y-16 py-12 sm:py-16">
-        {levels.length === 0 && (
-          <EmptyState title="The first designs are on their way">
-            We only publish artwork we have permission to share.
-          </EmptyState>
-        )}
-        {levels.map((level) => (
-          <section key={level.id} id={level.id} aria-labelledby={`${level.id}-heading`} className="scroll-mt-24">
-            <SectionHeading id={`${level.id}-heading`} eyebrow={formatDesignCount(level.designs.length)} title={level.label} description={LEVEL_COPY[level.id]} />
-            <DesignGrid designs={level.designs} />
-          </section>
-        ))}
+        eyebrow="Explore"
+        title="Find your next design"
+        description="Search by name, dots or occasion, then narrow by style, difficulty and colour. Every design is free to download and credited to its maker."
+      />
+      <Container className="py-8 sm:py-12">
+        {/* useSearchParams needs a Suspense boundary to keep this page static. */}
+        <Suspense fallback={<StaticFirstPage records={records} config={config} />}>
+          <ExploreGallery records={records} config={config} />
+        </Suspense>
       </Container>
     </>
   );

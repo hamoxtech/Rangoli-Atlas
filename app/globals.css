@@ -73,6 +73,11 @@
   }
 }
 
+/* Keep the page still behind an open modal dialog (e.g. mobile filters). */
+html:has(dialog[open]) {
+  overflow: hidden;
+}
+
 /* Sketchbook dot-grid surface, used sparingly. */
 @utility bg-dot-grid {
   background-image: radial-gradient(var(--dot) 1.1px, transparent 1.1px);

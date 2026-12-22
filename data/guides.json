@@ -1,0 +1,742 @@
+{
+  "nine-dot-knot": {
+    "source": "generated",
+    "dotGrid": {
+      "src": "/artwork/guides/nine-dot-knot/grid.svg",
+      "width": 600,
+      "height": 600,
+      "alt": "Dot grid of 9 dots in 3 rows of 3, with no lines drawn",
+      "caption": "Mark 9 dots in 3 rows of 3. Keep the spacing even: every curve depends on it."
+    },
+    "steps": [
+      {
+        "title": "Start the line",
+        "body": "Begin at the circled point and follow the arrow. Keep the line midway between neighbouring dots, never touching them.",
+        "image": {
+          "src": "/artwork/guides/nine-dot-knot/step-1.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 1: the first quarter of the line, starting from the circled point"
+        }
+      },
+      {
+        "title": "Keep weaving",
+        "body": "Curve around each dot you pass, and wherever the line meets itself, cross straight over.",
+        "image": {
+          "src": "/artwork/guides/nine-dot-knot/step-2.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 2: the second quarter of the line in red, with the part already drawn in grey"
+        }
+      },
+      {
+        "title": "Keep the rhythm",
+        "body": "Three quarters done. Check each crossing: the lines should pass straight through, like threads in a weave.",
+        "image": {
+          "src": "/artwork/guides/nine-dot-knot/step-3.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 3: the third quarter of the line in red, with the part already drawn in grey"
+        }
+      },
+      {
+        "title": "Close the line",
+        "body": "The line returns to where it started. All 9 dots are now enclosed by one unbroken line.",
+        "image": {
+          "src": "/artwork/guides/nine-dot-knot/step-4.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 4: the last quarter of the line in red, joining back to the start"
+        }
+      }
+    ]
+  },
+  "thirteen-dot-diamond": {
+    "source": "generated",
+    "dotGrid": {
+      "src": "/artwork/guides/thirteen-dot-diamond/grid.svg",
+      "width": 600,
+      "height": 600,
+      "alt": "Dot grid of 13 dots in rows of 1, 3, 5, 3 and 1, with no lines drawn",
+      "caption": "Mark 13 dots in rows of 1, 3, 5, 3 and 1. Keep the spacing even: every curve depends on it."
+    },
+    "steps": [
+      {
+        "title": "Start the line",
+        "body": "Begin at the circled point and follow the arrow. Keep the line midway between neighbouring dots, never touching them.",
+        "image": {
+          "src": "/artwork/guides/thirteen-dot-diamond/step-1.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 1: the first quarter of the line, starting from the circled point"
+        }
+      },
+      {
+        "title": "Keep weaving",
+        "body": "Curve around each dot you pass, and wherever the line meets itself, cross straight over.",
+        "image": {
+          "src": "/artwork/guides/thirteen-dot-diamond/step-2.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 2: the second quarter of the line in red, with the part already drawn in grey"
+        }
+      },
+      {
+        "title": "Keep the rhythm",
+        "body": "Three quarters done. Check each crossing: the lines should pass straight through, like threads in a weave.",
+        "image": {
+          "src": "/artwork/guides/thirteen-dot-diamond/step-3.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 3: the third quarter of the line in red, with the part already drawn in grey"
+        }
+      },
+      {
+        "title": "Close the line",
+        "body": "The line returns to where it started. All 13 dots are now enclosed by one unbroken line.",
+        "image": {
+          "src": "/artwork/guides/thirteen-dot-diamond/step-4.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 4: the last quarter of the line in red, joining back to the start"
+        }
+      }
+    ]
+  },
+  "woven-twenty": {
+    "source": "generated",
+    "dotGrid": {
+      "src": "/artwork/guides/woven-twenty/grid.svg",
+      "width": 600,
+      "height": 600,
+      "alt": "Dot grid of 20 dots in 4 rows of 5, with no lines drawn",
+      "caption": "Mark 20 dots in 4 rows of 5. Keep the spacing even: every curve depends on it."
+    },
+    "steps": [
+      {
+        "title": "Start the line",
+        "body": "Begin at the circled point and follow the arrow. Keep the line midway between neighbouring dots, never touching them.",
+        "image": {
+          "src": "/artwork/guides/woven-twenty/step-1.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 1: the first quarter of the line, starting from the circled point"
+        }
+      },
+      {
+        "title": "Keep weaving",
+        "body": "Curve around each dot you pass, and wherever the line meets itself, cross straight over.",
+        "image": {
+          "src": "/artwork/guides/woven-twenty/step-2.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 2: the second quarter of the line in red, with the part already drawn in grey"
+        }
+      },
+      {
+        "title": "Keep the rhythm",
+        "body": "Three quarters done. Check each crossing: the lines should pass straight through, like threads in a weave.",
+        "image": {
+          "src": "/artwork/guides/woven-twenty/step-3.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 3: the third quarter of the line in red, with the part already drawn in grey"
+        }
+      },
+      {
+        "title": "Close the line",
+        "body": "The line returns to where it started. All 20 dots are now enclosed by one unbroken line.",
+        "image": {
+          "src": "/artwork/guides/woven-twenty/step-4.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 4: the last quarter of the line in red, joining back to the start"
+        }
+      }
+    ]
+  },
+  "twenty-five-dot-single-line": {
+    "source": "generated",
+    "dotGrid": {
+      "src": "/artwork/guides/twenty-five-dot-single-line/grid.svg",
+      "width": 600,
+      "height": 600,
+      "alt": "Dot grid of 25 dots in 5 rows of 5, with no lines drawn",
+      "caption": "Mark 25 dots in 5 rows of 5. Keep the spacing even: every curve depends on it."
+    },
+    "steps": [
+      {
+        "title": "Start the line",
+        "body": "Begin at the circled point and follow the arrow. Keep the line midway between neighbouring dots, never touching them.",
+        "image": {
+          "src": "/artwork/guides/twenty-five-dot-single-line/step-1.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 1: the first quarter of the line, starting from the circled point"
+        }
+      },
+      {
+        "title": "Keep weaving",
+        "body": "Curve around each dot you pass, and wherever the line meets itself, cross straight over.",
+        "image": {
+          "src": "/artwork/guides/twenty-five-dot-single-line/step-2.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 2: the second quarter of the line in red, with the part already drawn in grey"
+        }
+      },
+      {
+        "title": "Keep the rhythm",
+        "body": "Three quarters done. Check each crossing: the lines should pass straight through, like threads in a weave.",
+        "image": {
+          "src": "/artwork/guides/twenty-five-dot-single-line/step-3.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 3: the third quarter of the line in red, with the part already drawn in grey"
+        }
+      },
+      {
+        "title": "Close the line",
+        "body": "The line returns to where it started. All 25 dots are now enclosed by one unbroken line.",
+        "image": {
+          "src": "/artwork/guides/twenty-five-dot-single-line/step-4.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 4: the last quarter of the line in red, joining back to the start"
+        }
+      }
+    ]
+  },
+  "diamond-of-twenty-five": {
+    "source": "generated",
+    "dotGrid": {
+      "src": "/artwork/guides/diamond-of-twenty-five/grid.svg",
+      "width": 600,
+      "height": 600,
+      "alt": "Dot grid of 25 dots in rows of 1, 3, 5, 7, 5, 3 and 1, with no lines drawn",
+      "caption": "Mark 25 dots in rows of 1, 3, 5, 7, 5, 3 and 1. Keep the spacing even: every curve depends on it."
+    },
+    "steps": [
+      {
+        "title": "Start the line",
+        "body": "Begin at the circled point and follow the arrow. Keep the line midway between neighbouring dots, never touching them.",
+        "image": {
+          "src": "/artwork/guides/diamond-of-twenty-five/step-1.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 1: the first quarter of the line, starting from the circled point"
+        }
+      },
+      {
+        "title": "Keep weaving",
+        "body": "Curve around each dot you pass, and wherever the line meets itself, cross straight over.",
+        "image": {
+          "src": "/artwork/guides/diamond-of-twenty-five/step-2.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 2: the second quarter of the line in red, with the part already drawn in grey"
+        }
+      },
+      {
+        "title": "Keep the rhythm",
+        "body": "Three quarters done. Check each crossing: the lines should pass straight through, like threads in a weave.",
+        "image": {
+          "src": "/artwork/guides/diamond-of-twenty-five/step-3.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 3: the third quarter of the line in red, with the part already drawn in grey"
+        }
+      },
+      {
+        "title": "Close the line",
+        "body": "The line returns to where it started. All 25 dots are now enclosed by one unbroken line.",
+        "image": {
+          "src": "/artwork/guides/diamond-of-twenty-five/step-4.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 4: the last quarter of the line in red, joining back to the start"
+        }
+      }
+    ]
+  },
+  "five-loop-square": {
+    "source": "generated",
+    "dotGrid": {
+      "src": "/artwork/guides/five-loop-square/grid.svg",
+      "width": 600,
+      "height": 600,
+      "alt": "Dot grid of 25 dots in 5 rows of 5, with no lines drawn",
+      "caption": "Mark 25 dots in 5 rows of 5. Keep the spacing even: every curve depends on it."
+    },
+    "steps": [
+      {
+        "title": "Draw loop 1 of 5",
+        "body": "Start at the circled point and follow the arrow until the line returns to where it began. This loop winds past 16 of the 25 dots.",
+        "image": {
+          "src": "/artwork/guides/five-loop-square/step-1.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 1: loop 1 of 5 drawn in red"
+        }
+      },
+      {
+        "title": "Draw loop 2 of 5",
+        "body": "Start a new line at the circled point. It winds past 16 of the 25 dots, crossing earlier lines straight over where they meet.",
+        "image": {
+          "src": "/artwork/guides/five-loop-square/step-2.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 2: loop 2 of 5 drawn in red, earlier loops in grey"
+        }
+      },
+      {
+        "title": "Draw loop 3 of 5",
+        "body": "Start a new line at the circled point. It winds past 16 of the 25 dots, crossing earlier lines straight over where they meet.",
+        "image": {
+          "src": "/artwork/guides/five-loop-square/step-3.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 3: loop 3 of 5 drawn in red, earlier loops in grey"
+        }
+      },
+      {
+        "title": "Draw loop 4 of 5",
+        "body": "Start a new line at the circled point. It winds past 7 of the 25 dots, crossing earlier lines straight over where they meet.",
+        "image": {
+          "src": "/artwork/guides/five-loop-square/step-4.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 4: loop 4 of 5 drawn in red, earlier loops in grey"
+        }
+      },
+      {
+        "title": "Draw loop 5 of 5",
+        "body": "Start a new line at the circled point. It winds past 7 of the 25 dots, crossing earlier lines straight over where they meet. All 25 dots are now enclosed.",
+        "image": {
+          "src": "/artwork/guides/five-loop-square/step-5.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 5: loop 5 of 5 drawn in red, earlier loops in grey"
+        }
+      }
+    ]
+  },
+  "three-loop-diamond": {
+    "source": "generated",
+    "dotGrid": {
+      "src": "/artwork/guides/three-loop-diamond/grid.svg",
+      "width": 600,
+      "height": 600,
+      "alt": "Dot grid of 25 dots in rows of 1, 3, 5, 7, 5, 3 and 1, with no lines drawn",
+      "caption": "Mark 25 dots in rows of 1, 3, 5, 7, 5, 3 and 1. Keep the spacing even: every curve depends on it."
+    },
+    "steps": [
+      {
+        "title": "Draw loop 1 of 3",
+        "body": "Start at the circled point and follow the arrow until the line returns to where it began. This loop winds past 24 of the 25 dots.",
+        "image": {
+          "src": "/artwork/guides/three-loop-diamond/step-1.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 1: loop 1 of 3 drawn in red"
+        }
+      },
+      {
+        "title": "Draw loop 2 of 3",
+        "body": "Start a new line at the circled point. It winds past 7 of the 25 dots, crossing earlier lines straight over where they meet.",
+        "image": {
+          "src": "/artwork/guides/three-loop-diamond/step-2.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 2: loop 2 of 3 drawn in red, earlier loops in grey"
+        }
+      },
+      {
+        "title": "Draw loop 3 of 3",
+        "body": "Start a new line at the circled point. It winds past 7 of the 25 dots, crossing earlier lines straight over where they meet. All 25 dots are now enclosed.",
+        "image": {
+          "src": "/artwork/guides/three-loop-diamond/step-3.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 3: loop 3 of 3 drawn in red, earlier loops in grey"
+        }
+      }
+    ]
+  },
+  "forty-one-dot-diamond": {
+    "source": "generated",
+    "dotGrid": {
+      "src": "/artwork/guides/forty-one-dot-diamond/grid.svg",
+      "width": 600,
+      "height": 600,
+      "alt": "Dot grid of 41 dots in rows of 1, 3, 5, 7, 9, 7, 5, 3 and 1, with no lines drawn",
+      "caption": "Mark 41 dots in rows of 1, 3, 5, 7, 9, 7, 5, 3 and 1. Keep the spacing even: every curve depends on it."
+    },
+    "steps": [
+      {
+        "title": "Start the line",
+        "body": "Begin at the circled point and follow the arrow. Keep the line midway between neighbouring dots, never touching them.",
+        "image": {
+          "src": "/artwork/guides/forty-one-dot-diamond/step-1.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 1: the first quarter of the line, starting from the circled point"
+        }
+      },
+      {
+        "title": "Keep weaving",
+        "body": "Curve around each dot you pass, and wherever the line meets itself, cross straight over.",
+        "image": {
+          "src": "/artwork/guides/forty-one-dot-diamond/step-2.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 2: the second quarter of the line in red, with the part already drawn in grey"
+        }
+      },
+      {
+        "title": "Keep the rhythm",
+        "body": "Three quarters done. Check each crossing: the lines should pass straight through, like threads in a weave.",
+        "image": {
+          "src": "/artwork/guides/forty-one-dot-diamond/step-3.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 3: the third quarter of the line in red, with the part already drawn in grey"
+        }
+      },
+      {
+        "title": "Close the line",
+        "body": "The line returns to where it started. All 41 dots are now enclosed by one unbroken line.",
+        "image": {
+          "src": "/artwork/guides/forty-one-dot-diamond/step-4.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 4: the last quarter of the line in red, joining back to the start"
+        }
+      }
+    ]
+  },
+  "forty-nine-dot-lattice": {
+    "source": "generated",
+    "dotGrid": {
+      "src": "/artwork/guides/forty-nine-dot-lattice/grid.svg",
+      "width": 600,
+      "height": 600,
+      "alt": "Dot grid of 49 dots in 7 rows of 7, with no lines drawn",
+      "caption": "Mark 49 dots in 7 rows of 7. Keep the spacing even: every curve depends on it."
+    },
+    "steps": [
+      {
+        "title": "Start the line",
+        "body": "Begin at the circled point and follow the arrow. Keep the line midway between neighbouring dots, never touching them.",
+        "image": {
+          "src": "/artwork/guides/forty-nine-dot-lattice/step-1.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 1: the first quarter of the line, starting from the circled point"
+        }
+      },
+      {
+        "title": "Keep weaving",
+        "body": "Curve around each dot you pass, and wherever the line meets itself, cross straight over.",
+        "image": {
+          "src": "/artwork/guides/forty-nine-dot-lattice/step-2.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 2: the second quarter of the line in red, with the part already drawn in grey"
+        }
+      },
+      {
+        "title": "Keep the rhythm",
+        "body": "Three quarters done. Check each crossing: the lines should pass straight through, like threads in a weave.",
+        "image": {
+          "src": "/artwork/guides/forty-nine-dot-lattice/step-3.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 3: the third quarter of the line in red, with the part already drawn in grey"
+        }
+      },
+      {
+        "title": "Close the line",
+        "body": "The line returns to where it started. All 49 dots are now enclosed by one unbroken line.",
+        "image": {
+          "src": "/artwork/guides/forty-nine-dot-lattice/step-4.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 4: the last quarter of the line in red, joining back to the start"
+        }
+      }
+    ]
+  },
+  "nine-dot-petals": {
+    "source": "generated",
+    "dotGrid": {
+      "src": "/artwork/guides/nine-dot-petals/grid.svg",
+      "width": 600,
+      "height": 600,
+      "alt": "Dot grid of 9 dots in 3 rows of 3, with no lines drawn",
+      "caption": "Mark 9 dots in 3 rows of 3. Keep the spacing even: every curve depends on it."
+    },
+    "steps": [
+      {
+        "title": "Start the line",
+        "body": "Begin at the circled point and follow the arrow. Keep the line midway between neighbouring dots, never touching them.",
+        "image": {
+          "src": "/artwork/guides/nine-dot-petals/step-1.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 1: the first quarter of the line, starting from the circled point"
+        }
+      },
+      {
+        "title": "Keep weaving",
+        "body": "Curve around each dot you pass, and wherever the line meets itself, cross straight over.",
+        "image": {
+          "src": "/artwork/guides/nine-dot-petals/step-2.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 2: the second quarter of the line in red, with the part already drawn in grey"
+        }
+      },
+      {
+        "title": "Keep the rhythm",
+        "body": "Three quarters done. Check each crossing: the lines should pass straight through, like threads in a weave.",
+        "image": {
+          "src": "/artwork/guides/nine-dot-petals/step-3.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 3: the third quarter of the line in red, with the part already drawn in grey"
+        }
+      },
+      {
+        "title": "Close the line",
+        "body": "The line returns to where it started. All 9 dots are now enclosed by one unbroken line.",
+        "image": {
+          "src": "/artwork/guides/nine-dot-petals/step-4.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 4: the last quarter of the line in red, joining back to the start"
+        }
+      }
+    ]
+  },
+  "thirteen-dot-three-loops": {
+    "source": "generated",
+    "dotGrid": {
+      "src": "/artwork/guides/thirteen-dot-three-loops/grid.svg",
+      "width": 600,
+      "height": 600,
+      "alt": "Dot grid of 13 dots in rows of 1, 3, 5, 3 and 1, with no lines drawn",
+      "caption": "Mark 13 dots in rows of 1, 3, 5, 3 and 1. Keep the spacing even: every curve depends on it."
+    },
+    "steps": [
+      {
+        "title": "Draw loop 1 of 3",
+        "body": "Start at the circled point and follow the arrow until the line returns to where it began. This loop winds past 12 of the 13 dots.",
+        "image": {
+          "src": "/artwork/guides/thirteen-dot-three-loops/step-1.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 1: loop 1 of 3 drawn in red"
+        }
+      },
+      {
+        "title": "Draw loop 2 of 3",
+        "body": "Start a new line at the circled point. It winds past 8 of the 13 dots, crossing earlier lines straight over where they meet.",
+        "image": {
+          "src": "/artwork/guides/thirteen-dot-three-loops/step-2.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 2: loop 2 of 3 drawn in red, earlier loops in grey"
+        }
+      },
+      {
+        "title": "Draw loop 3 of 3",
+        "body": "Start a new line at the circled point. It circles a single dot without touching the earlier lines. All 13 dots are now enclosed.",
+        "image": {
+          "src": "/artwork/guides/thirteen-dot-three-loops/step-3.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 3: loop 3 of 3 drawn in red, earlier loops in grey"
+        }
+      }
+    ]
+  },
+  "sixteen-dot-twin-loops": {
+    "source": "generated",
+    "dotGrid": {
+      "src": "/artwork/guides/sixteen-dot-twin-loops/grid.svg",
+      "width": 600,
+      "height": 600,
+      "alt": "Dot grid of 16 dots in 4 rows of 4, with no lines drawn",
+      "caption": "Mark 16 dots in 4 rows of 4. Keep the spacing even: every curve depends on it."
+    },
+    "steps": [
+      {
+        "title": "Draw loop 1 of 2",
+        "body": "Start at the circled point and follow the arrow until the line returns to where it began. This loop winds past 10 of the 16 dots.",
+        "image": {
+          "src": "/artwork/guides/sixteen-dot-twin-loops/step-1.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 1: loop 1 of 2 drawn in red"
+        }
+      },
+      {
+        "title": "Draw loop 2 of 2",
+        "body": "Start a new line at the circled point. It winds past 10 of the 16 dots, crossing earlier lines straight over where they meet. All 16 dots are now enclosed.",
+        "image": {
+          "src": "/artwork/guides/sixteen-dot-twin-loops/step-2.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 2: loop 2 of 2 drawn in red, earlier loops in grey"
+        }
+      }
+    ]
+  },
+  "five-colour-square": {
+    "source": "generated",
+    "dotGrid": {
+      "src": "/artwork/guides/five-colour-square/grid.svg",
+      "width": 600,
+      "height": 600,
+      "alt": "Dot grid of 25 dots in 5 rows of 5, with no lines drawn",
+      "caption": "Mark 25 dots in 5 rows of 5. Keep the spacing even: every curve depends on it."
+    },
+    "steps": [
+      {
+        "title": "Draw loop 1 of 5",
+        "body": "Start at the circled point and follow the arrow until the line returns to where it began. This loop winds past 22 of the 25 dots.",
+        "image": {
+          "src": "/artwork/guides/five-colour-square/step-1.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 1: loop 1 of 5 drawn in red"
+        }
+      },
+      {
+        "title": "Draw loop 2 of 5",
+        "body": "Start a new line at the circled point. It winds past 16 of the 25 dots, crossing earlier lines straight over where they meet.",
+        "image": {
+          "src": "/artwork/guides/five-colour-square/step-2.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 2: loop 2 of 5 drawn in red, earlier loops in grey"
+        }
+      },
+      {
+        "title": "Draw loop 3 of 5",
+        "body": "Start a new line at the circled point. It winds past 22 of the 25 dots, crossing earlier lines straight over where they meet.",
+        "image": {
+          "src": "/artwork/guides/five-colour-square/step-3.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 3: loop 3 of 5 drawn in red, earlier loops in grey"
+        }
+      },
+      {
+        "title": "Draw loop 4 of 5",
+        "body": "Start a new line at the circled point. It winds past 7 of the 25 dots without touching the earlier lines.",
+        "image": {
+          "src": "/artwork/guides/five-colour-square/step-4.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 4: loop 4 of 5 drawn in red, earlier loops in grey"
+        }
+      },
+      {
+        "title": "Draw loop 5 of 5",
+        "body": "Start a new line at the circled point. It winds past 7 of the 25 dots, crossing earlier lines straight over where they meet. All 25 dots are now enclosed.",
+        "image": {
+          "src": "/artwork/guides/five-colour-square/step-5.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 5: loop 5 of 5 drawn in red, earlier loops in grey"
+        }
+      }
+    ]
+  },
+  "thirty-six-dot-twin-loops": {
+    "source": "generated",
+    "dotGrid": {
+      "src": "/artwork/guides/thirty-six-dot-twin-loops/grid.svg",
+      "width": 600,
+      "height": 600,
+      "alt": "Dot grid of 36 dots in 6 rows of 6, with no lines drawn",
+      "caption": "Mark 36 dots in 6 rows of 6. Keep the spacing even: every curve depends on it."
+    },
+    "steps": [
+      {
+        "title": "Draw loop 1 of 2",
+        "body": "Start at the circled point and follow the arrow until the line returns to where it began. This loop winds past all 36 dots.",
+        "image": {
+          "src": "/artwork/guides/thirty-six-dot-twin-loops/step-1.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 1: loop 1 of 2 drawn in red"
+        }
+      },
+      {
+        "title": "Draw loop 2 of 2",
+        "body": "Start a new line at the circled point. It winds past 4 of the 36 dots without touching the earlier lines. All 36 dots are now enclosed.",
+        "image": {
+          "src": "/artwork/guides/thirty-six-dot-twin-loops/step-2.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 2: loop 2 of 2 drawn in red, earlier loops in grey"
+        }
+      }
+    ]
+  },
+  "sixty-one-dot-diamond": {
+    "source": "generated",
+    "dotGrid": {
+      "src": "/artwork/guides/sixty-one-dot-diamond/grid.svg",
+      "width": 600,
+      "height": 600,
+      "alt": "Dot grid of 61 dots in rows of 1, 3, 5, 7, 9, 11, 9, 7, 5, 3 and 1, with no lines drawn",
+      "caption": "Mark 61 dots in rows of 1, 3, 5, 7, 9, 11, 9, 7, 5, 3 and 1. Keep the spacing even: every curve depends on it."
+    },
+    "steps": [
+      {
+        "title": "Start the line",
+        "body": "Begin at the circled point and follow the arrow. Keep the line midway between neighbouring dots, never touching them.",
+        "image": {
+          "src": "/artwork/guides/sixty-one-dot-diamond/step-1.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 1: the first quarter of the line, starting from the circled point"
+        }
+      },
+      {
+        "title": "Keep weaving",
+        "body": "Curve around each dot you pass, and wherever the line meets itself, cross straight over.",
+        "image": {
+          "src": "/artwork/guides/sixty-one-dot-diamond/step-2.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 2: the second quarter of the line in red, with the part already drawn in grey"
+        }
+      },
+      {
+        "title": "Keep the rhythm",
+        "body": "Three quarters done. Check each crossing: the lines should pass straight through, like threads in a weave.",
+        "image": {
+          "src": "/artwork/guides/sixty-one-dot-diamond/step-3.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 3: the third quarter of the line in red, with the part already drawn in grey"
+        }
+      },
+      {
+        "title": "Close the line",
+        "body": "The line returns to where it started. All 61 dots are now enclosed by one unbroken line.",
+        "image": {
+          "src": "/artwork/guides/sixty-one-dot-diamond/step-4.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 4: the last quarter of the line in red, joining back to the start"
+        }
+      }
+    ]
+  }
+}

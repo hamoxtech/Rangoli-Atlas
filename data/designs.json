@@ -13,6 +13,7 @@
     "difficulty": "beginner",
     "grid": {
       "type": "square",
+      "size": 3,
       "rows": 3,
       "columns": 3,
       "dots": 9,
@@ -33,7 +34,8 @@
       "note": "Generated from the traditional sikku rule (mirror-curve construction) by scripts/generate-artwork.mjs"
     },
     "addedOn": "2026-12-22",
-    "featured": false
+    "featured": false,
+    "palette": "white"
   },
   {
     "slug": "thirteen-dot-diamond",
@@ -50,6 +52,7 @@
     "difficulty": "beginner",
     "grid": {
       "type": "diamond",
+      "size": 5,
       "rows": 5,
       "dots": 13,
       "layout": "1-3-5-3-1 diamond"
@@ -69,7 +72,8 @@
       "note": "Generated from the traditional sikku rule (mirror-curve construction) by scripts/generate-artwork.mjs"
     },
     "addedOn": "2026-12-22",
-    "featured": false
+    "featured": false,
+    "palette": "white"
   },
   {
     "slug": "woven-twenty",
@@ -85,6 +89,7 @@
     "difficulty": "beginner",
     "grid": {
       "type": "square",
+      "size": 5,
       "rows": 4,
       "columns": 5,
       "dots": 20,
@@ -105,7 +110,8 @@
       "note": "Generated from the traditional sikku rule (mirror-curve construction) by scripts/generate-artwork.mjs"
     },
     "addedOn": "2026-12-22",
-    "featured": false
+    "featured": false,
+    "palette": "white"
   },
   {
     "slug": "twenty-five-dot-single-line",
@@ -122,6 +128,7 @@
     "difficulty": "intermediate",
     "grid": {
       "type": "square",
+      "size": 5,
       "rows": 5,
       "columns": 5,
       "dots": 25,
@@ -142,7 +149,8 @@
       "note": "Generated from the traditional sikku rule (mirror-curve construction) by scripts/generate-artwork.mjs"
     },
     "addedOn": "2026-12-22",
-    "featured": true
+    "featured": true,
+    "palette": "white"
   },
   {
     "slug": "diamond-of-twenty-five",
@@ -159,6 +167,7 @@
     "difficulty": "intermediate",
     "grid": {
       "type": "diamond",
+      "size": 7,
       "rows": 7,
       "dots": 25,
       "layout": "1-3-5-7-5-3-1 diamond"
@@ -178,7 +187,8 @@
       "note": "Generated from the traditional sikku rule (mirror-curve construction) by scripts/generate-artwork.mjs"
     },
     "addedOn": "2026-12-22",
-    "featured": true
+    "featured": true,
+    "palette": "white"
   },
   {
     "slug": "five-loop-square",
@@ -195,6 +205,7 @@
     "difficulty": "intermediate",
     "grid": {
       "type": "square",
+      "size": 5,
       "rows": 5,
       "columns": 5,
       "dots": 25,
@@ -215,7 +226,8 @@
       "note": "Generated from the traditional sikku rule (mirror-curve construction) by scripts/generate-artwork.mjs"
     },
     "addedOn": "2026-12-22",
-    "featured": true
+    "featured": true,
+    "palette": "white"
   },
   {
     "slug": "three-loop-diamond",
@@ -233,6 +245,7 @@
     "difficulty": "intermediate",
     "grid": {
       "type": "diamond",
+      "size": 7,
       "rows": 7,
       "dots": 25,
       "layout": "1-3-5-7-5-3-1 diamond"
@@ -252,7 +265,8 @@
       "note": "Generated from the traditional sikku rule (mirror-curve construction) by scripts/generate-artwork.mjs"
     },
     "addedOn": "2026-12-22",
-    "featured": true
+    "featured": true,
+    "palette": "colour"
   },
   {
     "slug": "forty-one-dot-diamond",
@@ -270,6 +284,7 @@
     "difficulty": "advanced",
     "grid": {
       "type": "diamond",
+      "size": 9,
       "rows": 9,
       "dots": 41,
       "layout": "1-3-5-7-9-7-5-3-1 diamond"
@@ -289,7 +304,8 @@
       "note": "Generated from the traditional sikku rule (mirror-curve construction) by scripts/generate-artwork.mjs"
     },
     "addedOn": "2026-12-22",
-    "featured": false
+    "featured": false,
+    "palette": "white"
   },
   {
     "slug": "forty-nine-dot-lattice",
@@ -307,6 +323,7 @@
     "difficulty": "advanced",
     "grid": {
       "type": "square",
+      "size": 7,
       "rows": 7,
       "columns": 7,
       "dots": 49,
@@ -327,6 +344,244 @@
       "note": "Generated from the traditional sikku rule (mirror-curve construction) by scripts/generate-artwork.mjs"
     },
     "addedOn": "2026-12-22",
-    "featured": true
+    "featured": true,
+    "palette": "white"
+  },
+  {
+    "slug": "nine-dot-petals",
+    "title": "9-dot petals",
+    "category": "sikku-kolam",
+    "occasions": [
+      "everyday",
+      "diwali"
+    ],
+    "tags": [
+      "square",
+      "single-line",
+      "colour"
+    ],
+    "difficulty": "beginner",
+    "grid": {
+      "type": "square",
+      "size": 3,
+      "rows": 3,
+      "columns": 3,
+      "dots": 9,
+      "layout": "3 × 3 square"
+    },
+    "loops": 1,
+    "palette": "colour",
+    "artwork": {
+      "src": "/artwork/designs/nine-dot-petals.svg",
+      "width": 800,
+      "height": 800,
+      "alt": "A single kumkum-red line on a pale ground, looping around nine dots in a 3 × 3 square"
+    },
+    "description": "Kumkum red on a pale ground. One line wraps the corner dots in petal-shaped loops and weaves across the centre.",
+    "credit": {
+      "author": "Dot & Lines",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Generated from the traditional sikku rule (mirror-curve construction) by scripts/generate-artwork.mjs"
+    },
+    "addedOn": "2026-12-22",
+    "featured": false
+  },
+  {
+    "slug": "thirteen-dot-three-loops",
+    "title": "13-dot three loops",
+    "category": "sikku-kolam",
+    "occasions": [
+      "pongal",
+      "tamil-new-year"
+    ],
+    "tags": [
+      "diamond",
+      "multi-loop",
+      "colour"
+    ],
+    "difficulty": "beginner",
+    "grid": {
+      "type": "diamond",
+      "size": 5,
+      "rows": 5,
+      "dots": 13,
+      "layout": "1-3-5-3-1 diamond"
+    },
+    "loops": 3,
+    "palette": "colour",
+    "artwork": {
+      "src": "/artwork/designs/thirteen-dot-three-loops.svg",
+      "width": 800,
+      "height": 800,
+      "alt": "Three loops on a 1-3-5-3-1 diamond of dots: a turmeric outer loop, a white rounded square and a small white ring at the centre"
+    },
+    "description": "A small diamond drawn as three separate loops: a turmeric outline, a white rounded square inside it, and a small white ring around the centre dot.",
+    "credit": {
+      "author": "Dot & Lines",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Generated from the traditional sikku rule (mirror-curve construction) by scripts/generate-artwork.mjs"
+    },
+    "addedOn": "2026-12-22",
+    "featured": false
+  },
+  {
+    "slug": "sixteen-dot-twin-loops",
+    "title": "16-dot twin loops",
+    "category": "sikku-kolam",
+    "occasions": [
+      "everyday",
+      "margazhi"
+    ],
+    "tags": [
+      "square",
+      "multi-loop"
+    ],
+    "difficulty": "intermediate",
+    "grid": {
+      "type": "square",
+      "size": 4,
+      "rows": 4,
+      "columns": 4,
+      "dots": 16,
+      "layout": "4 × 4 square"
+    },
+    "loops": 2,
+    "palette": "white",
+    "artwork": {
+      "src": "/artwork/designs/sixteen-dot-twin-loops.svg",
+      "width": 800,
+      "height": 800,
+      "alt": "Two white lines interweaving around sixteen dots in a 4 × 4 square"
+    },
+    "description": "Two lines interweave across a four-by-four grid, curling into a petal at each corner.",
+    "credit": {
+      "author": "Dot & Lines",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Generated from the traditional sikku rule (mirror-curve construction) by scripts/generate-artwork.mjs"
+    },
+    "addedOn": "2026-12-22",
+    "featured": false
+  },
+  {
+    "slug": "five-colour-square",
+    "title": "Five-colour square",
+    "category": "sikku-kolam",
+    "occasions": [
+      "diwali",
+      "navaratri",
+      "pongal"
+    ],
+    "tags": [
+      "square",
+      "multi-loop",
+      "colour"
+    ],
+    "difficulty": "intermediate",
+    "grid": {
+      "type": "square",
+      "size": 5,
+      "rows": 5,
+      "columns": 5,
+      "dots": 25,
+      "layout": "5 × 5 square"
+    },
+    "loops": 5,
+    "palette": "colour",
+    "artwork": {
+      "src": "/artwork/designs/five-colour-square.svg",
+      "width": 800,
+      "height": 800,
+      "alt": "Five interlocking loops in white, yellow, orange-red, green and blue around twenty-five dots in a 5 × 5 square"
+    },
+    "description": "Five loops on a symmetric 5 × 5 grid, each in a different powder: rice white, turmeric, kumkum, leaf green and indigo. Colouring each loop shows how the knot is built.",
+    "credit": {
+      "author": "Dot & Lines",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Generated from the traditional sikku rule (mirror-curve construction) by scripts/generate-artwork.mjs"
+    },
+    "addedOn": "2026-12-22",
+    "featured": false
+  },
+  {
+    "slug": "thirty-six-dot-twin-loops",
+    "title": "36-dot twin loops",
+    "category": "sikku-kolam",
+    "occasions": [
+      "margazhi",
+      "wedding"
+    ],
+    "tags": [
+      "square",
+      "multi-loop"
+    ],
+    "difficulty": "advanced",
+    "grid": {
+      "type": "square",
+      "size": 6,
+      "rows": 6,
+      "columns": 6,
+      "dots": 36,
+      "layout": "6 × 6 square"
+    },
+    "loops": 2,
+    "palette": "white",
+    "artwork": {
+      "src": "/artwork/designs/thirty-six-dot-twin-loops.svg",
+      "width": 800,
+      "height": 800,
+      "alt": "Two white lines interweaving around thirty-six dots in a 6 × 6 square"
+    },
+    "description": "Two long lines share a six-by-six grid, with small rings tucked into the pattern. Patient work for a wide doorway.",
+    "credit": {
+      "author": "Dot & Lines",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Generated from the traditional sikku rule (mirror-curve construction) by scripts/generate-artwork.mjs"
+    },
+    "addedOn": "2026-12-22",
+    "featured": false
+  },
+  {
+    "slug": "sixty-one-dot-diamond",
+    "title": "61-dot diamond",
+    "category": "sikku-kolam",
+    "occasions": [
+      "margazhi",
+      "pongal",
+      "wedding"
+    ],
+    "tags": [
+      "diamond",
+      "single-line"
+    ],
+    "difficulty": "advanced",
+    "grid": {
+      "type": "diamond",
+      "size": 11,
+      "rows": 11,
+      "dots": 61,
+      "layout": "1-3-5-…-11-…-3-1 diamond"
+    },
+    "loops": 1,
+    "palette": "white",
+    "artwork": {
+      "src": "/artwork/designs/sixty-one-dot-diamond.svg",
+      "width": 800,
+      "height": 800,
+      "alt": "A single white line weaving around sixty-one dots arranged in a diamond with eleven dots across the middle"
+    },
+    "description": "Eleven dots across the middle row and one line through all sixty-one. Set out the grid carefully before you begin.",
+    "credit": {
+      "author": "Dot & Lines",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Generated from the traditional sikku rule (mirror-curve construction) by scripts/generate-artwork.mjs"
+    },
+    "addedOn": "2026-12-22",
+    "featured": false
   }
 ]

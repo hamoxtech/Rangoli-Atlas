@@ -3,6 +3,7 @@ import ButtonLink from "@/components/ui/ButtonLink";
 import ArtworkImage from "@/components/ui/ArtworkImage";
 import Container from "@/components/ui/Container";
 import { formatDots, formatLoops } from "@/lib/format";
+import { designPath } from "@/lib/routes";
 
 export default function Hero({ design, categoryName, designCount }) {
   return (
@@ -33,13 +34,13 @@ export default function Hero({ design, categoryName, designCount }) {
 
         <figure className="lg:col-span-6">
           <Link
-            href={`/designs/${design.slug}`}
+            href={designPath(design.slug)}
             className="block border border-rule bg-paper-raised p-3 transition-colors hover:border-ink/30 sm:p-4"
           >
             <ArtworkImage image={design.artwork} preload sizes="(min-width: 1024px) 45vw, 100vw" />
           </Link>
           <figcaption className="mt-3 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 text-sm">
-            <Link href={`/designs/${design.slug}`} className="font-display text-xl hover:text-terracotta">
+            <Link href={designPath(design.slug)} className="font-display text-xl hover:text-terracotta">
               {design.title}
             </Link>
             <span className="text-ink-muted">

@@ -18,35 +18,46 @@ npm run dev     # development server on http://localhost:3000
 npm run build   # production build (also validates /data)
 npm run start   # serve the production build
 npm run lint
+npm test        # Explore logic: every filter combination, search, sort, URLs
+npm run test:ui # Explore and design pages in a real browser (see tests/browser/explore.ui.mjs)
+npm run artwork # regenerate generated designs, dot grids, guides and share images
+npm run images  # regenerate share images only (after adding any artwork)
 ```
 
 ## Structure
 
 ```
 app/                  Routes, layouts, metadata files (manifest, icons)
-  designs/            Catalogue
+  designs/            Explore: search, filters, sort, Load more (state in the URL)
   categories/[slug]/  Styles (Pulli Kolam, Sikku Kolam, …), statically generated
   occasions/[slug]/   Occasions (Pongal, Diwali, …), statically generated
-  designs/[slug]/     Design page: artwork, facts, download, save, share
-  search/             Client-side search (?q=)
+  kolam/[slug]/       Design page: artwork viewer, facts, dot grid, steps, download,
+                      save, share, related (old /designs/<slug> URLs redirect)
+  sitemap.js, robots.js  Sitemap with image entries; robots.txt
   favourites/         Saved designs (client-side, localStorage)
   about/  offline/    About & credits; service worker offline fallback
 components/
   brand/              Logo and logo mark
   home/               Homepage sections
   layout/             Header, footer, navigation
-  designs/            Card, grid, save/share buttons, search, saved list
+  designs/            Card, grid, save/share buttons, saved list
+  design-detail/      Artwork viewer, facts list, drawing guide
+  explore/            Explore gallery, filter panel and dialog, search box
   ui/                 Generic building blocks (Container, PageHeader, …)
   pwa/                Service worker registration
 constants/            Site identity, navigation, vocabularies, storage keys
 data/                 Static JSON content — see data/README.md for the schema
-hooks/                Client hooks (useFavourites)
-lib/                  Data access + validation, favourites store, formatters
-public/artwork/       designs/ (design SVGs), illustrations/, placeholders/ — see ARTWORK.md
+hooks/                Client hooks (useFavourites, useExploreState)
+lib/                  Data access + validation, explore logic, favourites store, formatters
+tests/                Node test runner tests; tests/browser for browser checks
+public/artwork/       designs/ (design SVGs), guides/ (dot grids + steps), illustrations/,
+                      placeholders/ — see ARTWORK.md
+public/og/designs/    1200×630 PNG link previews (npm run images)
+proxy.js              Real 404 status for unknown /kolam/<slug> URLs
 public/icons/         PWA icons (generated from assets/brand)
 public/sw.js          Service worker
 assets/brand/         Source SVGs for icons
-scripts/              Artwork generator (mirror-curve sikku kolam)
+scripts/              Artwork + guide generator (mirror-curve sikku kolam), share images
 ```
 
 ## Content rules

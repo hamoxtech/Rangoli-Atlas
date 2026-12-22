@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<title>Dot grid of 16 dots in 4 rows of 4, with no lines drawn</title>
+<rect width="600" height="600" fill="#fbf8f2"/>
+<g fill="none" stroke-width="8.19" stroke-linecap="round" stroke-linejoin="round"></g>
+<g fill="#2a1f1a"><circle cx="111.00" cy="111.00" r="8.60"/><circle cx="237.00" cy="111.00" r="8.60"/><circle cx="363.00" cy="111.00" r="8.60"/><circle cx="489.00" cy="111.00" r="8.60"/><circle cx="111.00" cy="237.00" r="8.60"/><circle cx="237.00" cy="237.00" r="8.60"/><circle cx="363.00" cy="237.00" r="8.60"/><circle cx="489.00" cy="237.00" r="8.60"/><circle cx="111.00" cy="363.00" r="8.60"/><circle cx="237.00" cy="363.00" r="8.60"/><circle cx="363.00" cy="363.00" r="8.60"/><circle cx="489.00" cy="363.00" r="8.60"/><circle cx="111.00" cy="489.00" r="8.60"/><circle cx="237.00" cy="489.00" r="8.60"/><circle cx="363.00" cy="489.00" r="8.60"/><circle cx="489.00" cy="489.00" r="8.60"/></g>
+</svg>

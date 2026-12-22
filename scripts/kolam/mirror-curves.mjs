@@ -162,35 +162,110 @@ export function placeMirrors(grid, { seed, density, symmetry }) {
   return mirrors;
 }
 
-/** Smooth SVG path: quadratic curves between segment midpoints. */
-export function curveToPath(points, scale, offset) {
-  const p = ([x, y]) => [(x * scale + offset).toFixed(2), (y * scale + offset).toFixed(2)];
-  const mid = (a, b) => [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
-  const n = points.length;
-  let d = `M${p(mid(points[n - 1], points[0])).join(" ")}`;
-  for (let i = 0; i < n; i++) {
-    d += `Q${p(points[i]).join(" ")} ${p(mid(points[i], points[(i + 1) % n])).join(" ")}`;
-  }
-  return `${d}Z`;
-}
-
-export function renderSvg(grid, curves, { size = 800, background, ink, title }) {
+/** Pixel mapping that centres the grid in a square canvas. */
+function frame(grid, size) {
   const extent = Math.max(grid.width, grid.height) * 2;
   const margin = size * 0.08;
   const scale = (size - margin * 2) / extent;
   const ox = margin + ((extent - grid.width * 2) * scale) / 2;
   const oy = margin + ((extent - grid.height * 2) * scale) / 2;
-  const stroke = Math.max(2.5, scale * 0.13);
-  const pathFor = (pts) =>
-    curveToPath(pts.map(([x, y]) => [x + (ox - margin) / scale, y + (oy - margin) / scale]), scale, margin);
-  const dots = grid.dots
-    .map(([i, j]) => `<circle cx="${((2 * i + 1) * scale + ox).toFixed(2)}" cy="${((2 * j + 1) * scale + oy).toFixed(2)}" r="${(stroke * 0.9).toFixed(2)}"/>`)
-    .join("");
+  return {
+    px: ([x, y]) => [x * scale + ox, y * scale + oy],
+    stroke: Math.max(2.5, scale * 0.13),
+  };
+}
+
+const fmt = (point) => point.map((v) => v.toFixed(2)).join(" ");
+
+/**
+ * Smooth SVG path through a traced line: quadratic curves between segment
+ * midpoints, with the turning points as control points. `from`/`to` draw
+ * only part of the line (used for step-by-step guides).
+ */
+export function pathData(points, px, from = 0, to = points.length) {
+  const n = points.length;
+  const mid = (i) => {
+    const a = points[(i + n) % n];
+    const b = points[(i + 1 + n) % n];
+    return [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
+  };
+  let d = `M${fmt(px(mid(from - 1)))}`;
+  for (let i = from; i < to; i++) d += `Q${fmt(px(points[i]))} ${fmt(px(mid(i)))}`;
+  return from === 0 && to === n ? `${d}Z` : d;
+}
+
+/** Number of distinct dots a traced line passes around. */
+export function dotsAround(points) {
+  const seen = new Set();
+  points.forEach((p, i) => {
+    const q = points[(i + 1) % points.length];
+    // Of the two corners beside a diagonal segment, the odd-odd one is the dot.
+    const corner = p[0] % 2 === 1 ? [p[0], q[1]] : [q[0], p[1]];
+    seen.add(corner.join(","));
+  });
+  return seen.size;
+}
+
+function dotsSvg(grid, px, r, fill) {
+  return `<g fill="${fill}">${grid.dots
+    .map(([i, j]) => {
+      const [cx, cy] = px([2 * i + 1, 2 * j + 1]);
+      return `<circle cx="${cx.toFixed(2)}" cy="${cy.toFixed(2)}" r="${r.toFixed(2)}"/>`;
+    })
+    .join("")}</g>`;
+}
+
+/**
+ * Finished artwork. `ink` is one colour, or a list used loop by loop (dots
+ * take the first), for designs drawn in several coloured powders.
+ */
+export function renderSvg(grid, curves, { size = 800, background, ink, title }) {
+  const inks = Array.isArray(ink) ? ink : [ink];
+  const { px, stroke } = frame(grid, size);
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${size} ${size}" width="${size}" height="${size}">
 <title>${title}</title>
 <rect width="${size}" height="${size}" fill="${background}"/>
-<g fill="none" stroke="${ink}" stroke-width="${stroke.toFixed(2)}" stroke-linecap="round" stroke-linejoin="round">${curves.map((c) => `<path d="${pathFor(c)}"/>`).join("")}</g>
-<g fill="${ink}">${dots}</g>
+<g fill="none" stroke-width="${stroke.toFixed(2)}" stroke-linecap="round" stroke-linejoin="round">${curves.map((c, i) => `<path stroke="${inks[i % inks.length]}" d="${pathData(c, px)}"/>`).join("")}</g>
+${dotsSvg(grid, px, stroke * 0.9, inks[0])}
+</svg>
+`;
+}
+
+/** Guide palette: printable ink on paper, the new part of the line in terracotta. */
+export const GUIDE = { paper: "#fbf8f2", dot: "#2a1f1a", done: "#c9bba7", current: "#a84a28" };
+
+/**
+ * One instruction stage on paper. `done` and `current` are lists of
+ * [curveIndex, from, to] ranges; `marker` = [curveIndex, from] draws a start
+ * point and an arrow showing which way to go.
+ */
+export function renderGuideSvg(grid, curves, { size = 600, title, done = [], current = [], marker = null }) {
+  const { px, stroke } = frame(grid, size);
+  const draw = (ranges, colour) =>
+    ranges.map(([c, from, to]) => `<path stroke="${colour}" d="${pathData(curves[c], px, from, to)}"/>`).join("");
+  let markerSvg = "";
+  if (marker) {
+    const [c, from] = marker;
+    const points = curves[c];
+    const n = points.length;
+    const a = points[(from - 1 + n) % n];
+    const b = points[from % n];
+    const start = px([(a[0] + b[0]) / 2, (a[1] + b[1]) / 2]);
+    const toward = px(b);
+    const len = Math.hypot(toward[0] - start[0], toward[1] - start[1]);
+    const [ux, uy] = [(toward[0] - start[0]) / len, (toward[1] - start[1]) / len];
+    const tip = [start[0] + ux * len * 0.75, start[1] + uy * len * 0.75];
+    const w = stroke * 1.6;
+    const back = [tip[0] - ux * w * 1.6, tip[1] - uy * w * 1.6];
+    const left = [back[0] - uy * w, back[1] + ux * w];
+    const right = [back[0] + uy * w, back[1] - ux * w];
+    markerSvg = `<circle cx="${start[0].toFixed(2)}" cy="${start[1].toFixed(2)}" r="${(stroke * 2).toFixed(2)}" fill="none" stroke="${GUIDE.current}" stroke-width="${(stroke * 0.8).toFixed(2)}"/><path fill="${GUIDE.current}" d="M${fmt(tip)}L${fmt(left)}L${fmt(right)}Z"/>`;
+  }
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${size} ${size}" width="${size}" height="${size}">
+<title>${title}</title>
+<rect width="${size}" height="${size}" fill="${GUIDE.paper}"/>
+<g fill="none" stroke-width="${stroke.toFixed(2)}" stroke-linecap="round" stroke-linejoin="round">${draw(done, GUIDE.done)}${draw(current, GUIDE.current)}</g>
+${dotsSvg(grid, px, stroke * 1.05, GUIDE.dot)}${markerSvg}
 </svg>
 `;
 }

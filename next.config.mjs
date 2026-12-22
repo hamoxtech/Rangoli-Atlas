@@ -16,6 +16,15 @@ const nextConfig = {
       },
     },
   },
+  async redirects() {
+    return [
+      // Design pages moved from /designs/<slug> to /kolam/<slug>. /designs
+      // itself (Explore) is unaffected: :slug needs a path segment.
+      { source: "/designs/:slug", destination: "/kolam/:slug", permanent: true },
+      // Someone trimming a design URL back to /kolam lands on Explore.
+      { source: "/kolam", destination: "/designs", permanent: false },
+    ];
+  },
   async headers() {
     return [
       {

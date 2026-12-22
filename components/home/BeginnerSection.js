@@ -31,7 +31,7 @@ export default function BeginnerSection({ title, intro, steps, designs }) {
               </li>
             ))}
           </ol>
-          <TextLink href="/designs#beginner" className="mt-6">
+          <TextLink href="/designs?difficulty=beginner" className="mt-6">
             See all beginner designs
           </TextLink>
         </div>
