@@ -19,7 +19,7 @@ export default function FavouritesLink({ href, label }) {
       {count > 0 && (
         <span
           aria-hidden="true"
-          className="absolute top-1.5 right-1 min-w-[1.1rem] rounded-full bg-terracotta px-1 text-center text-[0.65rem] leading-[1.1rem] font-bold text-white"
+          className="absolute top-1.5 right-1 min-w-[1.1rem] rounded-full bg-terracotta px-1 text-center text-[0.65rem] leading-[1.1rem] font-semibold text-white"
         >
           {count}
         </span>

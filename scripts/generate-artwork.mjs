@@ -1,5 +1,5 @@
 /**
- * Regenerates the Dot & Lines generated Sikku Kolam artwork, and for each
+ * Regenerates the Rangoli Atlas generated Sikku Kolam artwork, and for each
  * design its dot grid and step-by-step guide (data/guides.json). Guides are
  * derived from the traced line itself, so they describe the real structure.
  *

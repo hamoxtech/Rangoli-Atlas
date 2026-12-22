@@ -12,7 +12,7 @@ export default function EmptyResults({ suggestions, unpublished, onClearAll }) {
         {unpublished.length > 0 && (
           <p className="mt-3 text-ink-muted">
             We haven&apos;t published any {unpublished.join(" or ")} designs yet. Only artwork we have
-            permission to share goes into the sketchbook.
+            permission to share goes into the atlas.
           </p>
         )}
         {suggestions.length > 0 ? (

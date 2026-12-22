@@ -23,9 +23,12 @@ export default function OccasionCollections({ occasions }) {
               >
                 <div className="aspect-square w-24 shrink-0 overflow-hidden bg-paper-deep sm:w-28 lg:w-full">
                   {occasion.image && (
+                    // Decorative: the link's text already names the occasion, and
+                    // this artwork has full alt text on its own design page.
                     <Image
                       src={occasion.image.src}
                       alt=""
+                      data-decorative=""
                       width={occasion.image.width}
                       height={occasion.image.height}
                       unoptimized

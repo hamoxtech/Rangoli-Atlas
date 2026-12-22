@@ -3,6 +3,7 @@ import ButtonLink from "@/components/ui/ButtonLink";
 import ArtworkImage from "@/components/ui/ArtworkImage";
 import Container from "@/components/ui/Container";
 import { formatDots, formatLoops } from "@/lib/format";
+import { SITE } from "@/constants/site";
 import { designPath } from "@/lib/routes";
 
 export default function Hero({ design, categoryName, designCount }) {
@@ -12,23 +13,24 @@ export default function Hero({ design, categoryName, designCount }) {
         <div className="lg:col-span-6">
           <p className="eyebrow flex items-center gap-2">
             <span className="size-1.5 rounded-full bg-mustard" aria-hidden="true" />
-            Rangoli &amp; Kolam sketchbook
+            {SITE.tagline}
           </p>
           <h1 id="hero-heading" className="mt-4 text-[2.9rem] leading-[0.98] sm:text-6xl lg:text-[4.6rem]">
-            A little creativity starts with a <em className="text-terracotta">dot.</em>
+            A curated <em className="text-terracotta not-italic">atlas</em> of Rangoli and Kolam.
           </h1>
           <p className="mt-6 max-w-lg text-lg leading-relaxed text-ink-muted">
-            Find a Kolam or Rangoli for today, see the dot grid it is built on, and save or download it
-            to draw at your door. Free, with no account needed.
+            Discover traditional and contemporary designs, learn the patterns behind them and
+            download them free for inspiration and practice. No account needed.
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <ButtonLink href="/designs">Explore Designs</ButtonLink>
-            <ButtonLink href="/categories#kolam" variant="secondary">
-              Discover Kolam
+            <ButtonLink href="/categories" variant="secondary">
+              Browse styles
             </ButtonLink>
           </div>
           <p className="mt-6 text-sm text-ink-muted">
-            {designCount} designs to start with, each one free to download.
+            {designCount} designs so far, each free to download. The atlas grows as artists share their
+            work.
           </p>
         </div>
 

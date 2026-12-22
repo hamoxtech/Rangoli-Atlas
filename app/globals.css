@@ -78,7 +78,7 @@ html:has(dialog[open]) {
   overflow: hidden;
 }
 
-/* Sketchbook dot-grid surface, used sparingly. */
+/* Dot-grid surface, used sparingly. */
 @utility bg-dot-grid {
   background-image: radial-gradient(var(--dot) 1.1px, transparent 1.1px);
   background-size: 24px 24px;

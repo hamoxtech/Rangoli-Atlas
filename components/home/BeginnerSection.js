@@ -20,7 +20,7 @@ export default function BeginnerSection({ title, intro, steps, designs }) {
               <li key={step.title} className="grid grid-cols-[2.5rem_1fr] gap-3">
                 <span
                   aria-hidden="true"
-                  className="font-display text-3xl leading-none text-terracotta italic"
+                  className="font-display text-3xl leading-none text-terracotta"
                 >
                   {index + 1}
                 </span>

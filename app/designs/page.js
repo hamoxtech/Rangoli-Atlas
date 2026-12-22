@@ -6,12 +6,14 @@ import PageHeader from "@/components/ui/PageHeader";
 import { getExploreConfig, getExploreRecords } from "@/lib/data";
 import { emptyState, findDesigns } from "@/lib/explore";
 import { formatDesignCount } from "@/lib/format";
+import { pageMetadata } from "@/lib/metadata";
 
-export const metadata = {
-  title: "Explore designs",
+export const metadata = pageMetadata({
+  title: "Explore Kolam and Rangoli designs",
   description:
     "Search and filter Kolam and Rangoli designs by style, difficulty, dots across, colour and occasion. Every design is free to download.",
-};
+  path: "/designs",
+});
 
 /**
  * Shown in the static HTML until the gallery reads the URL in the browser:

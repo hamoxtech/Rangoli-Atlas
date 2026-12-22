@@ -3,11 +3,17 @@
  * manifest, header and footer.
  */
 export const SITE = {
-  name: "Dot & Lines",
-  shortName: "Dot & Lines",
-  tagline: "A sketchbook of Rangoli and Kolam",
+  name: "Rangoli Atlas",
+  shortName: "Rangoli Atlas",
+  tagline: "Discover. Create. Celebrate.",
+  // What the site is, in a few words (home page title, share card).
+  descriptor: "Rangoli and Kolam designs",
+  // Default meta description (kept under 160 characters).
   description:
-    "Discover Rangoli and Kolam designs, see the dot grid behind each one, and save or download the ones you want to draw.",
+    "A curated library of Rangoli and Kolam designs. Discover traditional and contemporary patterns, learn how they are drawn and download them free.",
+  // Full positioning, for the About page and documentation.
+  summary:
+    "Rangoli Atlas is a digital collection and discovery platform for traditional and contemporary Rangoli, Kolam, Pulli Kolam, Sikku Kolam, Kolangal, colourful Rangoli patterns and festival artwork. It helps people discover beautiful designs, learn traditional patterns, explore colour combinations and download designs for inspiration and practice.",
   locale: "en_IN",
   // Takedown/contact address shown on the About page. Unset = not shown.
   contactEmail: process.env.NEXT_PUBLIC_CONTACT_EMAIL || null,

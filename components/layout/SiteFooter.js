@@ -38,7 +38,9 @@ export default function SiteFooter() {
             {SITE.name}
           </p>
           <p className="mt-3 text-sm leading-relaxed text-ink-muted">
-            {SITE.tagline}. Free to use, with no account needed. Every design is credited.
+            <span className="block font-medium text-ink">{SITE.tagline}</span>
+            A curated library of Rangoli and Kolam designs. Free to use, with no account needed. Every
+            design is credited.
           </p>
         </div>
         <FooterColumn title="Navigate" items={FOOTER_NAV} />

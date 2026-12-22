@@ -11,7 +11,7 @@ export default function Logo() {
     >
       <LogoMark className="size-7" />
       <span className="font-display text-[1.65rem] leading-none font-semibold tracking-tight">
-        Dot <span className="text-terracotta italic">&amp;</span> Lines
+        Rangoli <span className="text-terracotta">Atlas</span>
       </span>
     </Link>
   );

@@ -1,26 +1,35 @@
-import { SITE } from "@/constants/site";
-import { getCategories, getDesigns, getOccasions } from "@/lib/data";
+import { getCategories, getDesigns, getDesignsByCategory, getDesignsByOccasion, getOccasions } from "@/lib/data";
+import { absoluteUrl } from "@/lib/metadata";
 import { designPath } from "@/lib/routes";
 
-const absolute = (path) => new URL(path, SITE.url).toString();
-
-/** Every public page, built from the JSON data. Design entries list their artwork for image search. */
+/**
+ * Every indexable page, built from the JSON data. Styles and occasions with
+ * no designs yet are left out (those pages are noindex until they have
+ * designs). Design entries list their artwork for image search.
+ */
 export default function sitemap() {
   const designs = getDesigns();
-  const latest = designs.map((design) => design.addedOn).sort().at(-1);
-  const page = (path, lastModified = latest) => ({ url: absolute(path), lastModified });
+  const latest = (list) => list.map((design) => design.addedOn).sort().at(-1);
+  const newest = latest(designs);
+  const page = (path, lastModified = newest) => ({ url: absoluteUrl(path), lastModified });
 
   return [
     page("/"),
     page("/designs"),
     page("/categories"),
-    ...getCategories().map((category) => page(`/categories/${category.slug}`)),
+    ...getCategories()
+      .map((category) => [category, getDesignsByCategory(category.slug)])
+      .filter(([, list]) => list.length > 0)
+      .map(([category, list]) => page(`/categories/${category.slug}`, latest(list))),
     page("/occasions"),
-    ...getOccasions().map((occasion) => page(`/occasions/${occasion.slug}`)),
+    ...getOccasions()
+      .map((occasion) => [occasion, getDesignsByOccasion(occasion.slug)])
+      .filter(([, list]) => list.length > 0)
+      .map(([occasion, list]) => page(`/occasions/${occasion.slug}`, latest(list))),
     page("/about"),
     ...designs.map((design) => ({
       ...page(designPath(design.slug), design.addedOn),
-      images: [absolute(design.artwork.src)],
+      images: [absoluteUrl(design.artwork.src)],
     })),
   ];
 }

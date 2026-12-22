@@ -143,7 +143,7 @@ await check("favourite button saves without navigating; card click navigates", a
   await waitFor(`!document.querySelector('main ul button[aria-pressed]').disabled`, "hydrated");
   await clickAt('main ul li:first-child button[aria-pressed]'); await sleep(250);
   eq(await evaluate(`location.pathname`), "/designs", "still on Explore");
-  eq(await evaluate(`localStorage.getItem('dot-and-lines:favourites:v1')`), JSON.stringify([first]), "saved");
+  eq(await evaluate(`localStorage.getItem('rangoli-atlas:favourites:v1')`), JSON.stringify([first]), "saved");
   eq(await evaluate(`document.querySelector('main ul li:first-child button[aria-pressed]').getAttribute('aria-pressed')`), "true", "pressed");
   eq(await evaluate(`document.querySelector('header a[aria-label^="Saved designs"]').getAttribute('aria-label')`), "Saved designs (1)", "header count");
   await clickAt('main ul li:nth-child(2) img');
@@ -176,7 +176,7 @@ await check("a link to Explore with new params updates the gallery (search box f
   await goto("/designs");
   await clickAt('input[type=search]');
   await send("Input.insertText", { text: "pongal" }); await sleep(500);
-  await clickAt('header a[aria-label="Dot & Lines, home"]');
+  await clickAt('header a[aria-label="Rangoli Atlas, home"]');
   await waitFor(`location.pathname === '/'`, "home");
   await sleep(300);
   await clickAt('a[href="/designs?difficulty=beginner"]');
@@ -250,7 +250,7 @@ await check("design page: save updates the header count; download points at a re
   await evaluate(`document.querySelector('main button[aria-pressed]').setAttribute('data-s','1')`);
   await clickAt('[data-s="1"]'); await sleep(200);
   eq(await evaluate(`document.querySelector('[data-s="1"]').getAttribute('aria-pressed')`), "true", "pressed");
-  eq(await evaluate(`JSON.parse(localStorage.getItem('dot-and-lines:favourites:v1')).includes('${DETAIL}')`), true, "stored");
+  eq(await evaluate(`JSON.parse(localStorage.getItem('rangoli-atlas:favourites:v1')).includes('${DETAIL}')`), true, "stored");
   const dl = await evaluate(`(async () => { const a = [...document.querySelectorAll('a[download]')].find(a => a.textContent.includes('Download SVG')); const r = await fetch(a.href); return [a.getAttribute('download'), r.status, (await r.text()).startsWith('<svg')]; })()`);
   eq(dl, [`${DETAIL}.svg`, 200, true], "download");
   await evaluate(`localStorage.clear()`);
@@ -278,6 +278,14 @@ await check("design page on a phone: artwork near the top, no sideways scroll", 
     const top = await evaluate(`document.querySelector('main img').getBoundingClientRect().top`);
     if (top > 420) throw new Error(`${slug}: artwork starts at ${top}px`);
   }
+});
+
+await check("designs saved before the rename are kept (old key migrated)", async () => {
+  await evaluate(`localStorage.clear(); localStorage.setItem('dot-and-lines:favourites:v1', JSON.stringify(['${DETAIL}']))`);
+  await openPage(`/kolam/${DETAIL}`);
+  eq(await evaluate(`document.querySelector('main button[aria-pressed]').getAttribute('aria-pressed')`), "true", "still saved");
+  eq(await evaluate(`[localStorage.getItem('rangoli-atlas:favourites:v1'), localStorage.getItem('dot-and-lines:favourites:v1')]`), [JSON.stringify([DETAIL]), null], "moved to the new key");
+  await evaluate(`localStorage.clear()`);
 });
 
 await check("unknown design URL shows the not-found page", async () => {

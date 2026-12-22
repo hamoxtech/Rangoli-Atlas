@@ -9,7 +9,7 @@ export default function FeaturedDesigns({ designs }) {
         <SectionHeading
           id="featured-heading"
           eyebrow="Featured"
-          title="From the sketchbook"
+          title="From the collection"
           description="Each design shows its dot grid, so you know what you are taking on before you start."
           action={{ href: "/designs", label: "Explore all designs" }}
         />

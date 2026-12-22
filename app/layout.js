@@ -3,13 +3,15 @@ import SiteFooter from "@/components/layout/SiteFooter";
 import SiteHeader from "@/components/layout/SiteHeader";
 import ServiceWorkerRegister from "@/components/pwa/ServiceWorkerRegister";
 import { SITE, THEME_COLOR } from "@/constants/site";
+import { DEFAULT_SHARE_IMAGE, SITE_TITLE } from "@/lib/metadata";
 import "./globals.css";
 
 // Display: Cormorant Garamond, a refined book serif for editorial headings.
 const display = Cormorant_Garamond({
   subsets: ["latin"],
-  weight: ["500", "600", "700"],
-  style: ["normal", "italic"],
+  // Variable font: one file covers every weight used. No italic: it was a
+  // 39 KB download on every page for the logo's ampersand alone.
+  style: ["normal"],
   variable: "--font-display-face",
   display: "swap",
 });
@@ -17,7 +19,7 @@ const display = Cormorant_Garamond({
 // Body and UI: Mukta, designed by Ek Type in India; clear at small sizes.
 const body = Mukta({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+  weight: ["400", "500", "600"],
   variable: "--font-body",
   display: "swap",
 });
@@ -25,24 +27,26 @@ const body = Mukta({
 export const metadata = {
   metadataBase: new URL(SITE.url),
   title: {
-    default: `${SITE.name} — ${SITE.tagline}`,
+    default: SITE_TITLE,
     template: `%s · ${SITE.name}`,
   },
   description: SITE.description,
   applicationName: SITE.name,
-  keywords: ["rangoli", "kolam", "pulli kolam", "sikku kolam", "kolangal", "dot rangoli"],
   appleWebApp: {
     capable: true,
     title: SITE.shortName,
     statusBarStyle: "default",
   },
+  // Fallbacks only: every page sets its own through pageMetadata().
   openGraph: {
     type: "website",
     siteName: SITE.name,
     locale: SITE.locale,
-    title: SITE.name,
+    title: SITE_TITLE,
     description: SITE.description,
+    images: [DEFAULT_SHARE_IMAGE],
   },
+  twitter: { card: "summary_large_image", images: [DEFAULT_SHARE_IMAGE] },
 };
 
 export const viewport = {

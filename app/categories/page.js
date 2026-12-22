@@ -5,11 +5,13 @@ import PageHeader from "@/components/ui/PageHeader";
 import SectionHeading from "@/components/ui/SectionHeading";
 import { getCategoriesByFamily, getDesignsByCategory, getFamilies, resolveImage } from "@/lib/data";
 import { formatDesignCount } from "@/lib/format";
+import { pageMetadata } from "@/lib/metadata";
 
-export const metadata = {
-  title: "Categories",
-  description: "Pulli Kolam, Sikku Kolam, Freehand Rangoli and Colour Rangoli: what makes each style distinct.",
-};
+export const metadata = pageMetadata({
+  title: "Kolam and Rangoli styles",
+  description: "Pulli Kolam, Sikku Kolam, Freehand Rangoli and Colour Rangoli: what makes each style distinct, and how to start drawing it.",
+  path: "/categories",
+});
 
 export default function CategoriesPage() {
   const families = getFamilies();

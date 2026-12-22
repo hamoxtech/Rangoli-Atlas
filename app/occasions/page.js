@@ -3,11 +3,13 @@ import PageHeader from "@/components/ui/PageHeader";
 import TaxonomyCard from "@/components/ui/TaxonomyCard";
 import { getDesignsByOccasion, getOccasions } from "@/lib/data";
 import { formatDesignCount } from "@/lib/format";
+import { pageMetadata } from "@/lib/metadata";
 
-export const metadata = {
-  title: "Occasions",
-  description: "Find Rangoli and Kolam designs for Pongal, Diwali, Margazhi, weddings and every day.",
-};
+export const metadata = pageMetadata({
+  title: "Kolam and Rangoli designs by occasion",
+  description: "Find Rangoli and Kolam designs for Pongal, Diwali, Tamil New Year, Margazhi mornings, weddings and the daily doorstep.",
+  path: "/occasions",
+});
 
 export default function OccasionsPage() {
   const occasions = getOccasions();

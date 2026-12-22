@@ -1,10 +1,15 @@
+import Breadcrumbs from "@/components/ui/Breadcrumbs";
 import Container from "@/components/ui/Container";
 
-/** Title block shared by every inner page. Renders the page's only <h1>. */
-export default function PageHeader({ eyebrow, title, description, children }) {
+/**
+ * Title block shared by every inner page. Renders the page's only <h1>, and
+ * an optional breadcrumb trail ([{ label, href }], current page last).
+ */
+export default function PageHeader({ eyebrow, title, description, breadcrumbs, children }) {
   return (
     <header className="border-b border-rule">
       <Container className="py-10 sm:py-14">
+        {breadcrumbs && <Breadcrumbs items={breadcrumbs} className="mb-6" />}
         {eyebrow && (
           <p className="eyebrow flex items-center gap-2">
             <span className="size-1.5 rounded-full bg-mustard" aria-hidden="true" />

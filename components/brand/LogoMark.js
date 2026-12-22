@@ -1,28 +1,37 @@
-const DOTS = [8, 16, 24].flatMap((y) => [8, 16, 24].map((x) => [x, y]));
+import { BRAND_MARK } from "@/constants/brand-mark";
 
 /**
- * Brand mark: a 3×3 dot grid with a single line around the centre.
- * It is a logo, not a catalogued Kolam design.
+ * Rangoli Atlas mark: a five-dot sikku kolam, one line forming four petals
+ * that point like a compass rose, with a mustard centre. Geometry comes from
+ * scripts/generate-brand.mjs, which also draws the app icons from it.
+ * It is a logo, not a catalogued design.
  */
 export default function LogoMark({ className = "size-8", title }) {
+  const [cx, cy] = BRAND_MARK.centre;
   return (
     <svg
-      viewBox="0 0 32 32"
+      viewBox={BRAND_MARK.viewBox}
       className={className}
       role={title ? "img" : undefined}
       aria-hidden={title ? undefined : true}
       aria-label={title}
     >
-      {DOTS.map(([cx, cy]) => (
-        <circle key={`${cx}-${cy}`} cx={cx} cy={cy} r="1.6" fill="currentColor" />
-      ))}
       <path
-        d="M16 11.75Q20.25 11.75 20.25 16Q20.25 20.25 16 20.25Q11.75 20.25 11.75 16Q11.75 11.75 16 11.75Z"
+        d={BRAND_MARK.path}
         fill="none"
         stroke="var(--terracotta)"
-        strokeWidth="1.5"
+        strokeWidth={BRAND_MARK.strokeWidth}
         strokeLinejoin="round"
       />
+      {BRAND_MARK.dots.map(([x, y]) => (
+        <circle
+          key={`${x}-${y}`}
+          cx={x}
+          cy={y}
+          r={BRAND_MARK.dotRadius}
+          fill={x === cx && y === cy ? "var(--mustard)" : "currentColor"}
+        />
+      ))}
     </svg>
   );
 }

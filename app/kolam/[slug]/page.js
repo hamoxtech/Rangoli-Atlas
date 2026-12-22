@@ -13,7 +13,6 @@ import Icon from "@/components/ui/Icon";
 import JsonLd from "@/components/ui/JsonLd";
 import SectionHeading from "@/components/ui/SectionHeading";
 import { LICENSES } from "@/constants/designs";
-import { SITE } from "@/constants/site";
 import {
   getCategory,
   getDesign,
@@ -25,7 +24,8 @@ import {
   toDesignSummary,
 } from "@/lib/data";
 import { formatDifficulty } from "@/lib/format";
-import { designPath, designShareImagePath } from "@/lib/routes";
+import { absoluteUrl, breadcrumbJsonLd, designShareImage, pageMetadata } from "@/lib/metadata";
+import { designPath } from "@/lib/routes";
 import { designDescription, designTitle } from "@/lib/seo";
 
 /** Every design in data/designs.json is prerendered; other slugs 404. */
@@ -41,22 +41,16 @@ async function loadDesign(params) {
 
 export async function generateMetadata({ params }) {
   const { design, category } = await loadDesign(params);
-  const title = designTitle(design, category.name);
-  const description = designDescription(design, category.name, formatDifficulty(design.difficulty));
-  const path = designPath(design.slug);
-  const images = [
-    { url: designShareImagePath(design.slug), width: 1200, height: 630, alt: design.artwork.alt, type: "image/png" },
-  ];
-  return {
-    title,
-    description,
-    alternates: { canonical: path },
-    openGraph: { type: "article", siteName: SITE.name, locale: SITE.locale, url: path, title, description, images },
-    twitter: { card: "summary_large_image", title, description, images },
-  };
+  return pageMetadata({
+    title: designTitle(design, category.name),
+    description: designDescription(design, category.name, formatDifficulty(design.difficulty)),
+    path: designPath(design.slug),
+    image: designShareImage(design),
+    type: "article",
+  });
 }
 
-const absolute = (path) => new URL(path, SITE.url).toString();
+const absolute = absoluteUrl;
 
 /** Breadcrumbs + image licence details, for search results and image search. */
 function structuredData({ design, category, crumbs, description }) {
@@ -64,15 +58,7 @@ function structuredData({ design, category, crumbs, description }) {
   return {
     "@context": "https://schema.org",
     "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        itemListElement: crumbs.map((crumb, index) => ({
-          "@type": "ListItem",
-          position: index + 1,
-          name: crumb.label,
-          item: absolute(crumb.href),
-        })),
-      },
+      breadcrumbJsonLd(crumbs),
       {
         "@type": "ImageObject",
         "@id": `${absolute(designPath(design.slug))}#artwork`,
@@ -80,7 +66,7 @@ function structuredData({ design, category, crumbs, description }) {
         description,
         caption: design.artwork.alt,
         contentUrl: absolute(design.artwork.src),
-        thumbnailUrl: absolute(designShareImagePath(design.slug)),
+        thumbnailUrl: absolute(designShareImage(design).url),
         encodingFormat: "image/svg+xml",
         width: design.artwork.width,
         height: design.artwork.height,
