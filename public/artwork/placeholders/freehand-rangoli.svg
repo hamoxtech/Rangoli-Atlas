@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+<title>Placeholder: Freehand Rangoli artwork needed</title>
+<rect width="800" height="800" fill="#efe6d6"/>
+<rect x="40" y="40" width="720" height="720" fill="none" stroke="#b9a88f" stroke-width="3" stroke-dasharray="14 12"/>
+<g fill="#6b5d52" font-family="system-ui, sans-serif" text-anchor="middle">
+<text x="400" y="372" font-size="34" font-weight="700" letter-spacing="6">PLACEHOLDER</text>
+<text x="400" y="424" font-size="30">Freehand Rangoli artwork needed</text>
+<text x="400" y="470" font-size="22" fill="#8a7b6d">See ARTWORK.md</text>
+</g>
+</svg>

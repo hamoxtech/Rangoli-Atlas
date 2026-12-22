@@ -1,0 +1,63 @@
+[
+  {
+    "slug": "pulli-kolam",
+    "name": "Pulli Kolam",
+    "family": "kolam",
+    "aliases": ["Dot Kolam"],
+    "summary": "Kolam drawn on a grid of dots, with lines that join the dots or curve around them.",
+    "description": "\"Pulli\" means dot. The artist first places a grid of dots, then draws lines that connect them or loop around them. The layout of the dots, such as a square or a diamond that narrows at the ends, shapes the finished design. Sikku kolam is one family of pulli kolam.",
+    "image": { "src": "/artwork/illustrations/pulli-dot-grid.svg", "alt": "A diamond-shaped grid of white dots on a dark ground", "placeholder": false },
+    "howTo": [
+      "Place the dots first, row by row, keeping the spacing even.",
+      "Draw the lines that join or circle the dots, working outwards from the centre.",
+      "Check that the pattern is balanced before closing the last lines."
+    ],
+    "order": 1
+  },
+  {
+    "slug": "sikku-kolam",
+    "name": "Sikku Kolam",
+    "family": "kolam",
+    "aliases": ["Chikku Kolam", "Knot Kolam"],
+    "summary": "Lines weave around the dots without touching them, like a knot.",
+    "description": "\"Sikku\" means knot or tangle. The line loops around each dot and never passes through it, forming one or more closed loops that return to where they began. Wherever two lines meet, they cross straight over each other.",
+    "image": { "design": "diamond-of-twenty-five" },
+    "howTo": [
+      "Place the dots exactly as the design shows. Count each row.",
+      "Start anywhere on the line and keep it midway between neighbouring dots.",
+      "Curve around the outer dots and cross straight over at every meeting point.",
+      "Keep going until the line returns to where it started."
+    ],
+    "order": 2
+  },
+  {
+    "slug": "freehand-rangoli",
+    "name": "Freehand Rangoli",
+    "family": "rangoli",
+    "aliases": [],
+    "summary": "Flowing designs drawn without a dot grid: flowers, vines, lamps and birds.",
+    "description": "Freehand rangoli is drawn without guide dots, often starting from a central motif such as a flower or lamp and growing outwards. Outlines are usually drawn first and then filled with colour.",
+    "image": { "src": "/artwork/placeholders/freehand-rangoli.svg", "alt": "Placeholder: freehand rangoli artwork needed", "placeholder": true },
+    "howTo": [
+      "Mark the centre and lightly sketch the main motif.",
+      "Build outwards with repeating shapes such as petals or leaves.",
+      "Fill with colour from the centre out so you don't smudge finished areas."
+    ],
+    "order": 3
+  },
+  {
+    "slug": "colour-rangoli",
+    "name": "Colour Rangoli",
+    "family": "rangoli",
+    "aliases": ["Colourful Rangoli"],
+    "summary": "Designs filled with bright powders, often made for festivals and celebrations.",
+    "description": "Colour rangoli uses dyed powders, coloured rice or flower petals to fill an outlined design. Colours are chosen for contrast, so each shape stands out clearly from its neighbours.",
+    "image": { "src": "/artwork/placeholders/colour-rangoli.svg", "alt": "Placeholder: colour rangoli artwork needed", "placeholder": true },
+    "howTo": [
+      "Draw the full outline in white first.",
+      "Fill the largest areas, then the smaller details.",
+      "Finish by sharpening the edges with a thin line of white."
+    ],
+    "order": 4
+  }
+]

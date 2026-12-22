@@ -1,0 +1,57 @@
+{
+  "hero": {
+    "design": "forty-one-dot-diamond"
+  },
+  "browse": [
+    {
+      "category": "pulli-kolam"
+    },
+    {
+      "category": "sikku-kolam"
+    },
+    {
+      "category": "freehand-rangoli"
+    },
+    {
+      "category": "colour-rangoli"
+    },
+    {
+      "title": "Festival Designs",
+      "summary": "Designs for Pongal, Diwali, Tamil New Year and more.",
+      "href": "/occasions",
+      "image": {
+        "design": "three-loop-diamond"
+      }
+    }
+  ],
+  "featured": [
+    "twenty-five-dot-single-line",
+    "diamond-of-twenty-five",
+    "forty-nine-dot-lattice",
+    "five-loop-square"
+  ],
+  "occasions": [
+    "pongal",
+    "diwali",
+    "tamil-new-year",
+    "everyday"
+  ],
+  "beginner": {
+    "title": "Start with nine dots",
+    "intro": "Every kolam artist began with a small grid. You need a steady hand more than talent, and a few minutes each morning.",
+    "steps": [
+      {
+        "title": "Practise the dots",
+        "body": "Place a 3 × 3 grid with even spacing. Chalk on paper works, or rice flour pinched between finger and thumb at the doorstep."
+      },
+      {
+        "title": "Trace one line",
+        "body": "Choose a design drawn with one continuous line. Follow it with your finger first, keeping midway between the dots."
+      },
+      {
+        "title": "Grow the grid",
+        "body": "Once nine dots feel easy, move to thirteen and twenty, then the larger diamonds."
+      }
+    ]
+  }
+}
