@@ -33,8 +33,11 @@ npm run test:a11y     # 360–1440 px: overflow, tap targets, contrast, alt, key
 npm run test:journeys # navigation, share, download, Saved designs, listings (SCALE_URL: pagination)
 npm run test:speed    # Explore search/filter speed at 30–5000 designs (Node)
 npm run test:scale    # builds copies with 30/100/500 synthetic designs; reports sizes
-npm run artwork # regenerate generated designs, dot grids, guides and share images
-npm run images  # regenerate share images only (after adding any artwork)
+npm run artwork # regenerate the sikku kolams, their guides, then all images
+node scripts/generate-library.mjs # regenerate the pulli kolams, colour and freehand rangolis
+node scripts/generate-library2.mjs # regenerate pookalam, flower decorations, cows, birds and borders
+npm run images  # watermarked public images from assets/source-images, then share images
+npm run images:process -- --dry-run # see what would change (also --only=, --force, --prune)
 npm run brand   # regenerate the logo mark geometry and all app icons
 ```
 
@@ -80,8 +83,9 @@ lib/                  Data access (data.js) + validation (validate-data.js), pub
                       page metadata, favourites store, formatters
 tests/                Node test runner tests; tests/browser for browser checks;
                       tests/scale for size and speed tests with synthetic catalogues
-public/artwork/       designs/ (design SVGs), guides/ (dot grids + steps), illustrations/,
-                      placeholders/ — see ARTWORK.md
+public/images/        Watermarked public images made by npm run images: kolams/, rangolis/,
+                      festivals/ (main + print + colourways), thumbnails/
+public/artwork/       guides/ (dot grids + steps), illustrations/ — see ARTWORK.md
 public/og/designs/    1200×630 PNG link previews (npm run images)
 proxy.js              Real 404 status for unknown designs, unpublished listings and
                       out-of-range /page/N URLs
@@ -89,9 +93,15 @@ public/icons/         PWA icons (npm run brand)
 public/sw.js          Service worker (hand-written, see "Offline and install")
 public/og/site.png    Site-wide link preview
 assets/brand/         Icon SVGs written by scripts/generate-brand.mjs
+assets/source-images/ Clean originals (never public, never modified): kolams/, rangolis/, festivals/
+assets/image-manifest.json  Hashes of every generated image (idempotent reruns)
+assets/unverified/    Artwork with unknown rights, listed in data/unverified.json; never published
 constants/brand-mark.js  Logo mark geometry (generated; used by LogoMark and the icons)
-scripts/              Content + file validation (validate-content.mjs), artwork + guide
-                      generator (mirror-curve sikku kolam), share images, brand and icons
+scripts/              Content + file validation (validate-content.mjs), generators
+                      (generate-artwork.mjs: sikku kolam; generate-library.mjs with kolam/
+                      and rangoli/: pulli kolam, colour and freehand rangoli), the image
+                      pipeline (process-images.mjs, images/: watermark, fingerprints),
+                      share images, brand and icons
 ```
 
 ## Growing the library

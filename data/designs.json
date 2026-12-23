@@ -20,10 +20,14 @@
       "layout": "3 × 3 square"
     },
     "loops": 1,
+    "artworkType": "generated",
+    "source": {
+      "file": "kolams/nine-dot-knot.svg"
+    },
     "artwork": {
-      "src": "/artwork/designs/nine-dot-knot.svg",
-      "width": 800,
-      "height": 800,
+      "src": "/images/kolams/nine-dot-knot.webp",
+      "width": 1600,
+      "height": 1600,
       "alt": "A single white line weaving around 9 dots arranged in a 3 × 3 square"
     },
     "description": "The smallest grid that still makes a satisfying knot. One line circles the corners and crosses through the middle. A good first sikku kolam.",
@@ -41,7 +45,17 @@
     ],
     "regions": [
       "tamil-nadu"
-    ]
+    ],
+    "thumbnail": {
+      "src": "/images/thumbnails/nine-dot-knot.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/kolams/nine-dot-knot-print.png",
+      "width": 2400,
+      "height": 2400
+    }
   },
   {
     "slug": "thirteen-dot-diamond",
@@ -64,10 +78,14 @@
       "layout": "1-3-5-3-1 diamond"
     },
     "loops": 1,
+    "artworkType": "generated",
+    "source": {
+      "file": "kolams/thirteen-dot-diamond.svg"
+    },
     "artwork": {
-      "src": "/artwork/designs/thirteen-dot-diamond.svg",
-      "width": 800,
-      "height": 800,
+      "src": "/images/kolams/thirteen-dot-diamond.webp",
+      "width": 1600,
+      "height": 1600,
       "alt": "A single white line weaving around 13 dots arranged in a 1-3-5-3-1 diamond"
     },
     "description": "A single line on a small diamond grid, with a loop at each of the four points. Quick to draw at the doorstep.",
@@ -85,7 +103,17 @@
     ],
     "regions": [
       "tamil-nadu"
-    ]
+    ],
+    "thumbnail": {
+      "src": "/images/thumbnails/thirteen-dot-diamond.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/kolams/thirteen-dot-diamond-print.png",
+      "width": 2400,
+      "height": 2400
+    }
   },
   {
     "slug": "woven-twenty",
@@ -108,10 +136,14 @@
       "layout": "5 × 4 rectangle"
     },
     "loops": 1,
+    "artworkType": "generated",
+    "source": {
+      "file": "kolams/woven-twenty.svg"
+    },
     "artwork": {
-      "src": "/artwork/designs/woven-twenty.svg",
-      "width": 800,
-      "height": 800,
+      "src": "/images/kolams/woven-twenty.webp",
+      "width": 1600,
+      "height": 1600,
       "alt": "A single white line weaving around 20 dots arranged in a 5 × 4 rectangle"
     },
     "description": "Five dots by four, and no turns inside the grid at all: the line runs diagonally, bounces off the edges and still visits every dot in one pass.",
@@ -129,7 +161,17 @@
     ],
     "regions": [
       "tamil-nadu"
-    ]
+    ],
+    "thumbnail": {
+      "src": "/images/thumbnails/woven-twenty.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/kolams/woven-twenty-print.png",
+      "width": 2400,
+      "height": 2400
+    }
   },
   {
     "slug": "twenty-five-dot-single-line",
@@ -153,10 +195,14 @@
       "layout": "5 × 5 square"
     },
     "loops": 1,
+    "artworkType": "generated",
+    "source": {
+      "file": "kolams/twenty-five-dot-single-line.svg"
+    },
     "artwork": {
-      "src": "/artwork/designs/twenty-five-dot-single-line.svg",
-      "width": 800,
-      "height": 800,
+      "src": "/images/kolams/twenty-five-dot-single-line.webp",
+      "width": 1600,
+      "height": 1600,
       "alt": "A single white line weaving around 25 dots arranged in a 5 × 5 square"
     },
     "description": "A square of twenty-five dots drawn as one unbroken line. The pattern repeats each time you turn it a quarter turn.",
@@ -174,7 +220,17 @@
     ],
     "regions": [
       "tamil-nadu"
-    ]
+    ],
+    "thumbnail": {
+      "src": "/images/thumbnails/twenty-five-dot-single-line.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/kolams/twenty-five-dot-single-line-print.png",
+      "width": 2400,
+      "height": 2400
+    }
   },
   {
     "slug": "diamond-of-twenty-five",
@@ -197,10 +253,14 @@
       "layout": "1-3-5-7-5-3-1 diamond"
     },
     "loops": 1,
+    "artworkType": "generated",
+    "source": {
+      "file": "kolams/diamond-of-twenty-five.svg"
+    },
     "artwork": {
-      "src": "/artwork/designs/diamond-of-twenty-five.svg",
-      "width": 800,
-      "height": 800,
+      "src": "/images/kolams/diamond-of-twenty-five.webp",
+      "width": 1600,
+      "height": 1600,
       "alt": "A single white line weaving around 25 dots arranged in a 1-3-5-7-5-3-1 diamond"
     },
     "description": "One continuous line on a 1-3-5-7-5-3-1 diamond, curling into small loops along the edges and weaving through the centre.",
@@ -218,7 +278,17 @@
     ],
     "regions": [
       "tamil-nadu"
-    ]
+    ],
+    "thumbnail": {
+      "src": "/images/thumbnails/diamond-of-twenty-five.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/kolams/diamond-of-twenty-five-print.png",
+      "width": 2400,
+      "height": 2400
+    }
   },
   {
     "slug": "five-loop-square",
@@ -242,10 +312,14 @@
       "layout": "5 × 5 square"
     },
     "loops": 5,
+    "artworkType": "generated",
+    "source": {
+      "file": "kolams/five-loop-square.svg"
+    },
     "artwork": {
-      "src": "/artwork/designs/five-loop-square.svg",
-      "width": 800,
-      "height": 800,
+      "src": "/images/kolams/five-loop-square.webp",
+      "width": 1600,
+      "height": 1600,
       "alt": "5 interlocking white lines weaving around 25 dots arranged in a 5 × 5 square"
     },
     "description": "Five closed lines interlock on a square of twenty-five dots. The pattern is symmetrical in every direction: flip it or turn it and it stays the same.",
@@ -263,7 +337,17 @@
     ],
     "regions": [
       "tamil-nadu"
-    ]
+    ],
+    "thumbnail": {
+      "src": "/images/thumbnails/five-loop-square.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/kolams/five-loop-square-print.png",
+      "width": 2400,
+      "height": 2400
+    }
   },
   {
     "slug": "three-loop-diamond",
@@ -287,10 +371,14 @@
       "layout": "1-3-5-7-5-3-1 diamond"
     },
     "loops": 3,
+    "artworkType": "generated",
+    "source": {
+      "file": "kolams/three-loop-diamond.svg"
+    },
     "artwork": {
-      "src": "/artwork/designs/three-loop-diamond.svg",
-      "width": 800,
-      "height": 800,
+      "src": "/images/kolams/three-loop-diamond.webp",
+      "width": 1600,
+      "height": 1600,
       "alt": "3 interlocking white lines weaving around 25 dots arranged in a 1-3-5-7-5-3-1 diamond"
     },
     "description": "Three interlocking loops on a diamond grid, drawn in turmeric yellow on maroon for a festival morning.",
@@ -308,7 +396,17 @@
     ],
     "regions": [
       "tamil-nadu"
-    ]
+    ],
+    "thumbnail": {
+      "src": "/images/thumbnails/three-loop-diamond.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/kolams/three-loop-diamond-print.png",
+      "width": 2400,
+      "height": 2400
+    }
   },
   {
     "slug": "forty-one-dot-diamond",
@@ -332,10 +430,14 @@
       "layout": "1-3-5-7-9-7-5-3-1 diamond"
     },
     "loops": 1,
+    "artworkType": "generated",
+    "source": {
+      "file": "kolams/forty-one-dot-diamond.svg"
+    },
     "artwork": {
-      "src": "/artwork/designs/forty-one-dot-diamond.svg",
-      "width": 800,
-      "height": 800,
+      "src": "/images/kolams/forty-one-dot-diamond.webp",
+      "width": 1600,
+      "height": 1600,
       "alt": "A single white line weaving around 41 dots arranged in a 1-3-5-7-9-7-5-3-1 diamond"
     },
     "description": "A large diamond of forty-one dots and a single line that winds through all of it. Take it slowly and count every row.",
@@ -353,7 +455,17 @@
     ],
     "regions": [
       "tamil-nadu"
-    ]
+    ],
+    "thumbnail": {
+      "src": "/images/thumbnails/forty-one-dot-diamond.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/kolams/forty-one-dot-diamond-print.png",
+      "width": 2400,
+      "height": 2400
+    }
   },
   {
     "slug": "forty-nine-dot-lattice",
@@ -378,10 +490,14 @@
       "layout": "7 × 7 square"
     },
     "loops": 1,
+    "artworkType": "generated",
+    "source": {
+      "file": "kolams/forty-nine-dot-lattice.svg"
+    },
     "artwork": {
-      "src": "/artwork/designs/forty-nine-dot-lattice.svg",
-      "width": 800,
-      "height": 800,
+      "src": "/images/kolams/forty-nine-dot-lattice.webp",
+      "width": 1600,
+      "height": 1600,
       "alt": "A single white line weaving around 49 dots arranged in a 7 × 7 square"
     },
     "description": "A seven-by-seven grid crossed by one long line. Dense and rhythmic, it fills a doorway.",
@@ -399,7 +515,17 @@
     ],
     "regions": [
       "tamil-nadu"
-    ]
+    ],
+    "thumbnail": {
+      "src": "/images/thumbnails/forty-nine-dot-lattice.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/kolams/forty-nine-dot-lattice-print.png",
+      "width": 2400,
+      "height": 2400
+    }
   },
   {
     "slug": "nine-dot-petals",
@@ -431,10 +557,14 @@
     "regions": [
       "tamil-nadu"
     ],
+    "artworkType": "generated",
+    "source": {
+      "file": "kolams/nine-dot-petals.svg"
+    },
     "artwork": {
-      "src": "/artwork/designs/nine-dot-petals.svg",
-      "width": 800,
-      "height": 800,
+      "src": "/images/kolams/nine-dot-petals.webp",
+      "width": 1600,
+      "height": 1600,
       "alt": "A single kumkum-red line on a pale ground, looping around nine dots in a 3 × 3 square"
     },
     "description": "Kumkum red on a pale ground. One line wraps the corner dots in petal-shaped loops and weaves across the centre.",
@@ -445,7 +575,17 @@
       "note": "Generated from the traditional sikku rule (mirror-curve construction) by scripts/generate-artwork.mjs"
     },
     "addedOn": "2026-12-22",
-    "featured": false
+    "featured": false,
+    "thumbnail": {
+      "src": "/images/thumbnails/nine-dot-petals.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/kolams/nine-dot-petals-print.png",
+      "width": 2400,
+      "height": 2400
+    }
   },
   {
     "slug": "thirteen-dot-three-loops",
@@ -476,10 +616,14 @@
     "regions": [
       "tamil-nadu"
     ],
+    "artworkType": "generated",
+    "source": {
+      "file": "kolams/thirteen-dot-three-loops.svg"
+    },
     "artwork": {
-      "src": "/artwork/designs/thirteen-dot-three-loops.svg",
-      "width": 800,
-      "height": 800,
+      "src": "/images/kolams/thirteen-dot-three-loops.webp",
+      "width": 1600,
+      "height": 1600,
       "alt": "Three loops on a 1-3-5-3-1 diamond of dots: a turmeric outer loop, a white rounded square and a small white ring at the centre"
     },
     "description": "A small diamond drawn as three separate loops: a turmeric outline, a white rounded square inside it, and a small white ring around the centre dot.",
@@ -490,7 +634,17 @@
       "note": "Generated from the traditional sikku rule (mirror-curve construction) by scripts/generate-artwork.mjs"
     },
     "addedOn": "2026-12-22",
-    "featured": false
+    "featured": false,
+    "thumbnail": {
+      "src": "/images/thumbnails/thirteen-dot-three-loops.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/kolams/thirteen-dot-three-loops-print.png",
+      "width": 2400,
+      "height": 2400
+    }
   },
   {
     "slug": "sixteen-dot-twin-loops",
@@ -521,10 +675,14 @@
     "regions": [
       "tamil-nadu"
     ],
+    "artworkType": "generated",
+    "source": {
+      "file": "kolams/sixteen-dot-twin-loops.svg"
+    },
     "artwork": {
-      "src": "/artwork/designs/sixteen-dot-twin-loops.svg",
-      "width": 800,
-      "height": 800,
+      "src": "/images/kolams/sixteen-dot-twin-loops.webp",
+      "width": 1600,
+      "height": 1600,
       "alt": "Two white lines interweaving around sixteen dots in a 4 × 4 square"
     },
     "description": "Two lines interweave across a four-by-four grid, curling into a petal at each corner.",
@@ -535,7 +693,17 @@
       "note": "Generated from the traditional sikku rule (mirror-curve construction) by scripts/generate-artwork.mjs"
     },
     "addedOn": "2026-12-22",
-    "featured": false
+    "featured": false,
+    "thumbnail": {
+      "src": "/images/thumbnails/sixteen-dot-twin-loops.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/kolams/sixteen-dot-twin-loops-print.png",
+      "width": 2400,
+      "height": 2400
+    }
   },
   {
     "slug": "five-colour-square",
@@ -568,10 +736,14 @@
     "regions": [
       "tamil-nadu"
     ],
+    "artworkType": "generated",
+    "source": {
+      "file": "kolams/five-colour-square.svg"
+    },
     "artwork": {
-      "src": "/artwork/designs/five-colour-square.svg",
-      "width": 800,
-      "height": 800,
+      "src": "/images/kolams/five-colour-square.webp",
+      "width": 1600,
+      "height": 1600,
       "alt": "Five interlocking loops in white, yellow, orange-red, green and blue around twenty-five dots in a 5 × 5 square"
     },
     "description": "Five loops on a symmetric 5 × 5 grid, each in a different powder: rice white, turmeric, kumkum, leaf green and indigo. Colouring each loop shows how the knot is built.",
@@ -582,7 +754,17 @@
       "note": "Generated from the traditional sikku rule (mirror-curve construction) by scripts/generate-artwork.mjs"
     },
     "addedOn": "2026-12-22",
-    "featured": false
+    "featured": false,
+    "thumbnail": {
+      "src": "/images/thumbnails/five-colour-square.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/kolams/five-colour-square-print.png",
+      "width": 2400,
+      "height": 2400
+    }
   },
   {
     "slug": "thirty-six-dot-twin-loops",
@@ -613,10 +795,14 @@
     "regions": [
       "tamil-nadu"
     ],
+    "artworkType": "generated",
+    "source": {
+      "file": "kolams/thirty-six-dot-twin-loops.svg"
+    },
     "artwork": {
-      "src": "/artwork/designs/thirty-six-dot-twin-loops.svg",
-      "width": 800,
-      "height": 800,
+      "src": "/images/kolams/thirty-six-dot-twin-loops.webp",
+      "width": 1600,
+      "height": 1600,
       "alt": "Two white lines interweaving around thirty-six dots in a 6 × 6 square"
     },
     "description": "Two long lines share a six-by-six grid, with small rings tucked into the pattern. Patient work for a wide doorway.",
@@ -627,7 +813,17 @@
       "note": "Generated from the traditional sikku rule (mirror-curve construction) by scripts/generate-artwork.mjs"
     },
     "addedOn": "2026-12-22",
-    "featured": false
+    "featured": false,
+    "thumbnail": {
+      "src": "/images/thumbnails/thirty-six-dot-twin-loops.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/kolams/thirty-six-dot-twin-loops-print.png",
+      "width": 2400,
+      "height": 2400
+    }
   },
   {
     "slug": "sixty-one-dot-diamond",
@@ -658,10 +854,14 @@
     "regions": [
       "tamil-nadu"
     ],
+    "artworkType": "generated",
+    "source": {
+      "file": "kolams/sixty-one-dot-diamond.svg"
+    },
     "artwork": {
-      "src": "/artwork/designs/sixty-one-dot-diamond.svg",
-      "width": 800,
-      "height": 800,
+      "src": "/images/kolams/sixty-one-dot-diamond.webp",
+      "width": 1600,
+      "height": 1600,
       "alt": "A single white line weaving around sixty-one dots arranged in a diamond with eleven dots across the middle"
     },
     "description": "Eleven dots across the middle row and one line through all sixty-one. Set out the grid carefully before you begin.",
@@ -672,6 +872,6470 @@
       "note": "Generated from the traditional sikku rule (mirror-curve construction) by scripts/generate-artwork.mjs"
     },
     "addedOn": "2026-12-22",
-    "featured": false
+    "featured": false,
+    "thumbnail": {
+      "src": "/images/thumbnails/sixty-one-dot-diamond.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/kolams/sixty-one-dot-diamond-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "nine-dot-square-and-diamond",
+    "title": "9-dot square and diamond",
+    "category": "pulli-kolam",
+    "occasions": [
+      "everyday"
+    ],
+    "tags": [
+      "ner-pulli",
+      "dot-joining",
+      "straight-lines"
+    ],
+    "difficulty": "beginner",
+    "grid": {
+      "type": "square",
+      "size": 3,
+      "rows": 3,
+      "columns": 3,
+      "dots": 9,
+      "layout": "3 × 3 square"
+    },
+    "palette": "white",
+    "shape": "square",
+    "motifs": [
+      "geometric"
+    ],
+    "regions": [
+      "tamil-nadu"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "kolams/nine-dot-square-and-diamond.svg"
+    },
+    "artwork": {
+      "src": "/images/kolams/nine-dot-square-and-diamond.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "White lines join neighbouring dots in a 3 × 3 square grid of 9 dots, forming a small diamond around the centre dot and a small square around the centre dot"
+    },
+    "description": "A small diamond around the centre dot and a small square around the centre dot, all drawn as straight lines between neighbouring dots: 12 lines in all. The dots sit in straight rows and columns (ner pulli), so lines run across, down and diagonally.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "thumbnail": {
+      "src": "/images/thumbnails/nine-dot-square-and-diamond.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/kolams/nine-dot-square-and-diamond-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "twenty-five-dot-framed-diamond",
+    "title": "25-dot framed diamond",
+    "category": "pulli-kolam",
+    "occasions": [
+      "everyday"
+    ],
+    "tags": [
+      "ner-pulli",
+      "dot-joining",
+      "straight-lines"
+    ],
+    "difficulty": "beginner",
+    "grid": {
+      "type": "square",
+      "size": 5,
+      "rows": 5,
+      "columns": 5,
+      "dots": 25,
+      "layout": "5 × 5 square"
+    },
+    "palette": "white",
+    "shape": "square",
+    "motifs": [
+      "geometric"
+    ],
+    "regions": [
+      "tamil-nadu"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "kolams/twenty-five-dot-framed-diamond.svg"
+    },
+    "artwork": {
+      "src": "/images/kolams/twenty-five-dot-framed-diamond.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "White lines join neighbouring dots in a 5 × 5 square grid of 25 dots, forming a small diamond around the centre dot, a square frame two dots out, four diagonal rays towards the corners and pointed tips on the four arms"
+    },
+    "description": "A small diamond around the centre dot, a square frame two dots out, four diagonal rays towards the corners and pointed tips on the four arms, all drawn as straight lines between neighbouring dots: 32 lines in all. The dots sit in straight rows and columns (ner pulli), so lines run across, down and diagonally.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "featured": true,
+    "thumbnail": {
+      "src": "/images/thumbnails/twenty-five-dot-framed-diamond.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/kolams/twenty-five-dot-framed-diamond-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "twenty-five-dot-cross-and-petals",
+    "title": "25-dot cross and petals",
+    "category": "pulli-kolam",
+    "occasions": [
+      "everyday"
+    ],
+    "tags": [
+      "ner-pulli",
+      "dot-joining",
+      "straight-lines"
+    ],
+    "difficulty": "intermediate",
+    "grid": {
+      "type": "square",
+      "size": 5,
+      "rows": 5,
+      "columns": 5,
+      "dots": 25,
+      "layout": "5 × 5 square"
+    },
+    "palette": "white",
+    "shape": "square",
+    "motifs": [
+      "geometric"
+    ],
+    "regions": [
+      "tamil-nadu"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "kolams/twenty-five-dot-cross-and-petals.svg"
+    },
+    "artwork": {
+      "src": "/images/kolams/twenty-five-dot-cross-and-petals.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "White lines join neighbouring dots in a 5 × 5 square grid of 25 dots, forming a cross through the centre, a small diamond at each corner and a square frame two dots out"
+    },
+    "description": "A cross through the centre, a small diamond at each corner and a square frame two dots out, all drawn as straight lines between neighbouring dots: 40 lines in all. The dots sit in straight rows and columns (ner pulli), so lines run across, down and diagonally.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "thumbnail": {
+      "src": "/images/thumbnails/twenty-five-dot-cross-and-petals.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/kolams/twenty-five-dot-cross-and-petals-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "forty-nine-dot-crown",
+    "title": "49-dot crown border",
+    "category": "pulli-kolam",
+    "occasions": [
+      "everyday"
+    ],
+    "tags": [
+      "ner-pulli",
+      "dot-joining",
+      "straight-lines"
+    ],
+    "difficulty": "advanced",
+    "grid": {
+      "type": "square",
+      "size": 7,
+      "rows": 7,
+      "columns": 7,
+      "dots": 49,
+      "layout": "7 × 7 square"
+    },
+    "palette": "white",
+    "shape": "square",
+    "motifs": [
+      "geometric"
+    ],
+    "regions": [
+      "tamil-nadu"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "kolams/forty-nine-dot-crown.svg"
+    },
+    "artwork": {
+      "src": "/images/kolams/forty-nine-dot-crown.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "White lines join neighbouring dots in a 7 × 7 square grid of 49 dots, forming a small square around the centre dot, a diamond two dots out, four arms reaching outwards and a zigzag border"
+    },
+    "description": "A small square around the centre dot, a diamond two dots out, four arms reaching outwards and a zigzag border, all drawn as straight lines between neighbouring dots: 40 lines in all. The dots sit in straight rows and columns (ner pulli), so lines run across, down and diagonally.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "thumbnail": {
+      "src": "/images/thumbnails/forty-nine-dot-crown.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/kolams/forty-nine-dot-crown-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "forty-nine-dot-side-diamonds",
+    "title": "49-dot side diamonds",
+    "category": "pulli-kolam",
+    "occasions": [
+      "everyday"
+    ],
+    "tags": [
+      "ner-pulli",
+      "dot-joining",
+      "straight-lines"
+    ],
+    "difficulty": "advanced",
+    "grid": {
+      "type": "square",
+      "size": 7,
+      "rows": 7,
+      "columns": 7,
+      "dots": 49,
+      "layout": "7 × 7 square"
+    },
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Rice white",
+        "hex": "#f6efe2"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#e6b54a"
+      }
+    ],
+    "shape": "square",
+    "motifs": [
+      "geometric"
+    ],
+    "regions": [
+      "tamil-nadu"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "kolams/forty-nine-dot-side-diamonds.svg"
+    },
+    "artwork": {
+      "src": "/images/kolams/forty-nine-dot-side-diamonds.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "White and turmeric-yellow lines join neighbouring dots in a 7 × 7 square grid of 49 dots, forming a small square around the centre dot, a small diamond on each side, diagonal rays from the centre and a diamond three dots out"
+    },
+    "description": "A small square around the centre dot, a small diamond on each side, diagonal rays from the centre and a diamond three dots out, all drawn as straight lines between neighbouring dots: 40 lines in all. The dots sit in straight rows and columns (ner pulli), so lines run across, down and diagonally.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "thumbnail": {
+      "src": "/images/thumbnails/forty-nine-dot-side-diamonds.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/kolams/forty-nine-dot-side-diamonds-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "eighty-one-dot-star-lattice",
+    "title": "81-dot star lattice",
+    "category": "pulli-kolam",
+    "occasions": [
+      "everyday"
+    ],
+    "tags": [
+      "ner-pulli",
+      "dot-joining",
+      "straight-lines"
+    ],
+    "difficulty": "advanced",
+    "grid": {
+      "type": "square",
+      "size": 9,
+      "rows": 9,
+      "columns": 9,
+      "dots": 81,
+      "layout": "9 × 9 square"
+    },
+    "palette": "white",
+    "shape": "square",
+    "motifs": [
+      "geometric"
+    ],
+    "regions": [
+      "tamil-nadu"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "kolams/eighty-one-dot-star-lattice.svg"
+    },
+    "artwork": {
+      "src": "/images/kolams/eighty-one-dot-star-lattice.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "White lines join neighbouring dots in a 9 × 9 square grid of 81 dots, forming a small diamond around the centre dot, four arms reaching outwards, a diamond three dots out, four diagonal rays towards the corners and a square frame four dots out"
+    },
+    "description": "A small diamond around the centre dot, four arms reaching outwards, a diamond three dots out, four diagonal rays towards the corners and a square frame four dots out, all drawn as straight lines between neighbouring dots: 68 lines in all. The dots sit in straight rows and columns (ner pulli), so lines run across, down and diagonally.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "thumbnail": {
+      "src": "/images/thumbnails/eighty-one-dot-star-lattice.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/kolams/eighty-one-dot-star-lattice-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "eighty-one-dot-corner-squares",
+    "title": "81-dot corner squares",
+    "category": "pulli-kolam",
+    "occasions": [
+      "everyday"
+    ],
+    "tags": [
+      "ner-pulli",
+      "dot-joining",
+      "straight-lines"
+    ],
+    "difficulty": "advanced",
+    "grid": {
+      "type": "square",
+      "size": 9,
+      "rows": 9,
+      "columns": 9,
+      "dots": 81,
+      "layout": "9 × 9 square"
+    },
+    "palette": "white",
+    "shape": "square",
+    "motifs": [
+      "geometric"
+    ],
+    "regions": [
+      "tamil-nadu"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "kolams/eighty-one-dot-corner-squares.svg"
+    },
+    "artwork": {
+      "src": "/images/kolams/eighty-one-dot-corner-squares.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "White lines join neighbouring dots in a 9 × 9 square grid of 81 dots, forming a small diamond around the centre dot, a square frame two dots out, a square in each corner, a diamond four dots out and four arms reaching outwards"
+    },
+    "description": "A small diamond around the centre dot, a square frame two dots out, a square in each corner, a diamond four dots out and four arms reaching outwards, all drawn as straight lines between neighbouring dots: 60 lines in all. The dots sit in straight rows and columns (ner pulli), so lines run across, down and diagonally.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "thumbnail": {
+      "src": "/images/thumbnails/eighty-one-dot-corner-squares.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/kolams/eighty-one-dot-corner-squares-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "twenty-five-dot-diamond-cross",
+    "title": "25-dot diamond cross",
+    "category": "pulli-kolam",
+    "occasions": [
+      "everyday"
+    ],
+    "tags": [
+      "ner-pulli",
+      "dot-joining",
+      "straight-lines"
+    ],
+    "difficulty": "beginner",
+    "grid": {
+      "type": "diamond",
+      "size": 7,
+      "rows": 7,
+      "dots": 25,
+      "layout": "1-3-5-7-5-3-1 diamond"
+    },
+    "palette": "white",
+    "shape": "diamond",
+    "motifs": [
+      "geometric"
+    ],
+    "regions": [
+      "tamil-nadu"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "kolams/twenty-five-dot-diamond-cross.svg"
+    },
+    "artwork": {
+      "src": "/images/kolams/twenty-five-dot-diamond-cross.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "White lines join neighbouring dots in a 1-3-5-7-5-3-1 diamond grid of 25 dots, forming a small diamond around the centre dot, four arms reaching outwards and a diamond three dots out"
+    },
+    "description": "A small diamond around the centre dot, four arms reaching outwards and a diamond three dots out, all drawn as straight lines between neighbouring dots: 24 lines in all. The dots sit in straight rows and columns (ner pulli), set out as a diamond, so lines run across, down and diagonally.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "thumbnail": {
+      "src": "/images/thumbnails/twenty-five-dot-diamond-cross.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/kolams/twenty-five-dot-diamond-cross-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "forty-one-dot-nested-diamonds",
+    "title": "41-dot nested diamonds",
+    "category": "pulli-kolam",
+    "occasions": [
+      "everyday"
+    ],
+    "tags": [
+      "ner-pulli",
+      "dot-joining",
+      "straight-lines"
+    ],
+    "difficulty": "intermediate",
+    "grid": {
+      "type": "diamond",
+      "size": 9,
+      "rows": 9,
+      "dots": 41,
+      "layout": "1-3-5-7-9-7-5-3-1 diamond"
+    },
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Rice white",
+        "hex": "#f6efe2"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#e6b54a"
+      }
+    ],
+    "shape": "diamond",
+    "motifs": [
+      "geometric"
+    ],
+    "regions": [
+      "tamil-nadu"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "kolams/forty-one-dot-nested-diamonds.svg"
+    },
+    "artwork": {
+      "src": "/images/kolams/forty-one-dot-nested-diamonds.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "White and turmeric-yellow lines join neighbouring dots in a 1-3-5-7-9-7-5-3-1 diamond grid of 41 dots, forming a small square around the centre dot, a diamond two dots out, four diagonal rays towards the corners, a diamond four dots out and four arms reaching outwards"
+    },
+    "description": "A small square around the centre dot, a diamond two dots out, four diagonal rays towards the corners, a diamond four dots out and four arms reaching outwards, all drawn as straight lines between neighbouring dots: 44 lines in all. The dots sit in straight rows and columns (ner pulli), set out as a diamond, so lines run across, down and diagonally.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "thumbnail": {
+      "src": "/images/thumbnails/forty-one-dot-nested-diamonds.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/kolams/forty-one-dot-nested-diamonds-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "sixty-one-dot-diamond-star",
+    "title": "61-dot diamond star",
+    "category": "pulli-kolam",
+    "occasions": [
+      "everyday"
+    ],
+    "tags": [
+      "ner-pulli",
+      "dot-joining",
+      "straight-lines"
+    ],
+    "difficulty": "advanced",
+    "grid": {
+      "type": "diamond",
+      "size": 11,
+      "rows": 11,
+      "dots": 61,
+      "layout": "1-3-5-7-9-11-9-7-5-3-1 diamond"
+    },
+    "palette": "white",
+    "shape": "diamond",
+    "motifs": [
+      "geometric"
+    ],
+    "regions": [
+      "tamil-nadu"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "kolams/sixty-one-dot-diamond-star.svg"
+    },
+    "artwork": {
+      "src": "/images/kolams/sixty-one-dot-diamond-star.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "White lines join neighbouring dots in a 1-3-5-7-9-11-9-7-5-3-1 diamond grid of 61 dots, forming a small diamond at each corner, a square frame two dots out, four arms reaching outwards, a small diamond on each side and a diamond five dots out"
+    },
+    "description": "A small diamond at each corner, a square frame two dots out, four arms reaching outwards, a small diamond on each side and a diamond five dots out, all drawn as straight lines between neighbouring dots: 80 lines in all. The dots sit in straight rows and columns (ner pulli), set out as a diamond, so lines run across, down and diagonally.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "thumbnail": {
+      "src": "/images/thumbnails/sixty-one-dot-diamond-star.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/kolams/sixty-one-dot-diamond-star-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "nineteen-dot-hexagon-arms",
+    "title": "19-dot hexagon with arms",
+    "category": "pulli-kolam",
+    "occasions": [
+      "everyday"
+    ],
+    "tags": [
+      "idukku-pulli",
+      "dot-joining",
+      "straight-lines"
+    ],
+    "difficulty": "beginner",
+    "grid": {
+      "type": "staggered",
+      "size": 5,
+      "rows": 5,
+      "dots": 19,
+      "layout": "3-4-5-4-3 staggered rows"
+    },
+    "palette": "white",
+    "shape": "hexagon",
+    "motifs": [
+      "geometric"
+    ],
+    "regions": [
+      "tamil-nadu"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "kolams/nineteen-dot-hexagon-arms.svg"
+    },
+    "artwork": {
+      "src": "/images/kolams/nineteen-dot-hexagon-arms.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "White lines join neighbouring dots in a 3-4-5-4-3 staggered rows grid of 19 dots, forming a small hexagon around the centre dot, six arms reaching outwards and pointed tips on the six arms"
+    },
+    "description": "A small hexagon around the centre dot, six arms reaching outwards and pointed tips on the six arms, all drawn as straight lines between neighbouring dots: 24 lines in all. The dots sit in staggered rows (idukku pulli): every other row is shifted by half a space, so each dot has six neighbours and the lines meet at sixty degrees.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "thumbnail": {
+      "src": "/images/thumbnails/nineteen-dot-hexagon-arms.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/kolams/nineteen-dot-hexagon-arms-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "nineteen-dot-six-pointed-star",
+    "title": "19-dot six-pointed star",
+    "category": "pulli-kolam",
+    "occasions": [
+      "everyday"
+    ],
+    "tags": [
+      "idukku-pulli",
+      "dot-joining",
+      "straight-lines"
+    ],
+    "difficulty": "beginner",
+    "grid": {
+      "type": "staggered",
+      "size": 5,
+      "rows": 5,
+      "dots": 19,
+      "layout": "3-4-5-4-3 staggered rows"
+    },
+    "palette": "white",
+    "shape": "hexagon",
+    "motifs": [
+      "geometric"
+    ],
+    "regions": [
+      "tamil-nadu"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "kolams/nineteen-dot-six-pointed-star.svg"
+    },
+    "artwork": {
+      "src": "/images/kolams/nineteen-dot-six-pointed-star.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "White lines join neighbouring dots in a 3-4-5-4-3 staggered rows grid of 19 dots, forming a six-pointed star of two interlaced triangles and six spokes from the centre"
+    },
+    "description": "A six-pointed star of two interlaced triangles and six spokes from the centre, all drawn as straight lines between neighbouring dots: 24 lines in all. The dots sit in staggered rows (idukku pulli): every other row is shifted by half a space, so each dot has six neighbours and the lines meet at sixty degrees.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "featured": true,
+    "thumbnail": {
+      "src": "/images/thumbnails/nineteen-dot-six-pointed-star.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/kolams/nineteen-dot-six-pointed-star-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "nineteen-dot-hexagon-flower",
+    "title": "19-dot hexagon flower",
+    "category": "pulli-kolam",
+    "occasions": [
+      "everyday"
+    ],
+    "tags": [
+      "idukku-pulli",
+      "dot-joining",
+      "straight-lines"
+    ],
+    "difficulty": "intermediate",
+    "grid": {
+      "type": "staggered",
+      "size": 5,
+      "rows": 5,
+      "dots": 19,
+      "layout": "3-4-5-4-3 staggered rows"
+    },
+    "palette": "white",
+    "shape": "hexagon",
+    "motifs": [
+      "geometric"
+    ],
+    "regions": [
+      "tamil-nadu"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "kolams/nineteen-dot-hexagon-flower.svg"
+    },
+    "artwork": {
+      "src": "/images/kolams/nineteen-dot-hexagon-flower.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "White lines join neighbouring dots in a 3-4-5-4-3 staggered rows grid of 19 dots, forming a ring of six small hexagons, like petals and a small hexagon around the centre dot"
+    },
+    "description": "A ring of six small hexagons, like petals and a small hexagon around the centre dot, all drawn as straight lines between neighbouring dots: 36 lines in all. The dots sit in staggered rows (idukku pulli): every other row is shifted by half a space, so each dot has six neighbours and the lines meet at sixty degrees.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "thumbnail": {
+      "src": "/images/thumbnails/nineteen-dot-hexagon-flower.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/kolams/nineteen-dot-hexagon-flower-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "thirty-seven-dot-star-and-petals",
+    "title": "37-dot star and petals",
+    "category": "pulli-kolam",
+    "occasions": [
+      "everyday"
+    ],
+    "tags": [
+      "idukku-pulli",
+      "dot-joining",
+      "straight-lines"
+    ],
+    "difficulty": "intermediate",
+    "grid": {
+      "type": "staggered",
+      "size": 7,
+      "rows": 7,
+      "dots": 37,
+      "layout": "4-5-6-7-6-5-4 staggered rows"
+    },
+    "palette": "white",
+    "shape": "hexagon",
+    "motifs": [
+      "geometric"
+    ],
+    "regions": [
+      "tamil-nadu"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "kolams/thirty-seven-dot-star-and-petals.svg"
+    },
+    "artwork": {
+      "src": "/images/kolams/thirty-seven-dot-star-and-petals.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "White lines join neighbouring dots in a 4-5-6-7-6-5-4 staggered rows grid of 37 dots, forming a six-pointed star of two interlaced triangles, a ring of six small hexagons, like petals and a hexagon three dots out"
+    },
+    "description": "A six-pointed star of two interlaced triangles, a ring of six small hexagons, like petals and a hexagon three dots out, all drawn as straight lines between neighbouring dots: 54 lines in all. The dots sit in staggered rows (idukku pulli): every other row is shifted by half a space, so each dot has six neighbours and the lines meet at sixty degrees.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "thumbnail": {
+      "src": "/images/thumbnails/thirty-seven-dot-star-and-petals.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/kolams/thirty-seven-dot-star-and-petals-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "thirty-seven-dot-rhombus-ring",
+    "title": "37-dot rhombus ring",
+    "category": "pulli-kolam",
+    "occasions": [
+      "everyday"
+    ],
+    "tags": [
+      "idukku-pulli",
+      "dot-joining",
+      "straight-lines"
+    ],
+    "difficulty": "advanced",
+    "grid": {
+      "type": "staggered",
+      "size": 7,
+      "rows": 7,
+      "dots": 37,
+      "layout": "4-5-6-7-6-5-4 staggered rows"
+    },
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Rice white",
+        "hex": "#f6efe2"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#e6b54a"
+      }
+    ],
+    "shape": "hexagon",
+    "motifs": [
+      "geometric"
+    ],
+    "regions": [
+      "tamil-nadu"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "kolams/thirty-seven-dot-rhombus-ring.svg"
+    },
+    "artwork": {
+      "src": "/images/kolams/thirty-seven-dot-rhombus-ring.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "White and turmeric-yellow lines join neighbouring dots in a 4-5-6-7-6-5-4 staggered rows grid of 37 dots, forming a small hexagon around the centre dot, six diamond-shaped petals and a hexagon three dots out"
+    },
+    "description": "A small hexagon around the centre dot, six diamond-shaped petals and a hexagon three dots out, all drawn as straight lines between neighbouring dots: 66 lines in all. The dots sit in staggered rows (idukku pulli): every other row is shifted by half a space, so each dot has six neighbours and the lines meet at sixty degrees.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "thumbnail": {
+      "src": "/images/thumbnails/thirty-seven-dot-rhombus-ring.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/kolams/thirty-seven-dot-rhombus-ring-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "thirty-seven-dot-six-spokes",
+    "title": "37-dot six spokes",
+    "category": "pulli-kolam",
+    "occasions": [
+      "everyday"
+    ],
+    "tags": [
+      "idukku-pulli",
+      "dot-joining",
+      "straight-lines"
+    ],
+    "difficulty": "intermediate",
+    "grid": {
+      "type": "staggered",
+      "size": 7,
+      "rows": 7,
+      "dots": 37,
+      "layout": "4-5-6-7-6-5-4 staggered rows"
+    },
+    "palette": "white",
+    "shape": "hexagon",
+    "motifs": [
+      "geometric"
+    ],
+    "regions": [
+      "tamil-nadu"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "kolams/thirty-seven-dot-six-spokes.svg"
+    },
+    "artwork": {
+      "src": "/images/kolams/thirty-seven-dot-six-spokes.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "White lines join neighbouring dots in a 4-5-6-7-6-5-4 staggered rows grid of 37 dots, forming six spokes from the centre, a hexagon two dots out and pointed tips on the six arms"
+    },
+    "description": "Six spokes from the centre, a hexagon two dots out and pointed tips on the six arms, all drawn as straight lines between neighbouring dots: 42 lines in all. The dots sit in staggered rows (idukku pulli): every other row is shifted by half a space, so each dot has six neighbours and the lines meet at sixty degrees.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "thumbnail": {
+      "src": "/images/thumbnails/thirty-seven-dot-six-spokes.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/kolams/thirty-seven-dot-six-spokes-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "thirty-seven-dot-outer-petals",
+    "title": "37-dot outer petals",
+    "category": "pulli-kolam",
+    "occasions": [
+      "everyday"
+    ],
+    "tags": [
+      "idukku-pulli",
+      "dot-joining",
+      "straight-lines"
+    ],
+    "difficulty": "intermediate",
+    "grid": {
+      "type": "staggered",
+      "size": 7,
+      "rows": 7,
+      "dots": 37,
+      "layout": "4-5-6-7-6-5-4 staggered rows"
+    },
+    "palette": "white",
+    "shape": "hexagon",
+    "motifs": [
+      "geometric"
+    ],
+    "regions": [
+      "tamil-nadu"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "kolams/thirty-seven-dot-outer-petals.svg"
+    },
+    "artwork": {
+      "src": "/images/kolams/thirty-seven-dot-outer-petals.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "White lines join neighbouring dots in a 4-5-6-7-6-5-4 staggered rows grid of 37 dots, forming a small hexagon around the centre dot, six spokes from the centre and a ring of six small hexagons, like petals"
+    },
+    "description": "A small hexagon around the centre dot, six spokes from the centre and a ring of six small hexagons, like petals, all drawn as straight lines between neighbouring dots: 48 lines in all. The dots sit in staggered rows (idukku pulli): every other row is shifted by half a space, so each dot has six neighbours and the lines meet at sixty degrees.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "thumbnail": {
+      "src": "/images/thumbnails/thirty-seven-dot-outer-petals.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/kolams/thirty-seven-dot-outer-petals-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "sixty-one-dot-great-star",
+    "title": "61-dot great star",
+    "category": "pulli-kolam",
+    "occasions": [
+      "everyday"
+    ],
+    "tags": [
+      "idukku-pulli",
+      "dot-joining",
+      "straight-lines"
+    ],
+    "difficulty": "advanced",
+    "grid": {
+      "type": "staggered",
+      "size": 9,
+      "rows": 9,
+      "dots": 61,
+      "layout": "5-6-7-8-9-8-7-6-5 staggered rows"
+    },
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Rice white",
+        "hex": "#f6efe2"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#e6b54a"
+      }
+    ],
+    "shape": "hexagon",
+    "motifs": [
+      "geometric"
+    ],
+    "regions": [
+      "tamil-nadu"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "kolams/sixty-one-dot-great-star.svg"
+    },
+    "artwork": {
+      "src": "/images/kolams/sixty-one-dot-great-star.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "White and turmeric-yellow lines join neighbouring dots in a 5-6-7-8-9-8-7-6-5 staggered rows grid of 61 dots, forming a small hexagon around the centre dot, a six-pointed star of two interlaced triangles and a hexagon four dots out"
+    },
+    "description": "A small hexagon around the centre dot, a six-pointed star of two interlaced triangles and a hexagon four dots out, all drawn as straight lines between neighbouring dots: 66 lines in all. The dots sit in staggered rows (idukku pulli): every other row is shifted by half a space, so each dot has six neighbours and the lines meet at sixty degrees.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "thumbnail": {
+      "src": "/images/thumbnails/sixty-one-dot-great-star.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/kolams/sixty-one-dot-great-star-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "sixty-one-dot-petal-hexagon",
+    "title": "61-dot petal hexagon",
+    "category": "pulli-kolam",
+    "occasions": [
+      "everyday"
+    ],
+    "tags": [
+      "idukku-pulli",
+      "dot-joining",
+      "straight-lines"
+    ],
+    "difficulty": "advanced",
+    "grid": {
+      "type": "staggered",
+      "size": 9,
+      "rows": 9,
+      "dots": 61,
+      "layout": "5-6-7-8-9-8-7-6-5 staggered rows"
+    },
+    "palette": "white",
+    "shape": "hexagon",
+    "motifs": [
+      "geometric"
+    ],
+    "regions": [
+      "tamil-nadu"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "kolams/sixty-one-dot-petal-hexagon.svg"
+    },
+    "artwork": {
+      "src": "/images/kolams/sixty-one-dot-petal-hexagon.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "White lines join neighbouring dots in a 5-6-7-8-9-8-7-6-5 staggered rows grid of 61 dots, forming a hexagon two dots out, a ring of six small hexagons, like petals, six arms reaching outwards and pointed tips on the six arms"
+    },
+    "description": "A hexagon two dots out, a ring of six small hexagons, like petals, six arms reaching outwards and pointed tips on the six arms, all drawn as straight lines between neighbouring dots: 66 lines in all. The dots sit in staggered rows (idukku pulli): every other row is shifted by half a space, so each dot has six neighbours and the lines meet at sixty degrees.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "thumbnail": {
+      "src": "/images/thumbnails/sixty-one-dot-petal-hexagon.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/kolams/sixty-one-dot-petal-hexagon-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "sixty-one-dot-star-and-rhombi",
+    "title": "61-dot star and rhombi",
+    "category": "pulli-kolam",
+    "occasions": [
+      "everyday"
+    ],
+    "tags": [
+      "idukku-pulli",
+      "dot-joining",
+      "straight-lines"
+    ],
+    "difficulty": "advanced",
+    "grid": {
+      "type": "staggered",
+      "size": 9,
+      "rows": 9,
+      "dots": 61,
+      "layout": "5-6-7-8-9-8-7-6-5 staggered rows"
+    },
+    "palette": "white",
+    "shape": "hexagon",
+    "motifs": [
+      "geometric"
+    ],
+    "regions": [
+      "tamil-nadu"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "kolams/sixty-one-dot-star-and-rhombi.svg"
+    },
+    "artwork": {
+      "src": "/images/kolams/sixty-one-dot-star-and-rhombi.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "White lines join neighbouring dots in a 5-6-7-8-9-8-7-6-5 staggered rows grid of 61 dots, forming a six-pointed star of two interlaced triangles, six diamond-shaped petals and a hexagon four dots out"
+    },
+    "description": "A six-pointed star of two interlaced triangles, six diamond-shaped petals and a hexagon four dots out, all drawn as straight lines between neighbouring dots: 84 lines in all. The dots sit in staggered rows (idukku pulli): every other row is shifted by half a space, so each dot has six neighbours and the lines meet at sixty degrees.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "thumbnail": {
+      "src": "/images/thumbnails/sixty-one-dot-star-and-rhombi.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/kolams/sixty-one-dot-star-and-rhombi-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "marigold-lotus-mandala",
+    "title": "Marigold lotus mandala",
+    "category": "colour-rangoli",
+    "occasions": [
+      "tamil-new-year",
+      "everyday"
+    ],
+    "tags": [
+      "radial",
+      "32-fold"
+    ],
+    "difficulty": "advanced",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Kumkum red",
+        "hex": "#c8102e"
+      },
+      {
+        "name": "Marigold",
+        "hex": "#f2a516"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      },
+      {
+        "name": "Peacock blue",
+        "hex": "#0f7c8c"
+      },
+      {
+        "name": "Magenta",
+        "hex": "#d6246e"
+      },
+      {
+        "name": "Parrot green",
+        "hex": "#8cc63f"
+      },
+      {
+        "name": "Indigo",
+        "hex": "#2e3a87"
+      },
+      {
+        "name": "Rose pink",
+        "hex": "#f28cb1"
+      },
+      {
+        "name": "Rice white",
+        "hex": "#fbf8f2"
+      }
+    ],
+    "shape": "circular",
+    "motifs": [
+      "floral",
+      "geometric",
+      "mandala"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "rangolis/marigold-lotus-mandala.svg"
+    },
+    "artwork": {
+      "src": "/images/rangolis/marigold-lotus-mandala.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "A circular colour rangoli on a dark floor, from the outside in: a ring of sixteen lotus petals, a scalloped edge, a coloured band, a band of triangles, an eight-pointed star, a ring of eight teardrop petals and a ring of eight dots, each shape outlined in white"
+    },
+    "description": "A ring of sixteen lotus petals, a scalloped edge, a coloured band, a band of triangles, an eight-pointed star, a ring of eight teardrop petals and a ring of eight dots, arranged around the centre in eight rings. Coloured in kumkum red, marigold, turmeric yellow, peacock blue, magenta, parrot green, indigo, rose pink and rice white, with every shape outlined so each colour stands apart.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "featured": true,
+    "thumbnail": {
+      "src": "/images/thumbnails/marigold-lotus-mandala.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/rangolis/marigold-lotus-mandala-print.png",
+      "width": 2400,
+      "height": 2400
+    },
+    "variants": [
+      {
+        "id": "indigo-night",
+        "label": "Indigo and gold",
+        "source": {
+          "file": "rangolis/marigold-lotus-mandala-indigo-night.svg"
+        },
+        "colours": [
+          {
+            "name": "Sky blue",
+            "hex": "#4fb3e8"
+          },
+          {
+            "name": "Turmeric yellow",
+            "hex": "#f5c518"
+          },
+          {
+            "name": "Violet",
+            "hex": "#7b3fa0"
+          },
+          {
+            "name": "Marigold",
+            "hex": "#f2a516"
+          },
+          {
+            "name": "Rice white",
+            "hex": "#fbf8f2"
+          },
+          {
+            "name": "Maroon",
+            "hex": "#7a1f2b"
+          }
+        ],
+        "image": {
+          "src": "/images/rangolis/marigold-lotus-mandala-indigo-night.webp",
+          "width": 1600,
+          "height": 1600
+        }
+      }
+    ]
+  },
+  {
+    "slug": "eight-petal-sunflower",
+    "title": "Eight-petal sunflower",
+    "category": "colour-rangoli",
+    "occasions": [
+      "everyday",
+      "pongal"
+    ],
+    "tags": [
+      "radial",
+      "16-fold"
+    ],
+    "difficulty": "intermediate",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      },
+      {
+        "name": "Marigold",
+        "hex": "#f2a516"
+      },
+      {
+        "name": "Maroon",
+        "hex": "#7a1f2b"
+      },
+      {
+        "name": "Saffron",
+        "hex": "#f26b1d"
+      }
+    ],
+    "shape": "circular",
+    "motifs": [
+      "floral"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "rangolis/eight-petal-sunflower.svg"
+    },
+    "artwork": {
+      "src": "/images/rangolis/eight-petal-sunflower.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "A circular colour rangoli on a dark floor, from the outside in: a ring of eight rounded petals, a ring of eight almond-shaped petals and a ring of sixteen dots, each shape outlined in white"
+    },
+    "description": "A ring of eight rounded petals, a ring of eight almond-shaped petals and a ring of sixteen dots, arranged around the centre in five rings. Coloured in turmeric yellow, marigold, maroon and saffron, with every shape outlined so each colour stands apart.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "thumbnail": {
+      "src": "/images/thumbnails/eight-petal-sunflower.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/rangolis/eight-petal-sunflower-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "peacock-blue-star",
+    "title": "Peacock-blue star",
+    "category": "colour-rangoli",
+    "occasions": [
+      "everyday"
+    ],
+    "tags": [
+      "radial",
+      "12-fold"
+    ],
+    "difficulty": "intermediate",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Peacock blue",
+        "hex": "#0f7c8c"
+      },
+      {
+        "name": "Rice white",
+        "hex": "#fbf8f2"
+      },
+      {
+        "name": "Sky blue",
+        "hex": "#4fb3e8"
+      },
+      {
+        "name": "Indigo",
+        "hex": "#2e3a87"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      }
+    ],
+    "shape": "circular",
+    "motifs": [
+      "geometric"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "rangolis/peacock-blue-star.svg"
+    },
+    "artwork": {
+      "src": "/images/rangolis/peacock-blue-star.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "A circular colour rangoli on a dark floor, from the outside in: a twelve-pointed star, a coloured band, a six-pointed star and a six-pointed star, each shape outlined in white"
+    },
+    "description": "A twelve-pointed star, a coloured band, a six-pointed star and a six-pointed star, arranged around the centre in five rings. Coloured in peacock blue, rice white, sky blue, indigo and turmeric yellow, with every shape outlined so each colour stands apart.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "thumbnail": {
+      "src": "/images/thumbnails/peacock-blue-star.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/rangolis/peacock-blue-star-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "rose-and-leaf-garland",
+    "title": "Rose and leaf garland",
+    "category": "colour-rangoli",
+    "occasions": [
+      "wedding",
+      "everyday"
+    ],
+    "tags": [
+      "radial",
+      "12-fold"
+    ],
+    "difficulty": "intermediate",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Parrot green",
+        "hex": "#8cc63f"
+      },
+      {
+        "name": "Rose pink",
+        "hex": "#f28cb1"
+      },
+      {
+        "name": "Magenta",
+        "hex": "#d6246e"
+      },
+      {
+        "name": "Rice white",
+        "hex": "#fbf8f2"
+      },
+      {
+        "name": "Marigold",
+        "hex": "#f2a516"
+      }
+    ],
+    "shape": "circular",
+    "motifs": [
+      "floral",
+      "geometric"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "rangolis/rose-and-leaf-garland.svg"
+    },
+    "artwork": {
+      "src": "/images/rangolis/rose-and-leaf-garland.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "A circular colour rangoli on a dark floor, from the outside in: twelve pairs of leaves, a ring of twelve rounded petals, a coloured band and a ring of six teardrop petals, each shape outlined in white"
+    },
+    "description": "Twelve pairs of leaves, a ring of twelve rounded petals, a coloured band and a ring of six teardrop petals, arranged around the centre in five rings. Coloured in parrot green, rose pink, magenta, rice white and marigold, with every shape outlined so each colour stands apart.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "thumbnail": {
+      "src": "/images/thumbnails/rose-and-leaf-garland.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/rangolis/rose-and-leaf-garland-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "diwali-lamp-circle",
+    "title": "Diwali lamp circle",
+    "category": "colour-rangoli",
+    "occasions": [
+      "diwali",
+      "karthigai-deepam"
+    ],
+    "tags": [
+      "radial",
+      "16-fold",
+      "diya"
+    ],
+    "difficulty": "intermediate",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Marigold",
+        "hex": "#f2a516"
+      },
+      {
+        "name": "Saffron",
+        "hex": "#f26b1d"
+      },
+      {
+        "name": "Magenta",
+        "hex": "#d6246e"
+      },
+      {
+        "name": "Violet",
+        "hex": "#7b3fa0"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      },
+      {
+        "name": "Kumkum red",
+        "hex": "#c8102e"
+      }
+    ],
+    "shape": "circular",
+    "motifs": [
+      "geometric",
+      "lamp",
+      "floral"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "rangolis/diwali-lamp-circle.svg"
+    },
+    "artwork": {
+      "src": "/images/rangolis/diwali-lamp-circle.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "A circular colour rangoli on a dark floor, from the outside in: a coloured band, eight lit lamps, a ring of sixteen lotus petals, a scalloped edge and an eight-pointed star, each shape outlined in white"
+    },
+    "description": "A coloured band, eight lit lamps, a ring of sixteen lotus petals, a scalloped edge and an eight-pointed star, arranged around the centre in six rings. Coloured in marigold, saffron, magenta, violet, turmeric yellow and kumkum red, with every shape outlined so each colour stands apart.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "featured": true,
+    "thumbnail": {
+      "src": "/images/thumbnails/diwali-lamp-circle.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/rangolis/diwali-lamp-circle-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "twelve-point-geometric-wheel",
+    "title": "Twelve-point geometric wheel",
+    "category": "colour-rangoli",
+    "occasions": [
+      "navaratri",
+      "everyday"
+    ],
+    "tags": [
+      "radial",
+      "36-fold"
+    ],
+    "difficulty": "advanced",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Kumkum red",
+        "hex": "#c8102e"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      },
+      {
+        "name": "Peacock blue",
+        "hex": "#0f7c8c"
+      },
+      {
+        "name": "Rice white",
+        "hex": "#fbf8f2"
+      },
+      {
+        "name": "Violet",
+        "hex": "#7b3fa0"
+      },
+      {
+        "name": "Magenta",
+        "hex": "#d6246e"
+      },
+      {
+        "name": "Parrot green",
+        "hex": "#8cc63f"
+      },
+      {
+        "name": "Indigo",
+        "hex": "#2e3a87"
+      }
+    ],
+    "shape": "circular",
+    "motifs": [
+      "geometric",
+      "mandala"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "rangolis/twelve-point-geometric-wheel.svg"
+    },
+    "artwork": {
+      "src": "/images/rangolis/twelve-point-geometric-wheel.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "A circular colour rangoli on a dark floor, from the outside in: a band of triangles, a coloured band, a twelve-pointed star, a twelve-pointed star, a coloured band and a band of triangles, each shape outlined in white"
+    },
+    "description": "A band of triangles, a coloured band, a twelve-pointed star, a twelve-pointed star, a coloured band and a band of triangles, arranged around the centre in seven rings. Coloured in kumkum red, turmeric yellow, peacock blue, rice white, violet, magenta, parrot green and indigo, with every shape outlined so each colour stands apart.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "thumbnail": {
+      "src": "/images/thumbnails/twelve-point-geometric-wheel.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/rangolis/twelve-point-geometric-wheel-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "lotus-pond-mandala",
+    "title": "Lotus pond mandala",
+    "category": "colour-rangoli",
+    "occasions": [
+      "everyday",
+      "tamil-new-year"
+    ],
+    "tags": [
+      "radial",
+      "24-fold"
+    ],
+    "difficulty": "advanced",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Rose pink",
+        "hex": "#f28cb1"
+      },
+      {
+        "name": "Magenta",
+        "hex": "#d6246e"
+      },
+      {
+        "name": "Peacock blue",
+        "hex": "#0f7c8c"
+      },
+      {
+        "name": "Rice white",
+        "hex": "#fbf8f2"
+      },
+      {
+        "name": "Leaf green",
+        "hex": "#3a9d23"
+      },
+      {
+        "name": "Sky blue",
+        "hex": "#4fb3e8"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      }
+    ],
+    "shape": "circular",
+    "motifs": [
+      "floral",
+      "geometric",
+      "mandala"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "rangolis/lotus-pond-mandala.svg"
+    },
+    "artwork": {
+      "src": "/images/rangolis/lotus-pond-mandala.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "A circular colour rangoli on a dark floor, from the outside in: a ring of twelve lotus petals, a ring of twelve lotus petals, a coloured band, a ring of 24 dots, eight pairs of leaves, a coloured band and a ring of eight lotus petals, each shape outlined in white"
+    },
+    "description": "A ring of twelve lotus petals, a ring of twelve lotus petals, a coloured band, a ring of 24 dots, eight pairs of leaves, a coloured band and a ring of eight lotus petals, arranged around the centre in eight rings. Coloured in rose pink, magenta, peacock blue, rice white, leaf green, sky blue and turmeric yellow, with every shape outlined so each colour stands apart.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "thumbnail": {
+      "src": "/images/thumbnails/lotus-pond-mandala.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/rangolis/lotus-pond-mandala-print.png",
+      "width": 2400,
+      "height": 2400
+    },
+    "variants": [
+      {
+        "id": "sunrise",
+        "label": "Sunrise oranges",
+        "source": {
+          "file": "rangolis/lotus-pond-mandala-sunrise.svg"
+        },
+        "colours": [
+          {
+            "name": "Marigold",
+            "hex": "#f2a516"
+          },
+          {
+            "name": "Saffron",
+            "hex": "#f26b1d"
+          },
+          {
+            "name": "Turmeric yellow",
+            "hex": "#f5c518"
+          },
+          {
+            "name": "Rice white",
+            "hex": "#fbf8f2"
+          },
+          {
+            "name": "Parrot green",
+            "hex": "#8cc63f"
+          },
+          {
+            "name": "Kumkum red",
+            "hex": "#c8102e"
+          }
+        ],
+        "image": {
+          "src": "/images/rangolis/lotus-pond-mandala-sunrise.webp",
+          "width": 1600,
+          "height": 1600
+        }
+      }
+    ]
+  },
+  {
+    "slug": "kumkum-and-turmeric-star",
+    "title": "Kumkum and turmeric star",
+    "category": "colour-rangoli",
+    "occasions": [
+      "pongal",
+      "everyday"
+    ],
+    "tags": [
+      "radial",
+      "8-fold"
+    ],
+    "difficulty": "intermediate",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Kumkum red",
+        "hex": "#c8102e"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      },
+      {
+        "name": "Maroon",
+        "hex": "#7a1f2b"
+      }
+    ],
+    "shape": "circular",
+    "motifs": [
+      "geometric",
+      "floral"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "rangolis/kumkum-and-turmeric-star.svg"
+    },
+    "artwork": {
+      "src": "/images/rangolis/kumkum-and-turmeric-star.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "A circular colour rangoli on a pale floor, from the outside in: an eight-pointed star, an eight-pointed star and a ring of eight almond-shaped petals, each shape outlined in a dark line"
+    },
+    "description": "An eight-pointed star, an eight-pointed star and a ring of eight almond-shaped petals, arranged around the centre in five rings. Coloured in kumkum red, turmeric yellow and maroon, with every shape outlined so each colour stands apart.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "thumbnail": {
+      "src": "/images/thumbnails/kumkum-and-turmeric-star.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/rangolis/kumkum-and-turmeric-star-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "violet-chrysanthemum",
+    "title": "Violet chrysanthemum",
+    "category": "colour-rangoli",
+    "occasions": [
+      "navaratri",
+      "everyday"
+    ],
+    "tags": [
+      "radial",
+      "24-fold"
+    ],
+    "difficulty": "intermediate",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Violet",
+        "hex": "#7b3fa0"
+      },
+      {
+        "name": "Magenta",
+        "hex": "#d6246e"
+      },
+      {
+        "name": "Rose pink",
+        "hex": "#f28cb1"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      },
+      {
+        "name": "Saffron",
+        "hex": "#f26b1d"
+      }
+    ],
+    "shape": "circular",
+    "motifs": [
+      "floral"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "rangolis/violet-chrysanthemum.svg"
+    },
+    "artwork": {
+      "src": "/images/rangolis/violet-chrysanthemum.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "A circular colour rangoli on a dark floor, from the outside in: a ring of 24 almond-shaped petals, a ring of 24 almond-shaped petals, a ring of twelve almond-shaped petals and a ring of ten dots, each shape outlined in white"
+    },
+    "description": "A ring of 24 almond-shaped petals, a ring of 24 almond-shaped petals, a ring of twelve almond-shaped petals and a ring of ten dots, arranged around the centre in five rings. Coloured in violet, magenta, rose pink, turmeric yellow and saffron, with every shape outlined so each colour stands apart.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "thumbnail": {
+      "src": "/images/thumbnails/violet-chrysanthemum.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/rangolis/violet-chrysanthemum-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "scalloped-sun-mandala",
+    "title": "Scalloped sun mandala",
+    "category": "colour-rangoli",
+    "occasions": [
+      "pongal",
+      "tamil-new-year"
+    ],
+    "tags": [
+      "radial",
+      "20-fold"
+    ],
+    "difficulty": "advanced",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Marigold",
+        "hex": "#f2a516"
+      },
+      {
+        "name": "Saffron",
+        "hex": "#f26b1d"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      },
+      {
+        "name": "Kumkum red",
+        "hex": "#c8102e"
+      },
+      {
+        "name": "Rice white",
+        "hex": "#fbf8f2"
+      }
+    ],
+    "shape": "circular",
+    "motifs": [
+      "geometric",
+      "floral",
+      "mandala"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "rangolis/scalloped-sun-mandala.svg"
+    },
+    "artwork": {
+      "src": "/images/rangolis/scalloped-sun-mandala.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "A circular colour rangoli on a dark floor, from the outside in: a scalloped edge, a coloured band, a band of triangles, a coloured band, a ring of ten teardrop petals, a scalloped edge and a ten-pointed star, each shape outlined in white"
+    },
+    "description": "A scalloped edge, a coloured band, a band of triangles, a coloured band, a ring of ten teardrop petals, a scalloped edge and a ten-pointed star, arranged around the centre in eight rings. Coloured in marigold, saffron, turmeric yellow, kumkum red and rice white, with every shape outlined so each colour stands apart.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "thumbnail": {
+      "src": "/images/thumbnails/scalloped-sun-mandala.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/rangolis/scalloped-sun-mandala-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "six-petal-jasmine",
+    "title": "Six-petal jasmine",
+    "category": "colour-rangoli",
+    "occasions": [
+      "everyday"
+    ],
+    "tags": [
+      "radial",
+      "6-fold"
+    ],
+    "difficulty": "beginner",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Rice white",
+        "hex": "#fbf8f2"
+      },
+      {
+        "name": "Sky blue",
+        "hex": "#4fb3e8"
+      },
+      {
+        "name": "Parrot green",
+        "hex": "#8cc63f"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      }
+    ],
+    "shape": "circular",
+    "motifs": [
+      "floral"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "rangolis/six-petal-jasmine.svg"
+    },
+    "artwork": {
+      "src": "/images/rangolis/six-petal-jasmine.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "A circular colour rangoli on a dark floor, from the outside in: a ring of six rounded petals, a ring of six teardrop petals and six pairs of leaves, each shape outlined in white"
+    },
+    "description": "A ring of six rounded petals, a ring of six teardrop petals and six pairs of leaves, arranged around the centre in four rings. Coloured in rice white, sky blue, parrot green and turmeric yellow, with every shape outlined so each colour stands apart.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "thumbnail": {
+      "src": "/images/thumbnails/six-petal-jasmine.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/rangolis/six-petal-jasmine-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "parrot-green-wheel",
+    "title": "Parrot-green wheel",
+    "category": "colour-rangoli",
+    "occasions": [
+      "everyday"
+    ],
+    "tags": [
+      "radial",
+      "24-fold"
+    ],
+    "difficulty": "intermediate",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Parrot green",
+        "hex": "#8cc63f"
+      },
+      {
+        "name": "Leaf green",
+        "hex": "#3a9d23"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      },
+      {
+        "name": "Rice white",
+        "hex": "#fbf8f2"
+      },
+      {
+        "name": "Kumkum red",
+        "hex": "#c8102e"
+      }
+    ],
+    "shape": "circular",
+    "motifs": [
+      "geometric",
+      "floral"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "rangolis/parrot-green-wheel.svg"
+    },
+    "artwork": {
+      "src": "/images/rangolis/parrot-green-wheel.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "A circular colour rangoli on a dark floor, from the outside in: a coloured band, a scalloped edge, a ring of twelve teardrop petals, a coloured band and a six-pointed star, each shape outlined in white"
+    },
+    "description": "A coloured band, a scalloped edge, a ring of twelve teardrop petals, a coloured band and a six-pointed star, arranged around the centre in six rings. Coloured in parrot green, leaf green, turmeric yellow, rice white and kumkum red, with every shape outlined so each colour stands apart.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "thumbnail": {
+      "src": "/images/thumbnails/parrot-green-wheel.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/rangolis/parrot-green-wheel-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "sixteen-petal-dahlia",
+    "title": "Sixteen-petal dahlia",
+    "category": "colour-rangoli",
+    "occasions": [
+      "diwali",
+      "everyday"
+    ],
+    "tags": [
+      "radial",
+      "16-fold"
+    ],
+    "difficulty": "intermediate",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Saffron",
+        "hex": "#f26b1d"
+      },
+      {
+        "name": "Marigold",
+        "hex": "#f2a516"
+      },
+      {
+        "name": "Kumkum red",
+        "hex": "#c8102e"
+      },
+      {
+        "name": "Rose pink",
+        "hex": "#f28cb1"
+      },
+      {
+        "name": "Maroon",
+        "hex": "#7a1f2b"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      }
+    ],
+    "shape": "circular",
+    "motifs": [
+      "floral"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "rangolis/sixteen-petal-dahlia.svg"
+    },
+    "artwork": {
+      "src": "/images/rangolis/sixteen-petal-dahlia.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "A circular colour rangoli on a dark floor, from the outside in: a ring of sixteen rounded petals, a ring of sixteen rounded petals, a ring of sixteen rounded petals, a ring of sixteen dots and a ring of eight dots, each shape outlined in white"
+    },
+    "description": "A ring of sixteen rounded petals, a ring of sixteen rounded petals, a ring of sixteen rounded petals, a ring of sixteen dots and a ring of eight dots, arranged around the centre in six rings. Coloured in saffron, marigold, kumkum red, rose pink, maroon and turmeric yellow, with every shape outlined so each colour stands apart.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "thumbnail": {
+      "src": "/images/thumbnails/sixteen-petal-dahlia.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/rangolis/sixteen-petal-dahlia-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "four-lamp-lotus",
+    "title": "Four-lamp lotus",
+    "category": "colour-rangoli",
+    "occasions": [
+      "diwali",
+      "karthigai-deepam"
+    ],
+    "tags": [
+      "radial",
+      "8-fold",
+      "diya"
+    ],
+    "difficulty": "intermediate",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Rose pink",
+        "hex": "#f28cb1"
+      },
+      {
+        "name": "Magenta",
+        "hex": "#d6246e"
+      },
+      {
+        "name": "Kumkum red",
+        "hex": "#c8102e"
+      },
+      {
+        "name": "Marigold",
+        "hex": "#f2a516"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      },
+      {
+        "name": "Rice white",
+        "hex": "#fbf8f2"
+      }
+    ],
+    "shape": "circular",
+    "motifs": [
+      "floral",
+      "lamp",
+      "geometric"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "rangolis/four-lamp-lotus.svg"
+    },
+    "artwork": {
+      "src": "/images/rangolis/four-lamp-lotus.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "A circular colour rangoli on a dark floor, from the outside in: a ring of eight lotus petals, four lit lamps, a coloured band and a ring of eight teardrop petals, each shape outlined in white"
+    },
+    "description": "A ring of eight lotus petals, four lit lamps, a coloured band and a ring of eight teardrop petals, arranged around the centre in five rings. Coloured in rose pink, magenta, kumkum red, marigold, turmeric yellow and rice white, with every shape outlined so each colour stands apart.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "thumbnail": {
+      "src": "/images/thumbnails/four-lamp-lotus.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/rangolis/four-lamp-lotus-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "indigo-lattice-star",
+    "title": "Indigo lattice star",
+    "category": "colour-rangoli",
+    "occasions": [
+      "everyday"
+    ],
+    "tags": [
+      "radial",
+      "16-fold"
+    ],
+    "difficulty": "advanced",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Indigo",
+        "hex": "#2e3a87"
+      },
+      {
+        "name": "Sky blue",
+        "hex": "#4fb3e8"
+      },
+      {
+        "name": "Rice white",
+        "hex": "#fbf8f2"
+      },
+      {
+        "name": "Peacock blue",
+        "hex": "#0f7c8c"
+      }
+    ],
+    "shape": "circular",
+    "motifs": [
+      "geometric",
+      "mandala"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "rangolis/indigo-lattice-star.svg"
+    },
+    "artwork": {
+      "src": "/images/rangolis/indigo-lattice-star.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "A circular colour rangoli on a pale floor, from the outside in: a sixteen-pointed star, a coloured band, a band of triangles, an eight-pointed star, an eight-pointed star, a coloured band and an eight-pointed star, each shape outlined in a dark line"
+    },
+    "description": "A sixteen-pointed star, a coloured band, a band of triangles, an eight-pointed star, an eight-pointed star, a coloured band and an eight-pointed star, arranged around the centre in eight rings. Coloured in indigo, sky blue, rice white and peacock blue, with every shape outlined so each colour stands apart.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "thumbnail": {
+      "src": "/images/thumbnails/indigo-lattice-star.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/rangolis/indigo-lattice-star-print.png",
+      "width": 2400,
+      "height": 2400
+    },
+    "variants": [
+      {
+        "id": "terracotta",
+        "label": "Terracotta and cream",
+        "source": {
+          "file": "rangolis/indigo-lattice-star-terracotta.svg"
+        },
+        "colours": [
+          {
+            "name": "Maroon",
+            "hex": "#7a1f2b"
+          },
+          {
+            "name": "Saffron",
+            "hex": "#f26b1d"
+          },
+          {
+            "name": "Rice white",
+            "hex": "#fbf8f2"
+          },
+          {
+            "name": "Kumkum red",
+            "hex": "#c8102e"
+          }
+        ],
+        "image": {
+          "src": "/images/rangolis/indigo-lattice-star-terracotta.webp",
+          "width": 1600,
+          "height": 1600
+        }
+      }
+    ]
+  },
+  {
+    "slug": "marigold-ring-of-lamps",
+    "title": "Ring of twelve lamps",
+    "category": "colour-rangoli",
+    "occasions": [
+      "karthigai-deepam",
+      "diwali"
+    ],
+    "tags": [
+      "radial",
+      "12-fold",
+      "diya"
+    ],
+    "difficulty": "intermediate",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Marigold",
+        "hex": "#f2a516"
+      },
+      {
+        "name": "Saffron",
+        "hex": "#f26b1d"
+      },
+      {
+        "name": "Kumkum red",
+        "hex": "#c8102e"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      },
+      {
+        "name": "Maroon",
+        "hex": "#7a1f2b"
+      }
+    ],
+    "shape": "circular",
+    "motifs": [
+      "lamp",
+      "geometric",
+      "floral"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "rangolis/marigold-ring-of-lamps.svg"
+    },
+    "artwork": {
+      "src": "/images/rangolis/marigold-ring-of-lamps.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "A circular colour rangoli on a dark floor, from the outside in: twelve lit lamps, a coloured band, a ring of twelve lotus petals, a scalloped edge and a six-pointed star, each shape outlined in white"
+    },
+    "description": "Twelve lit lamps, a coloured band, a ring of twelve lotus petals, a scalloped edge and a six-pointed star, arranged around the centre in six rings. Coloured in marigold, saffron, kumkum red, turmeric yellow and maroon, with every shape outlined so each colour stands apart.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "thumbnail": {
+      "src": "/images/thumbnails/marigold-ring-of-lamps.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/rangolis/marigold-ring-of-lamps-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "simple-five-petal-flower",
+    "title": "Simple five-petal flower",
+    "category": "colour-rangoli",
+    "occasions": [
+      "everyday"
+    ],
+    "tags": [
+      "radial",
+      "5-fold"
+    ],
+    "difficulty": "beginner",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      },
+      {
+        "name": "Parrot green",
+        "hex": "#8cc63f"
+      },
+      {
+        "name": "Saffron",
+        "hex": "#f26b1d"
+      }
+    ],
+    "shape": "circular",
+    "motifs": [
+      "floral"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "rangolis/simple-five-petal-flower.svg"
+    },
+    "artwork": {
+      "src": "/images/rangolis/simple-five-petal-flower.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "A circular colour rangoli on a dark floor, from the outside in: a ring of five rounded petals and five pairs of leaves, each shape outlined in white"
+    },
+    "description": "A ring of five rounded petals and five pairs of leaves, arranged around the centre in three rings. Coloured in turmeric yellow, parrot green and saffron, with every shape outlined so each colour stands apart.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "thumbnail": {
+      "src": "/images/thumbnails/simple-five-petal-flower.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/rangolis/simple-five-petal-flower-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "magenta-wheel-of-petals",
+    "title": "Magenta wheel of petals",
+    "category": "colour-rangoli",
+    "occasions": [
+      "wedding",
+      "everyday"
+    ],
+    "tags": [
+      "radial",
+      "20-fold"
+    ],
+    "difficulty": "advanced",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Magenta",
+        "hex": "#d6246e"
+      },
+      {
+        "name": "Rose pink",
+        "hex": "#f28cb1"
+      },
+      {
+        "name": "Violet",
+        "hex": "#7b3fa0"
+      },
+      {
+        "name": "Rice white",
+        "hex": "#fbf8f2"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      }
+    ],
+    "shape": "circular",
+    "motifs": [
+      "geometric",
+      "floral",
+      "mandala"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "rangolis/magenta-wheel-of-petals.svg"
+    },
+    "artwork": {
+      "src": "/images/rangolis/magenta-wheel-of-petals.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "A circular colour rangoli on a dark floor, from the outside in: a coloured band, a ring of twenty teardrop petals, a coloured band, a ring of twenty dots, a ring of ten almond-shaped petals and a coloured band, each shape outlined in white"
+    },
+    "description": "A coloured band, a ring of twenty teardrop petals, a coloured band, a ring of twenty dots, a ring of ten almond-shaped petals and a coloured band, arranged around the centre in seven rings. Coloured in magenta, rose pink, violet, rice white and turmeric yellow, with every shape outlined so each colour stands apart.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "thumbnail": {
+      "src": "/images/thumbnails/magenta-wheel-of-petals.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/rangolis/magenta-wheel-of-petals-print.png",
+      "width": 2400,
+      "height": 2400
+    },
+    "variants": [
+      {
+        "id": "leaf-green",
+        "label": "Leaf greens",
+        "source": {
+          "file": "rangolis/magenta-wheel-of-petals-leaf-green.svg"
+        },
+        "colours": [
+          {
+            "name": "Leaf green",
+            "hex": "#3a9d23"
+          },
+          {
+            "name": "Parrot green",
+            "hex": "#8cc63f"
+          },
+          {
+            "name": "Peacock blue",
+            "hex": "#0f7c8c"
+          },
+          {
+            "name": "Rice white",
+            "hex": "#fbf8f2"
+          },
+          {
+            "name": "Turmeric yellow",
+            "hex": "#f5c518"
+          }
+        ],
+        "image": {
+          "src": "/images/rangolis/magenta-wheel-of-petals-leaf-green.webp",
+          "width": 1600,
+          "height": 1600
+        }
+      }
+    ]
+  },
+  {
+    "slug": "peacock-with-fanned-tail",
+    "title": "Peacock with a fanned tail",
+    "category": "freehand-rangoli",
+    "occasions": [
+      "everyday"
+    ],
+    "tags": [],
+    "difficulty": "intermediate",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Peacock blue",
+        "hex": "#0f7c8c"
+      },
+      {
+        "name": "Leaf green",
+        "hex": "#3a9d23"
+      },
+      {
+        "name": "Indigo",
+        "hex": "#2e3a87"
+      },
+      {
+        "name": "Marigold",
+        "hex": "#f2a516"
+      },
+      {
+        "name": "Parrot green",
+        "hex": "#8cc63f"
+      }
+    ],
+    "shape": "freeform",
+    "motifs": [
+      "peacock",
+      "bird",
+      "figurative"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "rangolis/peacock-with-fanned-tail.svg"
+    },
+    "artwork": {
+      "src": "/images/rangolis/peacock-with-fanned-tail.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "A peacock in profile facing right, its long tail of nine eye-feathers fanning out behind it in greens and blues, outlined in white on a dark floor"
+    },
+    "description": "A single peacock in profile, its tail spread in a wide arc of eye-feathers. Each feather is a curved stem ending in an eye of three nested colours. Coloured in peacock blue, leaf green, indigo, marigold and parrot green.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "featured": true,
+    "thumbnail": {
+      "src": "/images/thumbnails/peacock-with-fanned-tail.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/rangolis/peacock-with-fanned-tail-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "pair-of-peacocks",
+    "title": "Pair of peacocks",
+    "category": "freehand-rangoli",
+    "occasions": [
+      "everyday"
+    ],
+    "tags": [],
+    "difficulty": "advanced",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Peacock blue",
+        "hex": "#0f7c8c"
+      },
+      {
+        "name": "Leaf green",
+        "hex": "#3a9d23"
+      },
+      {
+        "name": "Indigo",
+        "hex": "#2e3a87"
+      },
+      {
+        "name": "Marigold",
+        "hex": "#f2a516"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      },
+      {
+        "name": "Sky blue",
+        "hex": "#4fb3e8"
+      },
+      {
+        "name": "Rose pink",
+        "hex": "#f28cb1"
+      },
+      {
+        "name": "Magenta",
+        "hex": "#d6246e"
+      }
+    ],
+    "shape": "freeform",
+    "motifs": [
+      "peacock",
+      "bird",
+      "figurative",
+      "floral"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "rangolis/pair-of-peacocks.svg"
+    },
+    "artwork": {
+      "src": "/images/rangolis/pair-of-peacocks.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "Two peacocks facing each other on either side of a pink and yellow flower, their tails sweeping down and outwards, on a maroon floor"
+    },
+    "description": "Two peacocks face each other across a central flower, mirror images of one another. A balanced design for a doorway, with the flower marking the centre. Coloured in peacock blue, leaf green, indigo, marigold, turmeric yellow, sky blue, rose pink and magenta.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "thumbnail": {
+      "src": "/images/thumbnails/pair-of-peacocks.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/rangolis/pair-of-peacocks-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "peacock-in-a-lotus-circle",
+    "title": "Peacock in a lotus circle",
+    "category": "freehand-rangoli",
+    "occasions": [
+      "everyday"
+    ],
+    "tags": [],
+    "difficulty": "advanced",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Peacock blue",
+        "hex": "#0f7c8c"
+      },
+      {
+        "name": "Parrot green",
+        "hex": "#8cc63f"
+      },
+      {
+        "name": "Indigo",
+        "hex": "#2e3a87"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      },
+      {
+        "name": "Sky blue",
+        "hex": "#4fb3e8"
+      },
+      {
+        "name": "Rose pink",
+        "hex": "#f28cb1"
+      },
+      {
+        "name": "Violet",
+        "hex": "#7b3fa0"
+      }
+    ],
+    "shape": "circular",
+    "motifs": [
+      "peacock",
+      "bird",
+      "figurative",
+      "floral"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "rangolis/peacock-in-a-lotus-circle.svg"
+    },
+    "artwork": {
+      "src": "/images/rangolis/peacock-in-a-lotus-circle.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "A small peacock with a fanned tail inside a circle of pink and purple lotus petals, on a dark grey floor"
+    },
+    "description": "A peacock framed by a ring of lotus petals. The circle keeps the design compact, so it suits a small space in front of a door. Coloured in peacock blue, parrot green, indigo, turmeric yellow, sky blue, rose pink and violet.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "thumbnail": {
+      "src": "/images/thumbnails/peacock-in-a-lotus-circle.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/rangolis/peacock-in-a-lotus-circle-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "dancing-peacock",
+    "title": "Dancing peacock",
+    "category": "freehand-rangoli",
+    "occasions": [
+      "everyday"
+    ],
+    "tags": [],
+    "difficulty": "advanced",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Peacock blue",
+        "hex": "#0f7c8c"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      },
+      {
+        "name": "Indigo",
+        "hex": "#2e3a87"
+      },
+      {
+        "name": "Marigold",
+        "hex": "#f2a516"
+      },
+      {
+        "name": "Leaf green",
+        "hex": "#3a9d23"
+      }
+    ],
+    "shape": "freeform",
+    "motifs": [
+      "peacock",
+      "bird",
+      "figurative"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "rangolis/dancing-peacock.svg"
+    },
+    "artwork": {
+      "src": "/images/rangolis/dancing-peacock.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "A peacock facing right with its tail raised in a full fan of eleven eye-feathers behind it, in green, turquoise and gold on a deep blue floor"
+    },
+    "description": "The peacock's tail is raised in a full upright fan, the way a peacock displays. The eye-feathers spread evenly from the body like the spokes of a wheel. Coloured in peacock blue, turmeric yellow, indigo, marigold and leaf green.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "thumbnail": {
+      "src": "/images/thumbnails/dancing-peacock.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/rangolis/dancing-peacock-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "lamp-on-a-lotus",
+    "title": "Lamp on a lotus",
+    "category": "freehand-rangoli",
+    "occasions": [
+      "diwali",
+      "karthigai-deepam"
+    ],
+    "tags": [],
+    "difficulty": "beginner",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Rose pink",
+        "hex": "#f28cb1"
+      },
+      {
+        "name": "Magenta",
+        "hex": "#d6246e"
+      },
+      {
+        "name": "Parrot green",
+        "hex": "#8cc63f"
+      },
+      {
+        "name": "Saffron",
+        "hex": "#f26b1d"
+      },
+      {
+        "name": "Marigold",
+        "hex": "#f2a516"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      }
+    ],
+    "shape": "circular",
+    "motifs": [
+      "lamp",
+      "floral"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "festivals/lamp-on-a-lotus.svg"
+    },
+    "artwork": {
+      "src": "/images/festivals/lamp-on-a-lotus.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "A lit clay lamp resting on an open pink lotus with eight petals, on a deep blue floor"
+    },
+    "description": "A single lit lamp sits on an open lotus. Few shapes and large areas of colour make it a good first festival rangoli. Coloured in rose pink, magenta, parrot green, saffron, marigold and turmeric yellow.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "featured": true,
+    "thumbnail": {
+      "src": "/images/thumbnails/lamp-on-a-lotus.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/festivals/lamp-on-a-lotus-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "four-lamps-around-a-flower",
+    "title": "Four lamps around a flower",
+    "category": "freehand-rangoli",
+    "occasions": [
+      "diwali",
+      "karthigai-deepam"
+    ],
+    "tags": [],
+    "difficulty": "intermediate",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      },
+      {
+        "name": "Marigold",
+        "hex": "#f2a516"
+      },
+      {
+        "name": "Kumkum red",
+        "hex": "#c8102e"
+      }
+    ],
+    "shape": "circular",
+    "motifs": [
+      "lamp",
+      "floral"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "festivals/four-lamps-around-a-flower.svg"
+    },
+    "artwork": {
+      "src": "/images/festivals/four-lamps-around-a-flower.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "A yellow and orange flower at the centre with four lit lamps set around it at the top, bottom and sides, on a dark floor"
+    },
+    "description": "Four lamps stand around a central flower, one on each side. Draw the flower first, then place the lamps at equal distances so the design stays balanced. Coloured in turmeric yellow, marigold and kumkum red.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "thumbnail": {
+      "src": "/images/thumbnails/four-lamps-around-a-flower.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/festivals/four-lamps-around-a-flower-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "row-of-five-lamps",
+    "title": "Row of five lamps",
+    "category": "freehand-rangoli",
+    "occasions": [
+      "diwali",
+      "karthigai-deepam"
+    ],
+    "tags": [],
+    "difficulty": "beginner",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Marigold",
+        "hex": "#f2a516"
+      },
+      {
+        "name": "Saffron",
+        "hex": "#f26b1d"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      }
+    ],
+    "shape": "border",
+    "motifs": [
+      "lamp",
+      "floral"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "festivals/row-of-five-lamps.svg"
+    },
+    "artwork": {
+      "src": "/images/festivals/row-of-five-lamps.webp",
+      "width": 1600,
+      "height": 800,
+      "alt": "Five lit clay lamps in a row beneath a garland of marigold flowers, on a maroon floor, as a wide border"
+    },
+    "description": "A border of five lamps under a marigold garland, wide enough for a doorstep or the edge of a larger design. Coloured in marigold, saffron and turmeric yellow.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "thumbnail": {
+      "src": "/images/thumbnails/row-of-five-lamps.webp",
+      "width": 600,
+      "height": 300
+    },
+    "download": {
+      "src": "/images/festivals/row-of-five-lamps-print.png",
+      "width": 2400,
+      "height": 1200
+    }
+  },
+  {
+    "slug": "twin-lamps-and-garland",
+    "title": "Twin lamps and garland",
+    "category": "freehand-rangoli",
+    "occasions": [
+      "diwali",
+      "karthigai-deepam"
+    ],
+    "tags": [],
+    "difficulty": "intermediate",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Leaf green",
+        "hex": "#3a9d23"
+      },
+      {
+        "name": "Parrot green",
+        "hex": "#8cc63f"
+      },
+      {
+        "name": "Rose pink",
+        "hex": "#f28cb1"
+      },
+      {
+        "name": "Magenta",
+        "hex": "#d6246e"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      },
+      {
+        "name": "Kumkum red",
+        "hex": "#c8102e"
+      },
+      {
+        "name": "Marigold",
+        "hex": "#f2a516"
+      }
+    ],
+    "shape": "freeform",
+    "motifs": [
+      "lamp",
+      "floral"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "festivals/twin-lamps-and-garland.svg"
+    },
+    "artwork": {
+      "src": "/images/festivals/twin-lamps-and-garland.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "Two lit lamps side by side under an arch of pink flowers and green leaves, on a dark grey floor"
+    },
+    "description": "Two lamps stand under an arch of flowers and leaves. The arch is a half wreath: draw its curve first, then add flowers at equal steps. Coloured in leaf green, parrot green, rose pink, magenta, turmeric yellow, kumkum red and marigold.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "thumbnail": {
+      "src": "/images/thumbnails/twin-lamps-and-garland.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/festivals/twin-lamps-and-garland-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "pongal-pot-with-sugarcane",
+    "title": "Pongal pot with sugarcane",
+    "category": "freehand-rangoli",
+    "occasions": [
+      "pongal"
+    ],
+    "tags": [
+      "pongal-pot",
+      "sugarcane"
+    ],
+    "difficulty": "intermediate",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Kumkum red",
+        "hex": "#c8102e"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      },
+      {
+        "name": "Rice white",
+        "hex": "#fbf8f2"
+      },
+      {
+        "name": "Leaf green",
+        "hex": "#3a9d23"
+      },
+      {
+        "name": "Violet",
+        "hex": "#7b3fa0"
+      },
+      {
+        "name": "Maroon",
+        "hex": "#7a1f2b"
+      }
+    ],
+    "shape": "freeform",
+    "motifs": [
+      "figurative"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "festivals/pongal-pot-with-sugarcane.svg"
+    },
+    "artwork": {
+      "src": "/images/festivals/pongal-pot-with-sugarcane.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "A red clay pot overflowing with white rice, with two sugarcane stalks crossed behind it, on a red-oxide floor"
+    },
+    "description": "The pot of Pongal overflowing with rice, with two sugarcane stalks crossed behind it. Coloured in kumkum red, turmeric yellow, rice white, leaf green, violet and maroon.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "featured": true,
+    "thumbnail": {
+      "src": "/images/thumbnails/pongal-pot-with-sugarcane.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/festivals/pongal-pot-with-sugarcane-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "pongal-pot-and-sun",
+    "title": "Pongal pot and the sun",
+    "category": "freehand-rangoli",
+    "occasions": [
+      "pongal"
+    ],
+    "tags": [
+      "pongal-pot",
+      "sugarcane",
+      "sun"
+    ],
+    "difficulty": "advanced",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Marigold",
+        "hex": "#f2a516"
+      },
+      {
+        "name": "Saffron",
+        "hex": "#f26b1d"
+      },
+      {
+        "name": "Violet",
+        "hex": "#7b3fa0"
+      },
+      {
+        "name": "Maroon",
+        "hex": "#7a1f2b"
+      },
+      {
+        "name": "Parrot green",
+        "hex": "#8cc63f"
+      },
+      {
+        "name": "Kumkum red",
+        "hex": "#c8102e"
+      },
+      {
+        "name": "Rice white",
+        "hex": "#fbf8f2"
+      },
+      {
+        "name": "Leaf green",
+        "hex": "#3a9d23"
+      }
+    ],
+    "shape": "freeform",
+    "motifs": [
+      "figurative"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "festivals/pongal-pot-and-sun.svg"
+    },
+    "artwork": {
+      "src": "/images/festivals/pongal-pot-and-sun.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "A clay pot overflowing with rice between two sugarcane stalks, with a rayed sun above, on a dark green floor"
+    },
+    "description": "The Pongal pot between two sugarcane stalks, with the sun above. Draw the pot first, then the stalks either side, and the sun last. Coloured in marigold, saffron, violet, maroon, parrot green, kumkum red, rice white and leaf green.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "thumbnail": {
+      "src": "/images/thumbnails/pongal-pot-and-sun.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/festivals/pongal-pot-and-sun-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "pongal-pot-in-a-flower-circle",
+    "title": "Pongal pot in a flower circle",
+    "category": "freehand-rangoli",
+    "occasions": [
+      "pongal"
+    ],
+    "tags": [
+      "pongal-pot"
+    ],
+    "difficulty": "intermediate",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      },
+      {
+        "name": "Marigold",
+        "hex": "#f2a516"
+      },
+      {
+        "name": "Rice white",
+        "hex": "#fbf8f2"
+      },
+      {
+        "name": "Kumkum red",
+        "hex": "#c8102e"
+      },
+      {
+        "name": "Parrot green",
+        "hex": "#8cc63f"
+      }
+    ],
+    "shape": "circular",
+    "motifs": [
+      "figurative",
+      "floral"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "festivals/pongal-pot-in-a-flower-circle.svg"
+    },
+    "artwork": {
+      "src": "/images/festivals/pongal-pot-in-a-flower-circle.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "A clay pot overflowing with rice inside a circle of yellow and orange petals, on a maroon floor"
+    },
+    "description": "The Pongal pot sits inside a ring of petals, which frames it and keeps the design round. Coloured in turmeric yellow, marigold, rice white, kumkum red and parrot green.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "thumbnail": {
+      "src": "/images/thumbnails/pongal-pot-in-a-flower-circle.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/festivals/pongal-pot-in-a-flower-circle-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "flower-and-vine-wreath",
+    "title": "Double vine wreath",
+    "category": "freehand-rangoli",
+    "occasions": [
+      "everyday"
+    ],
+    "tags": [],
+    "difficulty": "beginner",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Leaf green",
+        "hex": "#3a9d23"
+      },
+      {
+        "name": "Parrot green",
+        "hex": "#8cc63f"
+      },
+      {
+        "name": "Rose pink",
+        "hex": "#f28cb1"
+      },
+      {
+        "name": "Marigold",
+        "hex": "#f2a516"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      },
+      {
+        "name": "Saffron",
+        "hex": "#f26b1d"
+      }
+    ],
+    "shape": "circular",
+    "motifs": [
+      "floral"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "rangolis/flower-and-vine-wreath.svg"
+    },
+    "artwork": {
+      "src": "/images/rangolis/flower-and-vine-wreath.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "Two rings of green vine, one inside the other, with pairs of leaves and pink and yellow flowers spaced around them, on a dark grey floor"
+    },
+    "description": "Two vine wreaths, one inside the other, with leaves and flowers at even intervals. The flowers of the inner ring sit between those of the outer ring. Coloured in leaf green, parrot green, rose pink, marigold, turmeric yellow and saffron.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "thumbnail": {
+      "src": "/images/thumbnails/flower-and-vine-wreath.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/rangolis/flower-and-vine-wreath-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "vine-wreath-with-lotus",
+    "title": "Vine wreath with a lotus",
+    "category": "freehand-rangoli",
+    "occasions": [
+      "everyday"
+    ],
+    "tags": [],
+    "difficulty": "intermediate",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Leaf green",
+        "hex": "#3a9d23"
+      },
+      {
+        "name": "Parrot green",
+        "hex": "#8cc63f"
+      },
+      {
+        "name": "Rice white",
+        "hex": "#fbf8f2"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      },
+      {
+        "name": "Rose pink",
+        "hex": "#f28cb1"
+      },
+      {
+        "name": "Magenta",
+        "hex": "#d6246e"
+      }
+    ],
+    "shape": "circular",
+    "motifs": [
+      "floral"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "rangolis/vine-wreath-with-lotus.svg"
+    },
+    "artwork": {
+      "src": "/images/rangolis/vine-wreath-with-lotus.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "A lotus of pink petals at the centre of a round vine of leaves and white flowers, on a dark floor"
+    },
+    "description": "A lotus inside a vine wreath. The open centre of the wreath leaves room for the lotus to stand out. Coloured in leaf green, parrot green, rice white, turmeric yellow, rose pink and magenta.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "thumbnail": {
+      "src": "/images/thumbnails/vine-wreath-with-lotus.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/rangolis/vine-wreath-with-lotus-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "ring-of-eight-paisleys",
+    "title": "Ring of eight paisleys",
+    "category": "freehand-rangoli",
+    "occasions": [
+      "everyday"
+    ],
+    "tags": [],
+    "difficulty": "intermediate",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Magenta",
+        "hex": "#d6246e"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      },
+      {
+        "name": "Leaf green",
+        "hex": "#3a9d23"
+      },
+      {
+        "name": "Saffron",
+        "hex": "#f26b1d"
+      }
+    ],
+    "shape": "circular",
+    "motifs": [
+      "paisley"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "rangolis/ring-of-eight-paisleys.svg"
+    },
+    "artwork": {
+      "src": "/images/rangolis/ring-of-eight-paisleys.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "Eight magenta and yellow paisley shapes arranged in a ring around a small orange flower, on a deep blue floor"
+    },
+    "description": "Eight paisleys, the curved mango shape, turn around a small central flower like the blades of a pinwheel. Coloured in magenta, turmeric yellow, leaf green and saffron.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "thumbnail": {
+      "src": "/images/thumbnails/ring-of-eight-paisleys.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/rangolis/ring-of-eight-paisleys-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "paisley-star",
+    "title": "Paisley star",
+    "category": "freehand-rangoli",
+    "occasions": [
+      "everyday"
+    ],
+    "tags": [],
+    "difficulty": "advanced",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      },
+      {
+        "name": "Leaf green",
+        "hex": "#3a9d23"
+      },
+      {
+        "name": "Rice white",
+        "hex": "#fbf8f2"
+      },
+      {
+        "name": "Kumkum red",
+        "hex": "#c8102e"
+      }
+    ],
+    "shape": "star",
+    "motifs": [
+      "paisley",
+      "floral"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "rangolis/paisley-star.svg"
+    },
+    "artwork": {
+      "src": "/images/rangolis/paisley-star.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "Six green and white paisleys pointing outwards between the arms of a yellow six-pointed star, around a red flower, on a red-oxide floor"
+    },
+    "description": "Six paisleys sit between the arms of a star, with a flower at the centre. The star fixes the spacing, so draw it first. Coloured in turmeric yellow, leaf green, rice white and kumkum red.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "thumbnail": {
+      "src": "/images/thumbnails/paisley-star.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/rangolis/paisley-star-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "nine-fold-mandala",
+    "title": "Nine-fold mandala",
+    "category": "colour-rangoli",
+    "occasions": [
+      "navaratri"
+    ],
+    "tags": [
+      "radial",
+      "18-fold"
+    ],
+    "difficulty": "advanced",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Kumkum red",
+        "hex": "#c8102e"
+      },
+      {
+        "name": "Saffron",
+        "hex": "#f26b1d"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      },
+      {
+        "name": "Rice white",
+        "hex": "#fbf8f2"
+      },
+      {
+        "name": "Parrot green",
+        "hex": "#8cc63f"
+      },
+      {
+        "name": "Leaf green",
+        "hex": "#3a9d23"
+      },
+      {
+        "name": "Sky blue",
+        "hex": "#4fb3e8"
+      },
+      {
+        "name": "Peacock blue",
+        "hex": "#0f7c8c"
+      },
+      {
+        "name": "Indigo",
+        "hex": "#2e3a87"
+      },
+      {
+        "name": "Violet",
+        "hex": "#7b3fa0"
+      },
+      {
+        "name": "Magenta",
+        "hex": "#d6246e"
+      },
+      {
+        "name": "Rose pink",
+        "hex": "#f28cb1"
+      }
+    ],
+    "shape": "circular",
+    "motifs": [
+      "floral",
+      "geometric",
+      "mandala"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "rangolis/nine-fold-mandala.svg"
+    },
+    "artwork": {
+      "src": "/images/rangolis/nine-fold-mandala.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "A circular colour rangoli on a dark floor, from the outside in: a ring of eighteen almond-shaped petals, a coloured band, a band of triangles, a coloured band, a ring of nine lotus petals, a scalloped edge and a nine-pointed star, each shape outlined in white"
+    },
+    "description": "A ring of eighteen almond-shaped petals, a coloured band, a band of triangles, a coloured band, a ring of nine lotus petals, a scalloped edge and a nine-pointed star, arranged around the centre in eight rings. Coloured in kumkum red, saffron, turmeric yellow, rice white, parrot green, leaf green, sky blue, peacock blue, indigo, violet, magenta and rose pink, with every shape outlined so each colour stands apart.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "thumbnail": {
+      "src": "/images/thumbnails/nine-fold-mandala.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/rangolis/nine-fold-mandala-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "saffron-and-green-star",
+    "title": "Saffron and green star",
+    "category": "colour-rangoli",
+    "occasions": [
+      "tamil-new-year"
+    ],
+    "tags": [
+      "radial",
+      "10-fold"
+    ],
+    "difficulty": "intermediate",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Saffron",
+        "hex": "#f26b1d"
+      },
+      {
+        "name": "Leaf green",
+        "hex": "#3a9d23"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      },
+      {
+        "name": "Kumkum red",
+        "hex": "#c8102e"
+      }
+    ],
+    "shape": "circular",
+    "motifs": [
+      "geometric",
+      "floral"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "rangolis/saffron-and-green-star.svg"
+    },
+    "artwork": {
+      "src": "/images/rangolis/saffron-and-green-star.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "A circular colour rangoli on a dark floor, from the outside in: a ten-pointed star, ten pairs of leaves, a coloured band and a ring of ten teardrop petals, each shape outlined in white"
+    },
+    "description": "A ten-pointed star, ten pairs of leaves, a coloured band and a ring of ten teardrop petals, arranged around the centre in five rings. Coloured in saffron, leaf green, turmeric yellow and kumkum red, with every shape outlined so each colour stands apart.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "thumbnail": {
+      "src": "/images/thumbnails/saffron-and-green-star.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/rangolis/saffron-and-green-star-print.png",
+      "width": 2400,
+      "height": 2400
+    }
+  },
+  {
+    "slug": "swirling-petal-pookalam",
+    "title": "Swirling petal pookalam",
+    "category": "pookalam",
+    "occasions": [
+      "onam"
+    ],
+    "tags": [
+      "pookalam",
+      "flower-petals",
+      "onam"
+    ],
+    "difficulty": "advanced",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Marigold",
+        "hex": "#f2a516"
+      },
+      {
+        "name": "Saffron",
+        "hex": "#f26b1d"
+      },
+      {
+        "name": "Kumkum red",
+        "hex": "#c8102e"
+      },
+      {
+        "name": "Rice white",
+        "hex": "#fbf8f2"
+      },
+      {
+        "name": "Violet",
+        "hex": "#7b3fa0"
+      },
+      {
+        "name": "Leaf green",
+        "hex": "#3a9d23"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      }
+    ],
+    "shape": "circular",
+    "motifs": [
+      "floral"
+    ],
+    "regions": [
+      "kerala"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "festivals/swirling-petal-pookalam.svg"
+    },
+    "artwork": {
+      "src": "/images/festivals/swirling-petal-pookalam.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "An illustration of a round pookalam of flower petals: five rings of petals, two of them cut into swirling wedges"
+    },
+    "thumbnail": {
+      "src": "/images/thumbnails/swirling-petal-pookalam.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/festivals/swirling-petal-pookalam-print.png",
+      "width": 2400,
+      "height": 2400
+    },
+    "description": "A pookalam drawn as five rings of petals, two of them cut into swirling wedges. Each colour stands for one kind of petal; the speckles show the texture of laid petals. Coloured in marigold, saffron, kumkum red, rice white, violet, leaf green and turmeric yellow.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library2.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "featured": true
+  },
+  {
+    "slug": "three-ring-pookalam",
+    "title": "Three-ring pookalam",
+    "category": "pookalam",
+    "occasions": [
+      "onam"
+    ],
+    "tags": [
+      "pookalam",
+      "flower-petals",
+      "onam"
+    ],
+    "difficulty": "beginner",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Marigold",
+        "hex": "#f2a516"
+      },
+      {
+        "name": "Rice white",
+        "hex": "#fbf8f2"
+      },
+      {
+        "name": "Kumkum red",
+        "hex": "#c8102e"
+      }
+    ],
+    "shape": "circular",
+    "motifs": [
+      "floral"
+    ],
+    "regions": [
+      "kerala"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "festivals/three-ring-pookalam.svg"
+    },
+    "artwork": {
+      "src": "/images/festivals/three-ring-pookalam.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "An illustration of a round pookalam of flower petals: three plain rings of petals, orange, white and red"
+    },
+    "thumbnail": {
+      "src": "/images/thumbnails/three-ring-pookalam.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/festivals/three-ring-pookalam-print.png",
+      "width": 2400,
+      "height": 2400
+    },
+    "description": "A pookalam drawn as three plain rings of petals, orange, white and red. Each colour stands for one kind of petal; the speckles show the texture of laid petals. Coloured in marigold, rice white and kumkum red.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library2.mjs"
+    },
+    "addedOn": "2026-12-23"
+  },
+  {
+    "slug": "eight-wedge-pookalam",
+    "title": "Eight-wedge pookalam",
+    "category": "pookalam",
+    "occasions": [
+      "onam"
+    ],
+    "tags": [
+      "pookalam",
+      "flower-petals",
+      "onam"
+    ],
+    "difficulty": "beginner",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Leaf green",
+        "hex": "#3a9d23"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      },
+      {
+        "name": "Kumkum red",
+        "hex": "#c8102e"
+      },
+      {
+        "name": "Rice white",
+        "hex": "#fbf8f2"
+      }
+    ],
+    "shape": "circular",
+    "motifs": [
+      "floral"
+    ],
+    "regions": [
+      "kerala"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "festivals/eight-wedge-pookalam.svg"
+    },
+    "artwork": {
+      "src": "/images/festivals/eight-wedge-pookalam.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "An illustration of a round pookalam of flower petals: eight wedges of alternating yellow and red petals inside a green ring, with a marigold at the centre"
+    },
+    "thumbnail": {
+      "src": "/images/thumbnails/eight-wedge-pookalam.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/festivals/eight-wedge-pookalam-print.png",
+      "width": 2400,
+      "height": 2400
+    },
+    "description": "A pookalam drawn as eight wedges of alternating yellow and red petals inside a green ring, with a marigold at the centre. Each colour stands for one kind of petal; the speckles show the texture of laid petals. Coloured in leaf green, turmeric yellow, kumkum red and rice white.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library2.mjs"
+    },
+    "addedOn": "2026-12-23"
+  },
+  {
+    "slug": "twelve-wedge-pookalam",
+    "title": "Twelve-wedge pookalam",
+    "category": "pookalam",
+    "occasions": [
+      "onam"
+    ],
+    "tags": [
+      "pookalam",
+      "flower-petals",
+      "onam"
+    ],
+    "difficulty": "intermediate",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Kumkum red",
+        "hex": "#c8102e"
+      },
+      {
+        "name": "Rice white",
+        "hex": "#fbf8f2"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      },
+      {
+        "name": "Saffron",
+        "hex": "#f26b1d"
+      },
+      {
+        "name": "Violet",
+        "hex": "#7b3fa0"
+      },
+      {
+        "name": "Leaf green",
+        "hex": "#3a9d23"
+      },
+      {
+        "name": "Marigold",
+        "hex": "#f2a516"
+      }
+    ],
+    "shape": "circular",
+    "motifs": [
+      "floral"
+    ],
+    "regions": [
+      "kerala"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "festivals/twelve-wedge-pookalam.svg"
+    },
+    "artwork": {
+      "src": "/images/festivals/twelve-wedge-pookalam.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "An illustration of a round pookalam of flower petals: twelve wedges in four colours, a twisted ring of red and white, and a six-part centre"
+    },
+    "thumbnail": {
+      "src": "/images/thumbnails/twelve-wedge-pookalam.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/festivals/twelve-wedge-pookalam-print.png",
+      "width": 2400,
+      "height": 2400
+    },
+    "description": "A pookalam drawn as twelve wedges in four colours, a twisted ring of red and white, and a six-part centre. Each colour stands for one kind of petal; the speckles show the texture of laid petals. Coloured in kumkum red, rice white, turmeric yellow, saffron, violet, leaf green and marigold.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library2.mjs"
+    },
+    "addedOn": "2026-12-23"
+  },
+  {
+    "slug": "lotus-centre-pookalam",
+    "title": "Lotus-centre pookalam",
+    "category": "pookalam",
+    "occasions": [
+      "onam"
+    ],
+    "tags": [
+      "pookalam",
+      "flower-petals",
+      "onam"
+    ],
+    "difficulty": "intermediate",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Rose pink",
+        "hex": "#f28cb1"
+      },
+      {
+        "name": "Magenta",
+        "hex": "#d6246e"
+      },
+      {
+        "name": "Saffron",
+        "hex": "#f26b1d"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      },
+      {
+        "name": "Leaf green",
+        "hex": "#3a9d23"
+      },
+      {
+        "name": "Rice white",
+        "hex": "#fbf8f2"
+      }
+    ],
+    "shape": "circular",
+    "motifs": [
+      "floral"
+    ],
+    "regions": [
+      "kerala"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "festivals/lotus-centre-pookalam.svg"
+    },
+    "artwork": {
+      "src": "/images/festivals/lotus-centre-pookalam.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "An illustration of a round pookalam of flower petals: a pink lotus on a white ground, inside rings of green and of orange and yellow petals"
+    },
+    "thumbnail": {
+      "src": "/images/thumbnails/lotus-centre-pookalam.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/festivals/lotus-centre-pookalam-print.png",
+      "width": 2400,
+      "height": 2400
+    },
+    "description": "A pookalam drawn as a pink lotus on a white ground, inside rings of green and of orange and yellow petals. Each colour stands for one kind of petal; the speckles show the texture of laid petals. Coloured in rose pink, magenta, saffron, turmeric yellow, leaf green and rice white.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library2.mjs"
+    },
+    "addedOn": "2026-12-23"
+  },
+  {
+    "slug": "checkered-ring-pookalam",
+    "title": "Checkered ring pookalam",
+    "category": "pookalam",
+    "occasions": [
+      "onam"
+    ],
+    "tags": [
+      "pookalam",
+      "flower-petals",
+      "onam"
+    ],
+    "difficulty": "intermediate",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Kumkum red",
+        "hex": "#c8102e"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      },
+      {
+        "name": "Leaf green",
+        "hex": "#3a9d23"
+      },
+      {
+        "name": "Rice white",
+        "hex": "#fbf8f2"
+      },
+      {
+        "name": "Saffron",
+        "hex": "#f26b1d"
+      }
+    ],
+    "shape": "circular",
+    "motifs": [
+      "floral"
+    ],
+    "regions": [
+      "kerala"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "festivals/checkered-ring-pookalam.svg"
+    },
+    "artwork": {
+      "src": "/images/festivals/checkered-ring-pookalam.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "An illustration of a round pookalam of flower petals: a checkered outer band of red and yellow, a green ring, and eight white and orange wedges"
+    },
+    "thumbnail": {
+      "src": "/images/thumbnails/checkered-ring-pookalam.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/festivals/checkered-ring-pookalam-print.png",
+      "width": 2400,
+      "height": 2400
+    },
+    "description": "A pookalam drawn as a checkered outer band of red and yellow, a green ring, and eight white and orange wedges. Each colour stands for one kind of petal; the speckles show the texture of laid petals. Coloured in kumkum red, turmeric yellow, leaf green, rice white and saffron.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library2.mjs"
+    },
+    "addedOn": "2026-12-23"
+  },
+  {
+    "slug": "violet-star-pookalam",
+    "title": "Violet star pookalam",
+    "category": "pookalam",
+    "occasions": [
+      "onam"
+    ],
+    "tags": [
+      "pookalam",
+      "flower-petals",
+      "onam"
+    ],
+    "difficulty": "advanced",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Violet",
+        "hex": "#7b3fa0"
+      },
+      {
+        "name": "Kumkum red",
+        "hex": "#c8102e"
+      },
+      {
+        "name": "Saffron",
+        "hex": "#f26b1d"
+      },
+      {
+        "name": "Leaf green",
+        "hex": "#3a9d23"
+      },
+      {
+        "name": "Marigold",
+        "hex": "#f2a516"
+      },
+      {
+        "name": "Rice white",
+        "hex": "#fbf8f2"
+      }
+    ],
+    "shape": "circular",
+    "motifs": [
+      "floral"
+    ],
+    "regions": [
+      "kerala"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "festivals/violet-star-pookalam.svg"
+    },
+    "artwork": {
+      "src": "/images/festivals/violet-star-pookalam.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "An illustration of a round pookalam of flower petals: an eight-pointed violet and red star on white petals, with an orange flower at the centre, framed by marigold petals"
+    },
+    "thumbnail": {
+      "src": "/images/thumbnails/violet-star-pookalam.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/festivals/violet-star-pookalam-print.png",
+      "width": 2400,
+      "height": 2400
+    },
+    "description": "A pookalam drawn as an eight-pointed violet and red star on white petals, with an orange flower at the centre, framed by marigold petals. Each colour stands for one kind of petal; the speckles show the texture of laid petals. Coloured in violet, kumkum red, saffron, leaf green, marigold and rice white.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library2.mjs"
+    },
+    "addedOn": "2026-12-23"
+  },
+  {
+    "slug": "leaf-border-pookalam",
+    "title": "Leaf-border pookalam",
+    "category": "pookalam",
+    "occasions": [
+      "onam"
+    ],
+    "tags": [
+      "pookalam",
+      "flower-petals",
+      "onam"
+    ],
+    "difficulty": "intermediate",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Leaf green",
+        "hex": "#3a9d23"
+      },
+      {
+        "name": "Marigold",
+        "hex": "#f2a516"
+      },
+      {
+        "name": "Rice white",
+        "hex": "#fbf8f2"
+      },
+      {
+        "name": "Kumkum red",
+        "hex": "#c8102e"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      },
+      {
+        "name": "Violet",
+        "hex": "#7b3fa0"
+      },
+      {
+        "name": "Rose pink",
+        "hex": "#f28cb1"
+      }
+    ],
+    "shape": "circular",
+    "motifs": [
+      "floral"
+    ],
+    "regions": [
+      "kerala"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "festivals/leaf-border-pookalam.svg"
+    },
+    "artwork": {
+      "src": "/images/festivals/leaf-border-pookalam.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "An illustration of a round pookalam of flower petals: a ring of leaves around a band of orange, white and red petals, a yellow ring and a swirling violet and pink centre"
+    },
+    "thumbnail": {
+      "src": "/images/thumbnails/leaf-border-pookalam.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/festivals/leaf-border-pookalam-print.png",
+      "width": 2400,
+      "height": 2400
+    },
+    "description": "A pookalam drawn as a ring of leaves around a band of orange, white and red petals, a yellow ring and a swirling violet and pink centre. Each colour stands for one kind of petal; the speckles show the texture of laid petals. Coloured in leaf green, marigold, rice white, kumkum red, turmeric yellow, violet and rose pink.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library2.mjs"
+    },
+    "addedOn": "2026-12-23"
+  },
+  {
+    "slug": "urli-with-five-floating-flowers",
+    "title": "Urli with five floating flowers",
+    "category": "flower-decoration",
+    "occasions": [
+      "everyday",
+      "onam"
+    ],
+    "tags": [
+      "urli",
+      "floating-flowers"
+    ],
+    "difficulty": "beginner",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Brass",
+        "hex": "#c9962e"
+      },
+      {
+        "name": "Water blue",
+        "hex": "#2e6f8e"
+      },
+      {
+        "name": "Rose pink",
+        "hex": "#f28cb1"
+      },
+      {
+        "name": "Rice white",
+        "hex": "#fbf8f2"
+      },
+      {
+        "name": "Marigold",
+        "hex": "#f2a516"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      }
+    ],
+    "shape": "circular",
+    "motifs": [
+      "floral"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "festivals/urli-with-five-floating-flowers.svg"
+    },
+    "artwork": {
+      "src": "/images/festivals/urli-with-five-floating-flowers.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "An illustration of a wide brass urli bowl of water seen from above, with five floating flowers in pink, white and orange"
+    },
+    "thumbnail": {
+      "src": "/images/thumbnails/urli-with-five-floating-flowers.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/festivals/urli-with-five-floating-flowers-print.png",
+      "width": 2400,
+      "height": 2400
+    },
+    "description": "An urli, the wide brass bowl, filled with water and five floating flowers. Space the flowers evenly and leave water showing between them. Coloured in brass, water blue, rose pink, rice white, marigold and turmeric yellow.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library2.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "featured": true
+  },
+  {
+    "slug": "urli-with-floating-lamps",
+    "title": "Urli with floating lamps",
+    "category": "flower-decoration",
+    "occasions": [
+      "diwali",
+      "karthigai-deepam"
+    ],
+    "tags": [
+      "urli",
+      "floating-flowers",
+      "floating-lamps"
+    ],
+    "difficulty": "beginner",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Brass",
+        "hex": "#c9962e"
+      },
+      {
+        "name": "Water blue",
+        "hex": "#2e6f8e"
+      },
+      {
+        "name": "Saffron",
+        "hex": "#f26b1d"
+      },
+      {
+        "name": "Kumkum red",
+        "hex": "#c8102e"
+      },
+      {
+        "name": "Marigold",
+        "hex": "#f2a516"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      }
+    ],
+    "shape": "circular",
+    "motifs": [
+      "floral",
+      "lamp"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "festivals/urli-with-floating-lamps.svg"
+    },
+    "artwork": {
+      "src": "/images/festivals/urli-with-floating-lamps.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "An illustration of a brass urli of water with three lit lamps floating among marigold flowers, on a deep blue floor"
+    },
+    "thumbnail": {
+      "src": "/images/thumbnails/urli-with-floating-lamps.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/festivals/urli-with-floating-lamps-print.png",
+      "width": 2400,
+      "height": 2400
+    },
+    "description": "Three lamps float in a brass urli among marigolds. Floating lamps need a shallow, steady bowl and space between each flame. Coloured in brass, water blue, saffron, kumkum red, marigold and turmeric yellow.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library2.mjs"
+    },
+    "addedOn": "2026-12-23"
+  },
+  {
+    "slug": "urli-with-a-ring-of-rose-petals",
+    "title": "Urli with a ring of rose petals",
+    "category": "flower-decoration",
+    "occasions": [
+      "wedding"
+    ],
+    "tags": [
+      "urli",
+      "floating-flowers",
+      "wedding-entrance"
+    ],
+    "difficulty": "intermediate",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Brass",
+        "hex": "#c9962e"
+      },
+      {
+        "name": "Water blue",
+        "hex": "#2e6f8e"
+      },
+      {
+        "name": "Kumkum red",
+        "hex": "#c8102e"
+      },
+      {
+        "name": "Rose pink",
+        "hex": "#f28cb1"
+      },
+      {
+        "name": "Rice white",
+        "hex": "#fbf8f2"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      }
+    ],
+    "shape": "circular",
+    "motifs": [
+      "floral"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "festivals/urli-with-a-ring-of-rose-petals.svg"
+    },
+    "artwork": {
+      "src": "/images/festivals/urli-with-a-ring-of-rose-petals.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "An illustration of a brass urli with a ring of red rose petals floating around a white flower, on a stone floor"
+    },
+    "thumbnail": {
+      "src": "/images/thumbnails/urli-with-a-ring-of-rose-petals.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/festivals/urli-with-a-ring-of-rose-petals-print.png",
+      "width": 2400,
+      "height": 2400
+    },
+    "description": "Rose petals float in a ring around a single white flower in a brass urli, a quiet piece for an entrance on a ceremony day. Coloured in brass, water blue, kumkum red, rose pink, rice white and turmeric yellow.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library2.mjs"
+    },
+    "addedOn": "2026-12-23"
+  },
+  {
+    "slug": "urli-with-a-lotus",
+    "title": "Urli with a lotus",
+    "category": "flower-decoration",
+    "occasions": [
+      "everyday"
+    ],
+    "tags": [
+      "urli",
+      "floating-flowers",
+      "lotus"
+    ],
+    "difficulty": "beginner",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Brass",
+        "hex": "#c9962e"
+      },
+      {
+        "name": "Water blue",
+        "hex": "#2e6f8e"
+      },
+      {
+        "name": "Leaf green",
+        "hex": "#3a9d23"
+      },
+      {
+        "name": "Rose pink",
+        "hex": "#f28cb1"
+      },
+      {
+        "name": "Magenta",
+        "hex": "#d6246e"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      }
+    ],
+    "shape": "circular",
+    "motifs": [
+      "floral"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "festivals/urli-with-a-lotus.svg"
+    },
+    "artwork": {
+      "src": "/images/festivals/urli-with-a-lotus.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "An illustration of a brass urli of water with a single pink lotus and three round green leaves floating in it"
+    },
+    "thumbnail": {
+      "src": "/images/thumbnails/urli-with-a-lotus.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/festivals/urli-with-a-lotus-print.png",
+      "width": 2400,
+      "height": 2400
+    },
+    "description": "One lotus and its leaves in a brass urli. A single large flower suits a small urli or a narrow space. Coloured in brass, water blue, leaf green, rose pink, magenta and turmeric yellow.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library2.mjs"
+    },
+    "addedOn": "2026-12-23"
+  },
+  {
+    "slug": "floating-flowers-in-a-glass-bowl",
+    "title": "Floating flowers in a round bowl",
+    "category": "flower-decoration",
+    "occasions": [
+      "everyday"
+    ],
+    "tags": [
+      "floating-flowers"
+    ],
+    "difficulty": "beginner",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Pale blue",
+        "hex": "#9fd3e6"
+      },
+      {
+        "name": "Water blue",
+        "hex": "#2e6f8e"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      },
+      {
+        "name": "Saffron",
+        "hex": "#f26b1d"
+      },
+      {
+        "name": "Rose pink",
+        "hex": "#f28cb1"
+      },
+      {
+        "name": "Rice white",
+        "hex": "#fbf8f2"
+      }
+    ],
+    "shape": "circular",
+    "motifs": [
+      "floral"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "festivals/floating-flowers-in-a-glass-bowl.svg"
+    },
+    "artwork": {
+      "src": "/images/festivals/floating-flowers-in-a-glass-bowl.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "An illustration of a round bowl of water seen from directly above, with seven floating flowers in yellow, pink and white"
+    },
+    "thumbnail": {
+      "src": "/images/thumbnails/floating-flowers-in-a-glass-bowl.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/festivals/floating-flowers-in-a-glass-bowl-print.png",
+      "width": 2400,
+      "height": 2400
+    },
+    "description": "Seven flowers float in a round bowl seen from above: one at the centre and six around it. Coloured in pale blue, water blue, turmeric yellow, saffron, rose pink and rice white.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library2.mjs"
+    },
+    "addedOn": "2026-12-23"
+  },
+  {
+    "slug": "floating-marigold-ring",
+    "title": "Floating marigold ring",
+    "category": "flower-decoration",
+    "occasions": [
+      "diwali",
+      "everyday"
+    ],
+    "tags": [
+      "floating-flowers",
+      "marigold"
+    ],
+    "difficulty": "intermediate",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Brass",
+        "hex": "#c9962e"
+      },
+      {
+        "name": "Water blue",
+        "hex": "#2e6f8e"
+      },
+      {
+        "name": "Marigold",
+        "hex": "#f2a516"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      },
+      {
+        "name": "Saffron",
+        "hex": "#f26b1d"
+      },
+      {
+        "name": "Kumkum red",
+        "hex": "#c8102e"
+      }
+    ],
+    "shape": "circular",
+    "motifs": [
+      "floral"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "festivals/floating-marigold-ring.svg"
+    },
+    "artwork": {
+      "src": "/images/festivals/floating-marigold-ring.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "An illustration of a round bowl of water seen from above, with a ring of twelve orange and yellow marigolds floating around a single lit lamp"
+    },
+    "thumbnail": {
+      "src": "/images/thumbnails/floating-marigold-ring.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/festivals/floating-marigold-ring-print.png",
+      "width": 2400,
+      "height": 2400
+    },
+    "description": "Twelve marigolds float in a ring around one lit lamp. The flowers keep the lamp from drifting to the edge. Coloured in brass, water blue, marigold, turmeric yellow, saffron and kumkum red.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library2.mjs"
+    },
+    "addedOn": "2026-12-23"
+  },
+  {
+    "slug": "mango-leaf-toran",
+    "title": "Mango-leaf toran",
+    "category": "flower-decoration",
+    "occasions": [
+      "wedding",
+      "pongal",
+      "tamil-new-year"
+    ],
+    "tags": [
+      "toran",
+      "wedding-entrance",
+      "entrance",
+      "mango-leaves"
+    ],
+    "difficulty": "beginner",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Kumkum red",
+        "hex": "#c8102e"
+      },
+      {
+        "name": "Leaf green",
+        "hex": "#3a9d23"
+      },
+      {
+        "name": "Parrot green",
+        "hex": "#8cc63f"
+      },
+      {
+        "name": "Marigold",
+        "hex": "#f2a516"
+      },
+      {
+        "name": "Saffron",
+        "hex": "#f26b1d"
+      }
+    ],
+    "shape": "border",
+    "motifs": [
+      "floral"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "festivals/mango-leaf-toran.svg"
+    },
+    "artwork": {
+      "src": "/images/festivals/mango-leaf-toran.webp",
+      "width": 1600,
+      "height": 800,
+      "alt": "An illustration of a toran for a doorway: a red cord with eleven hanging green mango leaves and a marigold between each pair"
+    },
+    "thumbnail": {
+      "src": "/images/thumbnails/mango-leaf-toran.webp",
+      "width": 600,
+      "height": 300
+    },
+    "download": {
+      "src": "/images/festivals/mango-leaf-toran-print.png",
+      "width": 2400,
+      "height": 1200
+    },
+    "description": "A toran of mango leaves and marigolds, hung across the top of a doorway. Leaves and flowers alternate along the cord. Coloured in kumkum red, leaf green, parrot green, marigold and saffron.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library2.mjs"
+    },
+    "addedOn": "2026-12-23"
+  },
+  {
+    "slug": "marigold-string-toran",
+    "title": "Marigold-string toran",
+    "category": "flower-decoration",
+    "occasions": [
+      "wedding",
+      "diwali"
+    ],
+    "tags": [
+      "toran",
+      "wedding-entrance",
+      "entrance",
+      "marigold"
+    ],
+    "difficulty": "intermediate",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      },
+      {
+        "name": "Leaf green",
+        "hex": "#3a9d23"
+      },
+      {
+        "name": "Parrot green",
+        "hex": "#8cc63f"
+      },
+      {
+        "name": "Marigold",
+        "hex": "#f2a516"
+      },
+      {
+        "name": "Saffron",
+        "hex": "#f26b1d"
+      },
+      {
+        "name": "Kumkum red",
+        "hex": "#c8102e"
+      }
+    ],
+    "shape": "border",
+    "motifs": [
+      "floral"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "festivals/marigold-string-toran.svg"
+    },
+    "artwork": {
+      "src": "/images/festivals/marigold-string-toran.webp",
+      "width": 1600,
+      "height": 1067,
+      "alt": "An illustration of a doorway toran of mango leaves, with long strings of orange and yellow marigolds hanging below it at different lengths"
+    },
+    "thumbnail": {
+      "src": "/images/thumbnails/marigold-string-toran.webp",
+      "width": 600,
+      "height": 400
+    },
+    "download": {
+      "src": "/images/festivals/marigold-string-toran-print.png",
+      "width": 2400,
+      "height": 1600
+    },
+    "description": "Strings of marigolds hang from a mango-leaf toran, longer at the sides and shorter in the middle so they frame the door. Coloured in turmeric yellow, leaf green, parrot green, marigold, saffron and kumkum red.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library2.mjs"
+    },
+    "addedOn": "2026-12-23"
+  },
+  {
+    "slug": "kalash-under-a-toran",
+    "title": "Kalash under a toran",
+    "category": "flower-decoration",
+    "occasions": [
+      "wedding",
+      "tamil-new-year"
+    ],
+    "tags": [
+      "kalash",
+      "toran",
+      "wedding-entrance",
+      "entrance"
+    ],
+    "difficulty": "intermediate",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Copper",
+        "hex": "#c58b2a"
+      },
+      {
+        "name": "Kumkum red",
+        "hex": "#c8102e"
+      },
+      {
+        "name": "Leaf green",
+        "hex": "#3a9d23"
+      },
+      {
+        "name": "Coconut brown",
+        "hex": "#8a5a2b"
+      },
+      {
+        "name": "Marigold",
+        "hex": "#f2a516"
+      },
+      {
+        "name": "Saffron",
+        "hex": "#f26b1d"
+      },
+      {
+        "name": "Parrot green",
+        "hex": "#8cc63f"
+      }
+    ],
+    "shape": "freeform",
+    "motifs": [
+      "floral"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "festivals/kalash-under-a-toran.svg"
+    },
+    "artwork": {
+      "src": "/images/festivals/kalash-under-a-toran.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "An illustration of a copper kalash with mango leaves and a coconut, on a small circle of petals, under a toran of mango leaves and marigolds"
+    },
+    "thumbnail": {
+      "src": "/images/thumbnails/kalash-under-a-toran.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/festivals/kalash-under-a-toran-print.png",
+      "width": 2400,
+      "height": 2400
+    },
+    "description": "A kalash, a pot topped with mango leaves and a coconut, set on petals beneath a toran: a welcome arrangement for an entrance. Coloured in copper, kumkum red, leaf green, coconut brown, marigold, saffron and parrot green.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library2.mjs"
+    },
+    "addedOn": "2026-12-23"
+  },
+  {
+    "slug": "cow-and-calf",
+    "title": "Cow and calf",
+    "category": "freehand-rangoli",
+    "occasions": [
+      "mattu-pongal"
+    ],
+    "tags": [
+      "cow",
+      "calf",
+      "mattu-pongal"
+    ],
+    "difficulty": "advanced",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Rice white",
+        "hex": "#fbf8f2"
+      },
+      {
+        "name": "Cream",
+        "hex": "#f1e2c8"
+      },
+      {
+        "name": "Light brown",
+        "hex": "#c9b79c"
+      },
+      {
+        "name": "Kumkum red",
+        "hex": "#c8102e"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      },
+      {
+        "name": "Marigold",
+        "hex": "#f2a516"
+      },
+      {
+        "name": "Fawn",
+        "hex": "#d9b48a"
+      }
+    ],
+    "shape": "freeform",
+    "motifs": [
+      "animal",
+      "figurative"
+    ],
+    "regions": [
+      "tamil-nadu"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "festivals/cow-and-calf.svg"
+    },
+    "artwork": {
+      "src": "/images/festivals/cow-and-calf.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "A white cow with red-painted horns, a flower garland and a bell, nose to nose with a fawn calf, on a red-oxide floor"
+    },
+    "thumbnail": {
+      "src": "/images/thumbnails/cow-and-calf.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/festivals/cow-and-calf-print.png",
+      "width": 2400,
+      "height": 2400
+    },
+    "description": "A cow with painted horns, a garland and a bell, and her calf facing her, as cattle are decorated for Mattu Pongal. Coloured in rice white, cream, light brown, kumkum red, turmeric yellow, marigold and fawn.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library2.mjs"
+    },
+    "addedOn": "2026-12-23",
+    "featured": true
+  },
+  {
+    "slug": "decorated-cow-with-sun-and-sugarcane",
+    "title": "Decorated cow with the sun and sugarcane",
+    "category": "freehand-rangoli",
+    "occasions": [
+      "mattu-pongal",
+      "pongal"
+    ],
+    "tags": [
+      "cow",
+      "sugarcane",
+      "sun",
+      "mattu-pongal"
+    ],
+    "difficulty": "advanced",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Rice white",
+        "hex": "#fbf8f2"
+      },
+      {
+        "name": "Cream",
+        "hex": "#f1e2c8"
+      },
+      {
+        "name": "Light brown",
+        "hex": "#c9b79c"
+      },
+      {
+        "name": "Kumkum red",
+        "hex": "#c8102e"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      },
+      {
+        "name": "Marigold",
+        "hex": "#f2a516"
+      },
+      {
+        "name": "Saffron",
+        "hex": "#f26b1d"
+      },
+      {
+        "name": "Violet",
+        "hex": "#7b3fa0"
+      },
+      {
+        "name": "Maroon",
+        "hex": "#7a1f2b"
+      },
+      {
+        "name": "Parrot green",
+        "hex": "#8cc63f"
+      }
+    ],
+    "shape": "freeform",
+    "motifs": [
+      "animal",
+      "figurative"
+    ],
+    "regions": [
+      "tamil-nadu"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "festivals/decorated-cow-with-sun-and-sugarcane.svg"
+    },
+    "artwork": {
+      "src": "/images/festivals/decorated-cow-with-sun-and-sugarcane.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "A garlanded white cow with painted horns between two sugarcane stalks, with a rayed sun above, on a dark green floor"
+    },
+    "thumbnail": {
+      "src": "/images/thumbnails/decorated-cow-with-sun-and-sugarcane.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/festivals/decorated-cow-with-sun-and-sugarcane-print.png",
+      "width": 2400,
+      "height": 2400
+    },
+    "description": "A decorated cow between two sugarcane stalks, with the sun above, bringing the Pongal sun and harvest together with Mattu Pongal. Coloured in rice white, cream, light brown, kumkum red, turmeric yellow, marigold, saffron, violet, maroon and parrot green.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library2.mjs"
+    },
+    "addedOn": "2026-12-23"
+  },
+  {
+    "slug": "cow-and-calf-in-a-flower-circle",
+    "title": "Cow and calf in a flower circle",
+    "category": "freehand-rangoli",
+    "occasions": [
+      "mattu-pongal"
+    ],
+    "tags": [
+      "cow",
+      "calf",
+      "mattu-pongal"
+    ],
+    "difficulty": "advanced",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      },
+      {
+        "name": "Marigold",
+        "hex": "#f2a516"
+      },
+      {
+        "name": "Rice white",
+        "hex": "#fbf8f2"
+      },
+      {
+        "name": "Cream",
+        "hex": "#f1e2c8"
+      },
+      {
+        "name": "Light brown",
+        "hex": "#c9b79c"
+      },
+      {
+        "name": "Kumkum red",
+        "hex": "#c8102e"
+      },
+      {
+        "name": "Fawn",
+        "hex": "#d9b48a"
+      }
+    ],
+    "shape": "circular",
+    "motifs": [
+      "animal",
+      "figurative",
+      "floral"
+    ],
+    "regions": [
+      "tamil-nadu"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "festivals/cow-and-calf-in-a-flower-circle.svg"
+    },
+    "artwork": {
+      "src": "/images/festivals/cow-and-calf-in-a-flower-circle.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "A small cow and calf inside a ring of yellow and orange petals, on a maroon floor"
+    },
+    "thumbnail": {
+      "src": "/images/thumbnails/cow-and-calf-in-a-flower-circle.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/festivals/cow-and-calf-in-a-flower-circle-print.png",
+      "width": 2400,
+      "height": 2400
+    },
+    "description": "A cow and calf framed by a ring of petals, which keeps the design round and compact for a doorstep. Coloured in turmeric yellow, marigold, rice white, cream, light brown, kumkum red and fawn.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library2.mjs"
+    },
+    "addedOn": "2026-12-23"
+  },
+  {
+    "slug": "cow-beside-a-pongal-pot",
+    "title": "Cow beside a Pongal pot",
+    "category": "freehand-rangoli",
+    "occasions": [
+      "mattu-pongal",
+      "pongal"
+    ],
+    "tags": [
+      "cow",
+      "pongal-pot",
+      "mattu-pongal"
+    ],
+    "difficulty": "intermediate",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Rice white",
+        "hex": "#fbf8f2"
+      },
+      {
+        "name": "Cream",
+        "hex": "#f1e2c8"
+      },
+      {
+        "name": "Light brown",
+        "hex": "#c9b79c"
+      },
+      {
+        "name": "Kumkum red",
+        "hex": "#c8102e"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      },
+      {
+        "name": "Marigold",
+        "hex": "#f2a516"
+      },
+      {
+        "name": "Leaf green",
+        "hex": "#3a9d23"
+      }
+    ],
+    "shape": "freeform",
+    "motifs": [
+      "animal",
+      "figurative"
+    ],
+    "regions": [
+      "tamil-nadu"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "festivals/cow-beside-a-pongal-pot.svg"
+    },
+    "artwork": {
+      "src": "/images/festivals/cow-beside-a-pongal-pot.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "A garlanded white cow with painted horns facing a red clay pot overflowing with rice, on a dark floor"
+    },
+    "thumbnail": {
+      "src": "/images/thumbnails/cow-beside-a-pongal-pot.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/festivals/cow-beside-a-pongal-pot-print.png",
+      "width": 2400,
+      "height": 2400
+    },
+    "description": "A decorated cow beside the overflowing Pongal pot. Draw the pot first so the cow can be sized to it. Coloured in rice white, cream, light brown, kumkum red, turmeric yellow, marigold and leaf green.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library2.mjs"
+    },
+    "addedOn": "2026-12-23"
+  },
+  {
+    "slug": "pair-of-swans",
+    "title": "Pair of swans",
+    "category": "freehand-rangoli",
+    "occasions": [
+      "wedding"
+    ],
+    "tags": [
+      "swan",
+      "hamsa",
+      "wedding-entrance"
+    ],
+    "difficulty": "intermediate",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Rice white",
+        "hex": "#fbf8f2"
+      },
+      {
+        "name": "Sky blue",
+        "hex": "#4fb3e8"
+      },
+      {
+        "name": "Saffron",
+        "hex": "#f26b1d"
+      },
+      {
+        "name": "Rose pink",
+        "hex": "#f28cb1"
+      },
+      {
+        "name": "Magenta",
+        "hex": "#d6246e"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      }
+    ],
+    "shape": "freeform",
+    "motifs": [
+      "bird",
+      "figurative",
+      "floral"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "rangolis/pair-of-swans.svg"
+    },
+    "artwork": {
+      "src": "/images/rangolis/pair-of-swans.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "Two white swans with blue wings facing each other on rippling water, a pink lotus between them, on a deep blue floor"
+    },
+    "thumbnail": {
+      "src": "/images/thumbnails/pair-of-swans.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/rangolis/pair-of-swans-print.png",
+      "width": 2400,
+      "height": 2400
+    },
+    "description": "Two swans face each other across a lotus, mirror images of one another: a balanced design for a doorway. Coloured in rice white, sky blue, saffron, rose pink, magenta and turmeric yellow.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library2.mjs"
+    },
+    "addedOn": "2026-12-23"
+  },
+  {
+    "slug": "pair-of-parrots-with-a-lotus",
+    "title": "Pair of parrots with a lotus",
+    "category": "freehand-rangoli",
+    "occasions": [
+      "wedding",
+      "everyday"
+    ],
+    "tags": [
+      "parrot",
+      "wedding-entrance"
+    ],
+    "difficulty": "intermediate",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Leaf green",
+        "hex": "#3a9d23"
+      },
+      {
+        "name": "Parrot green",
+        "hex": "#8cc63f"
+      },
+      {
+        "name": "Peacock blue",
+        "hex": "#0f7c8c"
+      },
+      {
+        "name": "Kumkum red",
+        "hex": "#c8102e"
+      },
+      {
+        "name": "Rose pink",
+        "hex": "#f28cb1"
+      },
+      {
+        "name": "Magenta",
+        "hex": "#d6246e"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      }
+    ],
+    "shape": "freeform",
+    "motifs": [
+      "bird",
+      "figurative",
+      "floral"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "rangolis/pair-of-parrots-with-a-lotus.svg"
+    },
+    "artwork": {
+      "src": "/images/rangolis/pair-of-parrots-with-a-lotus.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "Two green parrots with red beaks perched facing each other on either side of an open pink lotus, on a maroon floor"
+    },
+    "thumbnail": {
+      "src": "/images/thumbnails/pair-of-parrots-with-a-lotus.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/rangolis/pair-of-parrots-with-a-lotus-print.png",
+      "width": 2400,
+      "height": 2400
+    },
+    "description": "Two parrots face a lotus from either side. Draw the lotus first, then each parrot as a mirror of the other. Coloured in leaf green, parrot green, peacock blue, kumkum red, rose pink, magenta and turmeric yellow.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library2.mjs"
+    },
+    "addedOn": "2026-12-23"
+  },
+  {
+    "slug": "parrot-on-a-flowering-branch",
+    "title": "Parrot on a flowering branch",
+    "category": "freehand-rangoli",
+    "occasions": [
+      "everyday"
+    ],
+    "tags": [
+      "parrot",
+      "branch"
+    ],
+    "difficulty": "beginner",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Maroon",
+        "hex": "#7a1f2b"
+      },
+      {
+        "name": "Parrot green",
+        "hex": "#8cc63f"
+      },
+      {
+        "name": "Rose pink",
+        "hex": "#f28cb1"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      },
+      {
+        "name": "Leaf green",
+        "hex": "#3a9d23"
+      },
+      {
+        "name": "Peacock blue",
+        "hex": "#0f7c8c"
+      },
+      {
+        "name": "Kumkum red",
+        "hex": "#c8102e"
+      }
+    ],
+    "shape": "freeform",
+    "motifs": [
+      "bird",
+      "figurative",
+      "floral"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "rangolis/parrot-on-a-flowering-branch.svg"
+    },
+    "artwork": {
+      "src": "/images/rangolis/parrot-on-a-flowering-branch.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "A green parrot with a red beak perched on a curving branch with pink flowers and green leaves, on a dark grey floor"
+    },
+    "thumbnail": {
+      "src": "/images/thumbnails/parrot-on-a-flowering-branch.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/rangolis/parrot-on-a-flowering-branch-print.png",
+      "width": 2400,
+      "height": 2400
+    },
+    "description": "A single parrot on a curving branch of flowers. Few shapes and clear colours make it a good first figurative rangoli. Coloured in maroon, parrot green, rose pink, turmeric yellow, leaf green, peacock blue and kumkum red.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library2.mjs"
+    },
+    "addedOn": "2026-12-23"
+  },
+  {
+    "slug": "swan-in-a-lotus-pond",
+    "title": "Swan in a lotus pond",
+    "category": "freehand-rangoli",
+    "occasions": [
+      "everyday"
+    ],
+    "tags": [
+      "swan",
+      "hamsa",
+      "lotus"
+    ],
+    "difficulty": "intermediate",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Peacock blue",
+        "hex": "#0f7c8c"
+      },
+      {
+        "name": "Leaf green",
+        "hex": "#3a9d23"
+      },
+      {
+        "name": "Rose pink",
+        "hex": "#f28cb1"
+      },
+      {
+        "name": "Magenta",
+        "hex": "#d6246e"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      },
+      {
+        "name": "Rice white",
+        "hex": "#fbf8f2"
+      },
+      {
+        "name": "Sky blue",
+        "hex": "#4fb3e8"
+      },
+      {
+        "name": "Saffron",
+        "hex": "#f26b1d"
+      }
+    ],
+    "shape": "circular",
+    "motifs": [
+      "bird",
+      "figurative",
+      "floral"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "rangolis/swan-in-a-lotus-pond.svg"
+    },
+    "artwork": {
+      "src": "/images/rangolis/swan-in-a-lotus-pond.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "A white swan on a round blue pond with pink lotuses and green lotus leaves around its edge, on a dark floor"
+    },
+    "thumbnail": {
+      "src": "/images/thumbnails/swan-in-a-lotus-pond.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/rangolis/swan-in-a-lotus-pond-print.png",
+      "width": 2400,
+      "height": 2400
+    },
+    "description": "A swan on a round pond ringed with lotuses and their leaves. Draw the pond circle first, then the lotuses around it. Coloured in peacock blue, leaf green, rose pink, magenta, turmeric yellow, rice white, sky blue and saffron.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library2.mjs"
+    },
+    "addedOn": "2026-12-23"
+  },
+  {
+    "slug": "kalash-rangoli-with-lamps",
+    "title": "Kalash rangoli with lamps",
+    "category": "freehand-rangoli",
+    "occasions": [
+      "wedding",
+      "diwali"
+    ],
+    "tags": [
+      "kalash",
+      "wedding-entrance",
+      "entrance"
+    ],
+    "difficulty": "advanced",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Kumkum red",
+        "hex": "#c8102e"
+      },
+      {
+        "name": "Marigold",
+        "hex": "#f2a516"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      },
+      {
+        "name": "Copper",
+        "hex": "#c58b2a"
+      },
+      {
+        "name": "Leaf green",
+        "hex": "#3a9d23"
+      },
+      {
+        "name": "Coconut brown",
+        "hex": "#8a5a2b"
+      },
+      {
+        "name": "Saffron",
+        "hex": "#f26b1d"
+      }
+    ],
+    "shape": "circular",
+    "motifs": [
+      "figurative",
+      "floral",
+      "lamp"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "festivals/kalash-rangoli-with-lamps.svg"
+    },
+    "artwork": {
+      "src": "/images/festivals/kalash-rangoli-with-lamps.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "A copper kalash with mango leaves and a coconut at the centre of a circle of red and orange petals, with a lit lamp on each side, on a maroon floor"
+    },
+    "thumbnail": {
+      "src": "/images/thumbnails/kalash-rangoli-with-lamps.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/festivals/kalash-rangoli-with-lamps-print.png",
+      "width": 2400,
+      "height": 2400
+    },
+    "description": "A kalash at the centre of a petal circle, with a lamp on each side. Draw the circle, then the kalash, then the lamps level with its base. Coloured in kumkum red, marigold, turmeric yellow, copper, leaf green, coconut brown and saffron.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library2.mjs"
+    },
+    "addedOn": "2026-12-23"
+  },
+  {
+    "slug": "welcome-border-with-kalash-and-lamps",
+    "title": "Welcome border with kalash and lamps",
+    "category": "freehand-rangoli",
+    "occasions": [
+      "wedding"
+    ],
+    "tags": [
+      "kalash",
+      "wedding-entrance",
+      "entrance",
+      "flower-border"
+    ],
+    "difficulty": "intermediate",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Marigold",
+        "hex": "#f2a516"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      },
+      {
+        "name": "Saffron",
+        "hex": "#f26b1d"
+      },
+      {
+        "name": "Kumkum red",
+        "hex": "#c8102e"
+      },
+      {
+        "name": "Copper",
+        "hex": "#c58b2a"
+      },
+      {
+        "name": "Leaf green",
+        "hex": "#3a9d23"
+      },
+      {
+        "name": "Coconut brown",
+        "hex": "#8a5a2b"
+      }
+    ],
+    "shape": "border",
+    "motifs": [
+      "figurative",
+      "floral",
+      "lamp"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "festivals/welcome-border-with-kalash-and-lamps.svg"
+    },
+    "artwork": {
+      "src": "/images/festivals/welcome-border-with-kalash-and-lamps.webp",
+      "width": 1600,
+      "height": 800,
+      "alt": "A wide border for a doorstep: a kalash at the centre, two lit lamps on each side, and a line of marigolds along the top and bottom, on a dark green floor"
+    },
+    "thumbnail": {
+      "src": "/images/thumbnails/welcome-border-with-kalash-and-lamps.webp",
+      "width": 600,
+      "height": 300
+    },
+    "download": {
+      "src": "/images/festivals/welcome-border-with-kalash-and-lamps-print.png",
+      "width": 2400,
+      "height": 1200
+    },
+    "description": "A doorstep border with a kalash in the middle and two lamps either side, between lines of marigolds. Coloured in marigold, turmeric yellow, saffron, kumkum red, copper, leaf green and coconut brown.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library2.mjs"
+    },
+    "addedOn": "2026-12-23"
+  },
+  {
+    "slug": "marigold-and-leaf-border",
+    "title": "Marigold and leaf border",
+    "category": "freehand-rangoli",
+    "occasions": [
+      "everyday",
+      "diwali"
+    ],
+    "tags": [
+      "flower-border",
+      "marigold"
+    ],
+    "difficulty": "beginner",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Leaf green",
+        "hex": "#3a9d23"
+      },
+      {
+        "name": "Parrot green",
+        "hex": "#8cc63f"
+      },
+      {
+        "name": "Marigold",
+        "hex": "#f2a516"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      },
+      {
+        "name": "Saffron",
+        "hex": "#f26b1d"
+      },
+      {
+        "name": "Kumkum red",
+        "hex": "#c8102e"
+      }
+    ],
+    "shape": "border",
+    "motifs": [
+      "floral"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "rangolis/marigold-and-leaf-border.svg"
+    },
+    "artwork": {
+      "src": "/images/rangolis/marigold-and-leaf-border.webp",
+      "width": 1600,
+      "height": 667,
+      "alt": "A wide border of nine orange and yellow marigolds in a row, with pairs of green leaves between them, on a red-oxide floor"
+    },
+    "thumbnail": {
+      "src": "/images/thumbnails/marigold-and-leaf-border.webp",
+      "width": 600,
+      "height": 250
+    },
+    "download": {
+      "src": "/images/rangolis/marigold-and-leaf-border-print.png",
+      "width": 2400,
+      "height": 1000
+    },
+    "description": "A border of marigolds with leaves between them. Repeat it along a step or around a larger design. Coloured in leaf green, parrot green, marigold, turmeric yellow, saffron and kumkum red.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library2.mjs"
+    },
+    "addedOn": "2026-12-23"
+  },
+  {
+    "slug": "lotus-border",
+    "title": "Lotus border",
+    "category": "freehand-rangoli",
+    "occasions": [
+      "everyday",
+      "wedding"
+    ],
+    "tags": [
+      "flower-border",
+      "lotus"
+    ],
+    "difficulty": "intermediate",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Leaf green",
+        "hex": "#3a9d23"
+      },
+      {
+        "name": "Parrot green",
+        "hex": "#8cc63f"
+      },
+      {
+        "name": "Rose pink",
+        "hex": "#f28cb1"
+      },
+      {
+        "name": "Magenta",
+        "hex": "#d6246e"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      }
+    ],
+    "shape": "border",
+    "motifs": [
+      "floral"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "rangolis/lotus-border.svg"
+    },
+    "artwork": {
+      "src": "/images/rangolis/lotus-border.webp",
+      "width": 1600,
+      "height": 667,
+      "alt": "A wide border of five pink lotuses joined by a wavy green stem with leaves, on a deep blue floor"
+    },
+    "thumbnail": {
+      "src": "/images/thumbnails/lotus-border.webp",
+      "width": 600,
+      "height": 250
+    },
+    "download": {
+      "src": "/images/rangolis/lotus-border-print.png",
+      "width": 2400,
+      "height": 1000
+    },
+    "description": "Five lotuses on a wavy stem, with a leaf in each dip of the wave. Keep the lotuses the same size and evenly spaced. Coloured in leaf green, parrot green, rose pink, magenta and turmeric yellow.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library2.mjs"
+    },
+    "addedOn": "2026-12-23"
+  },
+  {
+    "slug": "rose-and-jasmine-border",
+    "title": "Rose and jasmine border",
+    "category": "freehand-rangoli",
+    "occasions": [
+      "wedding",
+      "everyday"
+    ],
+    "tags": [
+      "flower-border",
+      "jasmine",
+      "rose"
+    ],
+    "difficulty": "beginner",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Kumkum red",
+        "hex": "#c8102e"
+      },
+      {
+        "name": "Rose pink",
+        "hex": "#f28cb1"
+      },
+      {
+        "name": "Maroon",
+        "hex": "#7a1f2b"
+      },
+      {
+        "name": "Rice white",
+        "hex": "#fbf8f2"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      }
+    ],
+    "shape": "border",
+    "motifs": [
+      "floral"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "rangolis/rose-and-jasmine-border.svg"
+    },
+    "artwork": {
+      "src": "/images/rangolis/rose-and-jasmine-border.webp",
+      "width": 1600,
+      "height": 667,
+      "alt": "A wide border alternating red roses and small white jasmine flowers in two rows, on a dark grey floor"
+    },
+    "thumbnail": {
+      "src": "/images/thumbnails/rose-and-jasmine-border.webp",
+      "width": 600,
+      "height": 250
+    },
+    "download": {
+      "src": "/images/rangolis/rose-and-jasmine-border-print.png",
+      "width": 2400,
+      "height": 1000
+    },
+    "description": "Two rows of flowers, red roses above and white jasmine below, offset so each jasmine sits under a gap between roses. Coloured in kumkum red, rose pink, maroon, rice white and turmeric yellow.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library2.mjs"
+    },
+    "addedOn": "2026-12-23"
+  },
+  {
+    "slug": "lamp-on-a-marigold",
+    "title": "Lamp on a marigold",
+    "category": "freehand-rangoli",
+    "occasions": [
+      "diwali",
+      "karthigai-deepam"
+    ],
+    "tags": [
+      "diya",
+      "marigold"
+    ],
+    "difficulty": "beginner",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Marigold",
+        "hex": "#f2a516"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      },
+      {
+        "name": "Saffron",
+        "hex": "#f26b1d"
+      },
+      {
+        "name": "Kumkum red",
+        "hex": "#c8102e"
+      }
+    ],
+    "shape": "circular",
+    "motifs": [
+      "lamp",
+      "floral"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "festivals/lamp-on-a-marigold.svg"
+    },
+    "artwork": {
+      "src": "/images/festivals/lamp-on-a-marigold.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "A lit clay lamp resting on a large orange and yellow marigold, on a dark floor"
+    },
+    "thumbnail": {
+      "src": "/images/thumbnails/lamp-on-a-marigold.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/festivals/lamp-on-a-marigold-print.png",
+      "width": 2400,
+      "height": 2400
+    },
+    "description": "A single lamp on a large marigold. The ruffled petal rings are drawn as three scalloped circles, largest first. Coloured in marigold, turmeric yellow, saffron and kumkum red.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library2.mjs"
+    },
+    "addedOn": "2026-12-23"
+  },
+  {
+    "slug": "lamp-in-an-eight-pointed-star",
+    "title": "Lamp in an eight-pointed star",
+    "category": "colour-rangoli",
+    "occasions": [
+      "diwali",
+      "karthigai-deepam"
+    ],
+    "tags": [
+      "diya",
+      "star"
+    ],
+    "difficulty": "intermediate",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      },
+      {
+        "name": "Magenta",
+        "hex": "#d6246e"
+      },
+      {
+        "name": "Indigo",
+        "hex": "#2e3a87"
+      },
+      {
+        "name": "Rice white",
+        "hex": "#fbf8f2"
+      },
+      {
+        "name": "Saffron",
+        "hex": "#f26b1d"
+      },
+      {
+        "name": "Marigold",
+        "hex": "#f2a516"
+      }
+    ],
+    "shape": "star",
+    "motifs": [
+      "lamp",
+      "geometric"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "festivals/lamp-in-an-eight-pointed-star.svg"
+    },
+    "artwork": {
+      "src": "/images/festivals/lamp-in-an-eight-pointed-star.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "A lit clay lamp at the centre of an eight-pointed star in yellow and magenta, ringed by small white dots, on a deep blue floor"
+    },
+    "thumbnail": {
+      "src": "/images/thumbnails/lamp-in-an-eight-pointed-star.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/festivals/lamp-in-an-eight-pointed-star-print.png",
+      "width": 2400,
+      "height": 2400
+    },
+    "description": "A lamp inside an eight-pointed star, with a ring of dots around the star's centre. Draw the star from its eight points inwards. Coloured in turmeric yellow, magenta, indigo, rice white, saffron and marigold.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library2.mjs"
+    },
+    "addedOn": "2026-12-23"
+  },
+  {
+    "slug": "nested-squares-rangoli",
+    "title": "Nested squares rangoli",
+    "category": "colour-rangoli",
+    "occasions": [
+      "everyday"
+    ],
+    "tags": [
+      "squares"
+    ],
+    "difficulty": "beginner",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Kumkum red",
+        "hex": "#c8102e"
+      },
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      },
+      {
+        "name": "Leaf green",
+        "hex": "#3a9d23"
+      },
+      {
+        "name": "Indigo",
+        "hex": "#2e3a87"
+      },
+      {
+        "name": "Rice white",
+        "hex": "#fbf8f2"
+      }
+    ],
+    "shape": "square",
+    "motifs": [
+      "geometric"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "rangolis/nested-squares-rangoli.svg"
+    },
+    "artwork": {
+      "src": "/images/rangolis/nested-squares-rangoli.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "Five squares nested inside one another, each turned at forty-five degrees to the last, in red, yellow, green, blue and white, on a dark floor"
+    },
+    "thumbnail": {
+      "src": "/images/thumbnails/nested-squares-rangoli.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/rangolis/nested-squares-rangoli-print.png",
+      "width": 2400,
+      "height": 2400
+    },
+    "description": "Five squares, each turned halfway to the one outside it, so their corners touch the middle of its sides. Coloured in kumkum red, turmeric yellow, leaf green, indigo and rice white.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library2.mjs"
+    },
+    "addedOn": "2026-12-23"
+  },
+  {
+    "slug": "hexagon-star-rangoli",
+    "title": "Hexagon star rangoli",
+    "category": "colour-rangoli",
+    "occasions": [
+      "everyday"
+    ],
+    "tags": [
+      "hexagon",
+      "star"
+    ],
+    "difficulty": "intermediate",
+    "grid": null,
+    "palette": "colour",
+    "colours": [
+      {
+        "name": "Turmeric yellow",
+        "hex": "#f5c518"
+      },
+      {
+        "name": "Saffron",
+        "hex": "#f26b1d"
+      },
+      {
+        "name": "Peacock blue",
+        "hex": "#0f7c8c"
+      },
+      {
+        "name": "Rice white",
+        "hex": "#fbf8f2"
+      },
+      {
+        "name": "Kumkum red",
+        "hex": "#c8102e"
+      }
+    ],
+    "shape": "hexagon",
+    "motifs": [
+      "geometric"
+    ],
+    "artworkType": "generated",
+    "source": {
+      "file": "rangolis/hexagon-star-rangoli.svg"
+    },
+    "artwork": {
+      "src": "/images/rangolis/hexagon-star-rangoli.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": "A six-pointed star of orange and peacock-blue triangles around a white hexagon with a red centre, inside a ring of yellow dots, on a dark green floor"
+    },
+    "thumbnail": {
+      "src": "/images/thumbnails/hexagon-star-rangoli.webp",
+      "width": 600,
+      "height": 600
+    },
+    "download": {
+      "src": "/images/rangolis/hexagon-star-rangoli-print.png",
+      "width": 2400,
+      "height": 2400
+    },
+    "description": "A six-pointed star around a hexagon, with a ring of dots outside. Everything is built on the same six directions. Coloured in turmeric yellow, saffron, peacock blue, rice white and kumkum red.",
+    "credit": {
+      "author": "Rangoli Atlas",
+      "license": "original",
+      "sourceUrl": null,
+      "note": "Original design generated by scripts/generate-library2.mjs"
+    },
+    "addedOn": "2026-12-23"
   }
 ]

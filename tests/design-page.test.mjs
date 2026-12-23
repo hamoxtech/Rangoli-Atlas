@@ -65,6 +65,24 @@ describe("related designs", () => {
     assert.deepEqual(slugs, ["tie-near", "tie-near-later", "tie-far", "far"]);
   });
 
+  it("scores arrangement, motif and palette, ignoring the generic geometric motif", () => {
+    const w = RELATED_WEIGHTS;
+    const base = design({ grid: { size: 5, dots: 19, type: "staggered" }, motifs: ["geometric", "peacock"], palette: "colour" });
+    const other = design({ slug: "y", category: "z", difficulty: "advanced", grid: { size: 9, dots: 61, type: "staggered" }, motifs: ["peacock"], palette: "colour" });
+    const scored = scoreRelated(base, other, rank);
+    assert.equal(scored.score, w.sameArrangement + w.sharedMotif + w.samePalette);
+    assert.deepEqual(scored.reasons, ["arrangement", "motif", "palette"]);
+    const geometricOnly = scoreRelated(base, { ...other, motifs: ["geometric"], palette: "white", grid: { size: 9, dots: 81, type: "square" } }, rank);
+    assert.equal(geometricOnly.score, 0);
+  });
+
+  it("saves the last place for a relevant design in another style", () => {
+    const base = design({ slug: "base", occasions: ["pongal"] });
+    const pool = [base, ...["a", "b", "c", "d"].map((slug) => design({ slug })), design({ slug: "other-style", category: "z", difficulty: "advanced", grid: null, occasions: ["pongal"] })];
+    const slugs = rankRelated(base, pool, { difficultyRank: rank, limit: 3 }).map((r) => r.design.slug);
+    assert.deepEqual(slugs, ["a", "b", "other-style"]);
+  });
+
   it("gives every real design a full set of distinct, relevant suggestions", () => {
     for (const d of designs) {
       const related = rankRelated(d, designs, { difficultyRank: rank, limit: 4 });
@@ -92,7 +110,7 @@ describe("search and social text", () => {
       assert.ok(title.startsWith(d.title));
       assert.ok(description.length <= META_DESCRIPTION_MAX, `${d.slug}: ${description.length}`);
       assert.ok(description.length >= 70, `${d.slug}: description too thin`);
-      assert.match(description, new RegExp(`${d.grid.dots} dots`));
+      if (d.grid) assert.match(description, new RegExp(`${d.grid.dots} dots`));
       titles.add(title);
       descriptions.add(description);
     }
@@ -149,7 +167,7 @@ describe("Explore links from the facts list", () => {
   it("link each design to a filter that includes it", () => {
     for (const d of designs) {
       const record = toExploreRecord(d, lookups);
-      for (const group of ["difficulty", "dots"]) {
+      for (const group of d.grid ? ["difficulty", "dots"] : ["difficulty"]) {
         const href = exploreHrefFor(record, group, explore);
         assert.ok(href, `${d.slug}: ${group}`);
         const state = parseState(new URLSearchParams(href.split("?")[1]), explore);
@@ -159,7 +177,7 @@ describe("Explore links from the facts list", () => {
   });
 
   it("send off-list grid sizes to Other", () => {
-    const record = toExploreRecord(designs.find((d) => d.grid.size === 4), lookups);
+    const record = toExploreRecord(designs.find((d) => d.grid?.size === 4), lookups);
     assert.equal(exploreHrefFor(record, "dots", explore), "/designs?dots=other");
     const five = toExploreRecord(designs.find((d) => d.grid.size === 5), lookups);
     assert.equal(exploreHrefFor(five, "dots", explore), "/designs?dots=5");

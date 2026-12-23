@@ -4,10 +4,14 @@ import Container from "@/components/ui/Container";
 import PageHeader from "@/components/ui/PageHeader";
 import SectionHeading from "@/components/ui/SectionHeading";
 import TaxonomyCard from "@/components/ui/TaxonomyCard";
+import SubgroupLinks from "@/components/ui/SubgroupLinks";
+import { cardImage } from "@/lib/artwork";
 import {
   categoryImage,
+  getCollectionSubgroups,
   getCollections,
   getDesignsByCategory,
+  getFeaturedCollections,
   getFamilies,
   getPublishedCategories,
   getUpcomingCategories,
@@ -17,7 +21,7 @@ import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata({
   title: "Kolam and Rangoli styles",
-  description: "Pulli Kolam, Sikku Kolam, Freehand Rangoli and Colour Rangoli: what makes each style distinct, and how to start drawing it.",
+  description: "Kolam and rangoli styles, pookalam and flower decorations, plus festival, geometric and floral collections: what each holds and how to start.",
   path: "/categories",
 });
 
@@ -25,7 +29,8 @@ export default function CategoriesPage() {
   const families = getFamilies();
   const publishedStyles = getPublishedCategories();
   const upcoming = getUpcomingCategories();
-  const collections = getCollections();
+  const featured = getFeaturedCollections();
+  const collections = getCollections().filter((collection) => !collection.featured);
 
   return (
     <>
@@ -35,6 +40,32 @@ export default function CategoriesPage() {
         description="Kolam and Rangoli each have their own materials, grids and rules. Start with the one you want to learn."
       />
       <Container className="space-y-20 py-12 sm:py-16">
+        {featured.length > 0 && (
+          <section id="across-styles" aria-labelledby="across-heading" className="scroll-mt-24">
+            <SectionHeading
+              id="across-heading"
+              eyebrow="Across every style"
+              title="Festival, geometric and floral"
+              description="These gather designs from every style, so a floral Diwali rangoli appears in both Festival and Floral."
+            />
+            <ul className="grid gap-12 lg:grid-cols-3 lg:gap-8">
+              {featured.map((collection) => {
+                const cover = collection.designs.find((design) => design.slug === collection.cover) ?? collection.designs[0];
+                return (
+                  <li key={collection.slug} className="flex flex-col">
+                    <Link href={`/collections/${collection.slug}`} className="group block">
+                      <ArtworkImage image={cardImage(cover)} sizes="(min-width: 1024px) 30vw, 100vw" />
+                      <h3 className="mt-4 text-2xl leading-tight group-hover:text-terracotta">{collection.name}</h3>
+                    </Link>
+                    <p className="mt-2 leading-relaxed text-ink-muted">{collection.description}</p>
+                    <p className="mt-2 text-sm font-semibold">{formatDesignCount(collection.count)}</p>
+                    <SubgroupLinks id={`${collection.slug}-parts`} title="Inside" groups={getCollectionSubgroups(collection)} className="mt-5" />
+                  </li>
+                );
+              })}
+            </ul>
+          </section>
+        )}
         {families.map((family) => (
           <section key={family.slug} id={family.slug} aria-labelledby={`${family.slug}-heading`} className="scroll-mt-24">
             <SectionHeading
@@ -81,7 +112,7 @@ export default function CategoriesPage() {
             <SectionHeading
               id="collections-heading"
               eyebrow="Collections"
-              title="Designs grouped for you"
+              title="More collections"
               action={{ href: "/collections", label: "All collections" }}
             />
             <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">

@@ -1,10 +1,79 @@
 [
-  { "slug": "everyday", "name": "Daily entrance kolams", "summary": "Quick, simple designs for the threshold, drawn each morning.", "order": 1, "kind": "daily" },
-  { "slug": "pongal", "name": "Pongal", "summary": "The Tamil harvest festival in mid-January, when kolams grow larger and more elaborate.", "order": 2, "kind": "festival" },
-  { "slug": "tamil-new-year", "name": "Tamil New Year", "summary": "Puthandu, in mid-April, welcomed with a fresh kolam at the door.", "order": 3, "kind": "festival" },
-  { "slug": "diwali", "name": "Diwali", "summary": "The festival of lights, when designs welcome guests and frame the lamps.", "order": 4, "kind": "festival" },
-  { "slug": "margazhi", "name": "Margazhi", "summary": "The Tamil month from mid-December to mid-January, known for large morning kolams.", "order": 5, "kind": "season" },
-  { "slug": "karthigai-deepam", "name": "Karthigai Deepam", "summary": "The Tamil festival of lamps, when designs are drawn around rows of oil lamps.", "order": 6, "kind": "festival" },
-  { "slug": "navaratri", "name": "Navaratri", "summary": "Nine nights of festivities, when homes are decorated for visitors.", "order": 7, "kind": "festival" },
-  { "slug": "wedding", "name": "Weddings & ceremonies", "summary": "Larger designs for weddings, housewarmings and other family occasions.", "order": 8, "kind": "ceremony" }
+  {
+    "slug": "everyday",
+    "name": "Daily entrance kolams",
+    "summary": "Quick, simple designs for the threshold, drawn each morning.",
+    "order": 1,
+    "kind": "daily"
+  },
+  {
+    "slug": "pongal",
+    "name": "Pongal",
+    "summary": "The Tamil harvest festival in mid-January, when kolams grow larger and more elaborate.",
+    "order": 2,
+    "kind": "festival"
+  },
+  {
+    "slug": "tamil-new-year",
+    "name": "Tamil New Year",
+    "summary": "Puthandu, in mid-April, welcomed with a fresh kolam at the door.",
+    "order": 3,
+    "kind": "festival"
+  },
+  {
+    "slug": "diwali",
+    "name": "Diwali",
+    "summary": "The festival of lights, when designs welcome guests and frame the lamps.",
+    "order": 4,
+    "kind": "festival"
+  },
+  {
+    "slug": "margazhi",
+    "name": "Margazhi",
+    "summary": "The Tamil month from mid-December to mid-January, known for large morning kolams.",
+    "order": 5,
+    "kind": "season"
+  },
+  {
+    "slug": "karthigai-deepam",
+    "name": "Karthigai Deepam",
+    "summary": "The Tamil festival of lamps, when designs are drawn around rows of oil lamps.",
+    "order": 6,
+    "kind": "festival"
+  },
+  {
+    "slug": "navaratri",
+    "name": "Navaratri",
+    "summary": "Nine nights of festivities, when homes are decorated for visitors.",
+    "order": 7,
+    "kind": "festival"
+  },
+  {
+    "slug": "wedding",
+    "name": "Weddings & ceremonies",
+    "summary": "Larger designs for weddings, housewarmings and other family occasions.",
+    "order": 8,
+    "kind": "ceremony"
+  },
+  {
+    "slug": "mattu-pongal",
+    "name": "Mattu Pongal",
+    "summary": "The day after Pongal, when cattle are bathed, their horns painted and garlanded.",
+    "order": 9,
+    "kind": "festival"
+  },
+  {
+    "slug": "onam",
+    "name": "Onam",
+    "summary": "The harvest festival of Kerala, when homes lay a pookalam of flower petals.",
+    "order": 10,
+    "kind": "festival"
+  },
+  {
+    "slug": "ganesh-chaturthi",
+    "name": "Ganesh Chaturthi",
+    "summary": "The festival of Ganesha, when homes are decorated to welcome the deity.",
+    "order": 11,
+    "kind": "festival"
+  }
 ]

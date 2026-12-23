@@ -6,7 +6,6 @@
 const WORDS = ["lotus", "lamp", "vine", "star", "wave", "temple", "peacock", "mango", "chariot", "bell", "conch", "parrot"];
 
 export function syntheticDesigns(real, count, occasions) {
-  const artwork = real.map((design) => design.artwork);
   const styles = [
     { category: "sikku-kolam", grid: true, palette: "white" },
     { category: "pulli-kolam", grid: true, palette: "white" },
@@ -27,7 +26,11 @@ export function syntheticDesigns(real, count, occasions) {
       tags: [word],
       difficulty: levels[i % 3],
       grid: style.grid ? { type: "square", size, dots: size * size } : null,
-      artwork: { ...artwork[i % artwork.length], alt: `Synthetic test artwork ${i + 1}` },
+      artworkType: "generated",
+      source: real[i % real.length].source,
+      artwork: { ...real[i % real.length].artwork, alt: `Synthetic test artwork ${i + 1}` },
+      thumbnail: real[i % real.length].thumbnail,
+      download: real[i % real.length].download,
       description: `Synthetic design ${i + 1} used only to test the site at scale. It reuses existing artwork and has a ${word} theme for search.`,
       credit: { author: "Scale test", license: "original" },
       addedOn: `2026-${String(1 + (i % 12)).padStart(2, "0")}-${String(1 + (i % 28)).padStart(2, "0")}`,

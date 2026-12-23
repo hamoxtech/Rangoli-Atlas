@@ -12,7 +12,7 @@ import Container from "@/components/ui/Container";
 import Icon from "@/components/ui/Icon";
 import JsonLd from "@/components/ui/JsonLd";
 import SectionHeading from "@/components/ui/SectionHeading";
-import { LICENSES } from "@/constants/designs";
+import { DOT_ARRANGEMENTS, LICENSES } from "@/constants/designs";
 import {
   getCategory,
   getDesign,
@@ -27,7 +27,8 @@ import {
 import { formatDifficulty } from "@/lib/format";
 import { absoluteUrl, breadcrumbJsonLd, designShareImage, pageMetadata } from "@/lib/metadata";
 import { designPath } from "@/lib/routes";
-import { downloadFor, imageFormat } from "@/lib/artwork";
+import { SITE } from "@/constants/site";
+import { downloadFor, imageFormat, watermarkPolicy } from "@/lib/artwork";
 import { designDescription, designTitle } from "@/lib/seo";
 
 /** Every design in data/designs.json is prerendered; other slugs 404. */
@@ -113,7 +114,6 @@ export default async function DesignPage({ params }) {
         <header className="lg:col-span-5 lg:col-start-8 lg:row-start-1">
           <Breadcrumbs items={crumbs} />
           <h1 className="mt-3 text-[2.5rem] leading-[1.05] text-balance sm:text-5xl">{design.title}</h1>
-          <p className="mt-3 text-lg leading-relaxed text-ink-muted">{design.description}</p>
         </header>
 
         {/* The artwork sits right under the title on phones (people often
@@ -126,7 +126,9 @@ export default async function DesignPage({ params }) {
           </div>
         </div>
 
-        <div className="mt-6 lg:col-span-5 lg:col-start-8 lg:row-start-2 lg:mt-8">
+        <div className="mt-6 lg:col-span-5 lg:col-start-8 lg:row-start-2 lg:mt-3">
+          {/* After the artwork on phones, under the title on desktop. */}
+          <p className="mb-6 text-lg leading-relaxed text-ink-muted">{design.description}</p>
           <div className="grid grid-cols-2 gap-3">
             <a
               href={download.src}
@@ -150,6 +152,9 @@ export default async function DesignPage({ params }) {
               occasions={occasions}
               collections={getCollectionsForDesign(design.slug)}
               exploreLinks={getExploreLinks(design)}
+              arrangementHref={
+                getCollectionsForDesign(design.slug).find((item) => item.slug === DOT_ARRANGEMENTS[design.grid?.type]?.id)?.href ?? null
+              }
             />
           </div>
 
@@ -168,12 +173,51 @@ export default async function DesignPage({ params }) {
               license.label
             )}
             {design.credit.note && <><br />{design.credit.note}.</>}
+            {/* Someone else's work carrying our mark: say whose it is. */}
+            {watermarkPolicy(design).apply && !watermarkPolicy(design).owned && (
+              <><br />The {SITE.name} mark was added with {design.credit.author}’s permission; the design is theirs.</>
+            )}
             {design.credit.sourceUrl && (
               <> · <a href={design.credit.sourceUrl} className="underline underline-offset-4">Source</a></>
             )}
           </p>
         </div>
       </Container>
+
+      {design.variants?.length > 0 && (
+        <section aria-labelledby="colourways-heading" className="border-t border-rule py-12">
+          <Container>
+            <h2 id="colourways-heading" className="text-3xl">Other colourways</h2>
+            <p className="mt-2 max-w-2xl text-ink-muted">The same design in a different set of colours.</p>
+            <ul className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+              {design.variants.map((variant) => (
+                <li key={variant.id}>
+                  <figure>
+                    <ArtworkImage
+                      image={{ ...variant.image, alt: `${design.artwork.alt}, in ${variant.label.toLowerCase()}` }}
+                      sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+                      fit="contain"
+                    />
+                    <figcaption className="mt-3">
+                      <span className="font-medium text-ink">{variant.label}</span>
+                      {variant.colours?.length > 0 && (
+                        <ul className="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-sm text-ink-muted">
+                          {variant.colours.map((colour) => (
+                            <li key={colour.hex + colour.name} className="inline-flex items-center gap-1.5">
+                              <span aria-hidden="true" className="size-3 border border-ink/20" style={{ backgroundColor: colour.hex }} />
+                              {colour.name}
+                            </li>
+                          ))}
+                        </ul>
+                      )}
+                    </figcaption>
+                  </figure>
+                </li>
+              ))}
+            </ul>
+          </Container>
+        </section>
+      )}
 
       {guide ? (
         <DrawingGuide guide={guide} title={design.title} dots={design.grid.dots} />

@@ -1,0 +1,3165 @@
+{
+  "version": 1,
+  "outputs": {
+    "/images/festivals/checkered-ring-pookalam-print.png": {
+      "slug": "checkered-ring-pookalam",
+      "source": "festivals/checkered-ring-pookalam.svg",
+      "sourceHash": "597e1e76f40d741a3608474e48a607916c86b490baccaf1c369bae1159b0513f",
+      "settingsHash": "7baf6e7a9cc0c5732682663a6fdf809697b37814de194a2fb3c5c4dddd579c39",
+      "hash": "fdbea065c7d1679284928d749e7f1d122b0fc53b26b7ab1d0ea5b1d2ee9a4df6",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/festivals/checkered-ring-pookalam.webp": {
+      "slug": "checkered-ring-pookalam",
+      "source": "festivals/checkered-ring-pookalam.svg",
+      "sourceHash": "597e1e76f40d741a3608474e48a607916c86b490baccaf1c369bae1159b0513f",
+      "settingsHash": "360f69fcff056d8d736105002ea1d53bc941a12f23f29711c2961866c562cb1f",
+      "hash": "8eed17a8398d1af66d7c0338d03be69d8aaa585e76ae7943b85791e2ccd04430",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/festivals/cow-and-calf-in-a-flower-circle-print.png": {
+      "slug": "cow-and-calf-in-a-flower-circle",
+      "source": "festivals/cow-and-calf-in-a-flower-circle.svg",
+      "sourceHash": "f192b4fcd2dcd81be88ac4a2fda7deb958f96169b4c1e9b615d603608c03f8e8",
+      "settingsHash": "e654f08e8a3a29598c33c7d1a5d4c04498c3f65246d7747d1673b8868b8ded9a",
+      "hash": "6558941581a9bd1b98da75bfd8e9c6c2a0c1197fb505c0452fe4491b6a3cebfc",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/festivals/cow-and-calf-in-a-flower-circle.webp": {
+      "slug": "cow-and-calf-in-a-flower-circle",
+      "source": "festivals/cow-and-calf-in-a-flower-circle.svg",
+      "sourceHash": "f192b4fcd2dcd81be88ac4a2fda7deb958f96169b4c1e9b615d603608c03f8e8",
+      "settingsHash": "bedea3c0c76dad1298b2d8b9b31e3780b9dd2c6b936194a1e39d62036a3e2c23",
+      "hash": "c4b59b0d065832883170897c921c37e7aea6dc02b10c88b373568629f5a3a718",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/festivals/cow-and-calf-print.png": {
+      "slug": "cow-and-calf",
+      "source": "festivals/cow-and-calf.svg",
+      "sourceHash": "fb52701f341ef061d9c1b5ea5a19fb5e1b32b533f88e4e78b242c55b2c301807",
+      "settingsHash": "2cd660b262e4a1ae0c9c6b76093fef327d396ca770eda3510704d22c921f561b",
+      "hash": "d2ae7dd4030d2a8683463a9fd38b8f309683d892554e14da570844ba8becf01f",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/festivals/cow-and-calf.webp": {
+      "slug": "cow-and-calf",
+      "source": "festivals/cow-and-calf.svg",
+      "sourceHash": "fb52701f341ef061d9c1b5ea5a19fb5e1b32b533f88e4e78b242c55b2c301807",
+      "settingsHash": "2f710a09cfee1a232bd4d092533ea714149e346dc57d6abe7a8896b901a05d7c",
+      "hash": "2691015cd56239d5eeb5532db3bbc320165e4e4e5a880a2ada5037eaf3a9b57c",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/festivals/cow-beside-a-pongal-pot-print.png": {
+      "slug": "cow-beside-a-pongal-pot",
+      "source": "festivals/cow-beside-a-pongal-pot.svg",
+      "sourceHash": "d082c343ecf5710737f78b111221008559dce9e1ba4f626da52af2c3bda2f953",
+      "settingsHash": "b196770003a9028d67fc7908d5e17b6ade35b1b471e4107aedc14f431fcc66ec",
+      "hash": "c97a45dfd0f489a329dcae8150d087f64a01cf4e38faf0282ee8536be0f1dc7d",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/festivals/cow-beside-a-pongal-pot.webp": {
+      "slug": "cow-beside-a-pongal-pot",
+      "source": "festivals/cow-beside-a-pongal-pot.svg",
+      "sourceHash": "d082c343ecf5710737f78b111221008559dce9e1ba4f626da52af2c3bda2f953",
+      "settingsHash": "72df02b2cb5b0cb329cccce84b1b97622fc7c5e6d431e96ae2dd24a9860c21c6",
+      "hash": "105a9f297d9fca4434b9e4a92c2016269d4aa60d3ea84dd0c23cedff6ae5f5c5",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/festivals/decorated-cow-with-sun-and-sugarcane-print.png": {
+      "slug": "decorated-cow-with-sun-and-sugarcane",
+      "source": "festivals/decorated-cow-with-sun-and-sugarcane.svg",
+      "sourceHash": "1786e1413c4509fd55fe148174abfc0c985016d6ad3af6ecff8b0dbf60549240",
+      "settingsHash": "39ec2fc66f7bbf1054ee2418306911759b9e54d62605ba531054803b95de80c3",
+      "hash": "3f6b7b58819256a7c1e2d1024170c34bc5b25156d62bf39f37708c6d1badbee8",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/festivals/decorated-cow-with-sun-and-sugarcane.webp": {
+      "slug": "decorated-cow-with-sun-and-sugarcane",
+      "source": "festivals/decorated-cow-with-sun-and-sugarcane.svg",
+      "sourceHash": "1786e1413c4509fd55fe148174abfc0c985016d6ad3af6ecff8b0dbf60549240",
+      "settingsHash": "b9707b46a62f81f22e0521a829e4ff651f17b04c8eaa78959c5faf50ddc763ff",
+      "hash": "4f1a9b474b1dcf8727b5da95bdac6be5948450f20e8f8c530038174a1de8d608",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/festivals/eight-wedge-pookalam-print.png": {
+      "slug": "eight-wedge-pookalam",
+      "source": "festivals/eight-wedge-pookalam.svg",
+      "sourceHash": "ad58958f7b6836f7c01429fe3f79ac2364a3bba4ba413807ef9656a12d1ec7bc",
+      "settingsHash": "92ec6fc94312f0bc0a19993f6154ef64ae8b26eab93f34c4c1b98436c3162ca4",
+      "hash": "82f80260e0b45c81e23493992790e84a90151ede3fdbc9b4abe951525f94c6bc",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/festivals/eight-wedge-pookalam.webp": {
+      "slug": "eight-wedge-pookalam",
+      "source": "festivals/eight-wedge-pookalam.svg",
+      "sourceHash": "ad58958f7b6836f7c01429fe3f79ac2364a3bba4ba413807ef9656a12d1ec7bc",
+      "settingsHash": "2e252e9415eb490fc6d2648e49cd8495367e46e8eaaa567bd1640a8bab38c2b1",
+      "hash": "534c82346610be4274ed2fb9270ed77cd822f9887717e99fd5b8b26e8450b0e0",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/festivals/floating-flowers-in-a-glass-bowl-print.png": {
+      "slug": "floating-flowers-in-a-glass-bowl",
+      "source": "festivals/floating-flowers-in-a-glass-bowl.svg",
+      "sourceHash": "4e9dba5431de3251d8caf33a1d2d594fd8857fe958872fd8d05e7408e47a2741",
+      "settingsHash": "9bb9093be8306382c4e056be2ea6eff2c86813720fcd1e5ac564f22322f00a81",
+      "hash": "35615dc42c8b0c70d459af5e588cc96343eab328efdf01bfb867ab92e7c71a95",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/festivals/floating-flowers-in-a-glass-bowl.webp": {
+      "slug": "floating-flowers-in-a-glass-bowl",
+      "source": "festivals/floating-flowers-in-a-glass-bowl.svg",
+      "sourceHash": "4e9dba5431de3251d8caf33a1d2d594fd8857fe958872fd8d05e7408e47a2741",
+      "settingsHash": "badf4ac076c3398de51f6defd70b99c71ac1ce6c86c848f1cbfbcf2c8b219ecc",
+      "hash": "68abc16eb4d053caff838d390ee1c8593a903339be2a16380a15aa53845aaee3",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/festivals/floating-marigold-ring-print.png": {
+      "slug": "floating-marigold-ring",
+      "source": "festivals/floating-marigold-ring.svg",
+      "sourceHash": "9c26e4019285f477d830076ec243745a1082941e2e7a301dbe2aa4ea88cf8189",
+      "settingsHash": "3b17079334ff5fa8d295208bb0042405456d64f2cb020dc4088dca6a8b8ea188",
+      "hash": "f8a3e258f524accd7e3ce6ccddf2b3979b591b1bbee4385224670398fa2ec02f",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/festivals/floating-marigold-ring.webp": {
+      "slug": "floating-marigold-ring",
+      "source": "festivals/floating-marigold-ring.svg",
+      "sourceHash": "9c26e4019285f477d830076ec243745a1082941e2e7a301dbe2aa4ea88cf8189",
+      "settingsHash": "5702d3618b6afef455a45862f418e575b9a6bf1e2d34461fd079321130a733df",
+      "hash": "dfd0b4bb766479b38add851fc4185655a476e0c0a72cbbc118edc8d9f5c60de8",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/festivals/four-lamps-around-a-flower-print.png": {
+      "slug": "four-lamps-around-a-flower",
+      "source": "festivals/four-lamps-around-a-flower.svg",
+      "sourceHash": "af2b3aebb55d5a19322025c97db3d5a0f28d719183c5c89c2a9a2b363acaa065",
+      "settingsHash": "2fca2d16fe0492a9accf7387a68fda1d5c8184a900925ef016f99de47b43151b",
+      "hash": "38751b7a6d94a874610417755ca90f4b39173075b0850d11ea3deae7c213299c",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/festivals/four-lamps-around-a-flower.webp": {
+      "slug": "four-lamps-around-a-flower",
+      "source": "festivals/four-lamps-around-a-flower.svg",
+      "sourceHash": "af2b3aebb55d5a19322025c97db3d5a0f28d719183c5c89c2a9a2b363acaa065",
+      "settingsHash": "62d0d0ff7d8042ff78fcf13b7df32e0567b07c73617fd4f5a175cdf04ebea9ae",
+      "hash": "d903a40b1e206766cc0a63de15e8ec1e7cc5979b1b741c4dd34b85ea38c5e1f1",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/festivals/kalash-rangoli-with-lamps-print.png": {
+      "slug": "kalash-rangoli-with-lamps",
+      "source": "festivals/kalash-rangoli-with-lamps.svg",
+      "sourceHash": "b4b4a855262e29439f8daef0ea7347b602130eddffcb46e81927f0e94db93bb8",
+      "settingsHash": "9f1b095b49b073b2f7027fd69c7e5d8caf50af1d796d385890b64d038dc77792",
+      "hash": "877b8d616c629c59405bf7949b5a7b8daa7c804452d62a622d07e62b9ebe8272",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/festivals/kalash-rangoli-with-lamps.webp": {
+      "slug": "kalash-rangoli-with-lamps",
+      "source": "festivals/kalash-rangoli-with-lamps.svg",
+      "sourceHash": "b4b4a855262e29439f8daef0ea7347b602130eddffcb46e81927f0e94db93bb8",
+      "settingsHash": "14e676dd74abcb8c9a755da3e47235a5a42fac6bf1bad313240da7081a061708",
+      "hash": "bddc79ea4860e4f1d21c82d92b4f92c8157c213a0511b56a851262ca65f5b12a",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/festivals/kalash-under-a-toran-print.png": {
+      "slug": "kalash-under-a-toran",
+      "source": "festivals/kalash-under-a-toran.svg",
+      "sourceHash": "ad63b9714590b2165a1a2c299873c94462f631086df454451a83386564efca14",
+      "settingsHash": "92c1c4819ed75ed226727476210809a14af6a6853727bc192cbab146baf7d15f",
+      "hash": "b6c24fa92eca53f515870b74adbf3e32a803c96579a07cf6dc50494642a84199",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/festivals/kalash-under-a-toran.webp": {
+      "slug": "kalash-under-a-toran",
+      "source": "festivals/kalash-under-a-toran.svg",
+      "sourceHash": "ad63b9714590b2165a1a2c299873c94462f631086df454451a83386564efca14",
+      "settingsHash": "e972d60dca3c25e45a685acdc1e10beeb406de031628936b205d5e76be46eecc",
+      "hash": "a9185747567d88381c8663da396de1d8115964823be239eb3af8626ff8891f04",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/festivals/lamp-in-an-eight-pointed-star-print.png": {
+      "slug": "lamp-in-an-eight-pointed-star",
+      "source": "festivals/lamp-in-an-eight-pointed-star.svg",
+      "sourceHash": "df09bbd930469c73523c190ea89ada25040b943b78faab138abc4a46c4d484f7",
+      "settingsHash": "a4a6e2a9bf0a00923bd538c0ab5955bc9ae96e75aca85d14b62dfc6224913fae",
+      "hash": "447420c303b52baea6c08b5ba7f82f411a69924527f8d6e2b38b4b8bbab65074",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/festivals/lamp-in-an-eight-pointed-star.webp": {
+      "slug": "lamp-in-an-eight-pointed-star",
+      "source": "festivals/lamp-in-an-eight-pointed-star.svg",
+      "sourceHash": "df09bbd930469c73523c190ea89ada25040b943b78faab138abc4a46c4d484f7",
+      "settingsHash": "9f0c57611a1e078f63bf16989d771d4bffc981d5cb041aa060b9e0568b2469f2",
+      "hash": "82ccbd143c81a75e23064a90eee02c4563a6da1373ec45849ccc0ef65269a564",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/festivals/lamp-on-a-lotus-print.png": {
+      "slug": "lamp-on-a-lotus",
+      "source": "festivals/lamp-on-a-lotus.svg",
+      "sourceHash": "d00b4f5b634a97569765a3b4e4bcac176378771d7e6690b2d82fb126bef2b7d7",
+      "settingsHash": "b3183c2c2c1cff5b05a375ffe6bb832d38b87a9f29395db1548ea1ff6e56a05a",
+      "hash": "564cf2b0b7f7a18868f94b52a3f10f959603858b2992aa2b061fe85000d3ba72",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/festivals/lamp-on-a-lotus.webp": {
+      "slug": "lamp-on-a-lotus",
+      "source": "festivals/lamp-on-a-lotus.svg",
+      "sourceHash": "d00b4f5b634a97569765a3b4e4bcac176378771d7e6690b2d82fb126bef2b7d7",
+      "settingsHash": "a3b4a756167916dcfccd498a0615d6530ff9374b8f0588094d11253a0a54a9ed",
+      "hash": "3119bd8f9fade0d7b079c67eee54cab25d1c106acdf48ab9ad8166cea97e223f",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/festivals/lamp-on-a-marigold-print.png": {
+      "slug": "lamp-on-a-marigold",
+      "source": "festivals/lamp-on-a-marigold.svg",
+      "sourceHash": "5710b1030a4e490442a564f88e39414e418cdeb2d56a56652cbc0059cc9a8b60",
+      "settingsHash": "9eaf8c73a0402726591fc99c7623680a1562683ea9a9497fcf622f10a154c6b9",
+      "hash": "015a4b5926376bd8ae05fa9093e287b57cb47b201e6c07634ec059272d093509",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/festivals/lamp-on-a-marigold.webp": {
+      "slug": "lamp-on-a-marigold",
+      "source": "festivals/lamp-on-a-marigold.svg",
+      "sourceHash": "5710b1030a4e490442a564f88e39414e418cdeb2d56a56652cbc0059cc9a8b60",
+      "settingsHash": "1752f672d9153c19b44b2c348a7bc43203341fb2e963246c07bb2fc161a56c9f",
+      "hash": "b1cc2c724409ef75f3ab9d615a55902e5f7c5520345d76b12459efbf28448781",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/festivals/leaf-border-pookalam-print.png": {
+      "slug": "leaf-border-pookalam",
+      "source": "festivals/leaf-border-pookalam.svg",
+      "sourceHash": "799acebe89eea7107c7f5dc63ed7c578e9bfa66ab47fa809ff512005071ee839",
+      "settingsHash": "f019a9451511364980cb622af1d35c4dbc58ec800101ab331e624fcd105e38d6",
+      "hash": "6459bf89b8fe233b2c0a0649d8c3566de8a427fee06ffc1b1c2e27ca1da38eaf",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/festivals/leaf-border-pookalam.webp": {
+      "slug": "leaf-border-pookalam",
+      "source": "festivals/leaf-border-pookalam.svg",
+      "sourceHash": "799acebe89eea7107c7f5dc63ed7c578e9bfa66ab47fa809ff512005071ee839",
+      "settingsHash": "cd75f8285a9dcca0af8fcbb767398f9bdfe7bd2c53daaff7f023799c2a6ca8b2",
+      "hash": "ca6be03793ce3c75ceec8978b42f4370810a1168e979e56546e2517d803d2ea8",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/festivals/lotus-centre-pookalam-print.png": {
+      "slug": "lotus-centre-pookalam",
+      "source": "festivals/lotus-centre-pookalam.svg",
+      "sourceHash": "de6f555fb26e3c0520a39fea215d1945b4cf7b4de38c49214ac9fa89515e1293",
+      "settingsHash": "85e2bf5879e225b73df64567495fd38a90507fb4b23efcf7aa51b0d3b32bb681",
+      "hash": "cfbcb013334ff3d7b4609f4726d780ffda4ef648c48203c6432e1e4c5e8d115d",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/festivals/lotus-centre-pookalam.webp": {
+      "slug": "lotus-centre-pookalam",
+      "source": "festivals/lotus-centre-pookalam.svg",
+      "sourceHash": "de6f555fb26e3c0520a39fea215d1945b4cf7b4de38c49214ac9fa89515e1293",
+      "settingsHash": "24b333cdb2b7fc65fbf0bc0550e44380f40aefa2f090ea7498fa32cce7834a42",
+      "hash": "4763346405ef2813be0318273fc637f36b00b4c7683380616ecd23e3e54173ff",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/festivals/mango-leaf-toran-print.png": {
+      "slug": "mango-leaf-toran",
+      "source": "festivals/mango-leaf-toran.svg",
+      "sourceHash": "50543e9782c20464caad765a6db43233620e775efe0c777607ad3521ebfa790f",
+      "settingsHash": "9b6afa3e75e9843d8dc012e8720121f052337954cd75cae0368d8a64fa594aaa",
+      "hash": "e4f5b45e528a7a416bd75a521d34f48f2bde703d253fd42f2490197e86d5ff17",
+      "width": 2400,
+      "height": 1200,
+      "watermarked": true
+    },
+    "/images/festivals/mango-leaf-toran.webp": {
+      "slug": "mango-leaf-toran",
+      "source": "festivals/mango-leaf-toran.svg",
+      "sourceHash": "50543e9782c20464caad765a6db43233620e775efe0c777607ad3521ebfa790f",
+      "settingsHash": "cda6e10db877070af564cb6e5693f947cd70d20024a7de6a9c3105ace8b434b3",
+      "hash": "c2c58172c6ba06e8e42ce5a654943a72bab84963e2496224513b9233ac76df2e",
+      "width": 1600,
+      "height": 800,
+      "watermarked": true
+    },
+    "/images/festivals/marigold-string-toran-print.png": {
+      "slug": "marigold-string-toran",
+      "source": "festivals/marigold-string-toran.svg",
+      "sourceHash": "f312bed55b3366408cf03f46b2ea91126a57543f8f4b8a51000c10237baf9715",
+      "settingsHash": "39c86357b7bf9df396bb55ae9cc16807f3841dc6ce8f39f6f2f4aad4e6bf2a19",
+      "hash": "eecb7669d9345d6b7fba5c964eb53000663be100973d5a59323fba8ee0f469aa",
+      "width": 2400,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/festivals/marigold-string-toran.webp": {
+      "slug": "marigold-string-toran",
+      "source": "festivals/marigold-string-toran.svg",
+      "sourceHash": "f312bed55b3366408cf03f46b2ea91126a57543f8f4b8a51000c10237baf9715",
+      "settingsHash": "a2b7bd7533ed38134d197fcd9d9b13303363e1f43686e8cfb003bf82afa1fa4f",
+      "hash": "17bbeaa1d99e999258a5d4d216d1375a7b9c8373468d9c937a4ebe50b1777bde",
+      "width": 1600,
+      "height": 1067,
+      "watermarked": true
+    },
+    "/images/festivals/pongal-pot-and-sun-print.png": {
+      "slug": "pongal-pot-and-sun",
+      "source": "festivals/pongal-pot-and-sun.svg",
+      "sourceHash": "258f517577640035b7c1fe2d13bf093d71700d3f4a96b83d15ff13aecfd28805",
+      "settingsHash": "374058613f4f9eeb0755751aac22e00dc8af6234d5875209992b6a2777718761",
+      "hash": "ec6fa8b54d1d6401b357920e85fd5a8bf1d2db58db8c694557ce4f62c8917661",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/festivals/pongal-pot-and-sun.webp": {
+      "slug": "pongal-pot-and-sun",
+      "source": "festivals/pongal-pot-and-sun.svg",
+      "sourceHash": "258f517577640035b7c1fe2d13bf093d71700d3f4a96b83d15ff13aecfd28805",
+      "settingsHash": "8ed98aedaeab8914db8b102487b73f2438ee486e92b29f92f6fdf981af2e0fdc",
+      "hash": "6cc922d52dc0fafea62755aaa491245b2adf4d6430d9687f974ad65d7e821b8f",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/festivals/pongal-pot-in-a-flower-circle-print.png": {
+      "slug": "pongal-pot-in-a-flower-circle",
+      "source": "festivals/pongal-pot-in-a-flower-circle.svg",
+      "sourceHash": "b0d4623c013ee86069f3660a575fb78528d89c4881b785f6a63414f71d157e49",
+      "settingsHash": "6c4170ed8eb4de0b2afda007950e31a784f2f70aaa71ed113f655c6f57d907cc",
+      "hash": "c2d4e52e9501056372fc5bab00deea7d6bdfff9dd2fed5d98adbcd03ac6e05e7",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/festivals/pongal-pot-in-a-flower-circle.webp": {
+      "slug": "pongal-pot-in-a-flower-circle",
+      "source": "festivals/pongal-pot-in-a-flower-circle.svg",
+      "sourceHash": "b0d4623c013ee86069f3660a575fb78528d89c4881b785f6a63414f71d157e49",
+      "settingsHash": "175bba3da9ae86e9458bd2025f4406a700ff9aded8cfbb144c4a062fedd5b25c",
+      "hash": "e61f0d238e03ac7845055f18d53f05557efcfcd836634af286ac8e79a93b67fd",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/festivals/pongal-pot-with-sugarcane-print.png": {
+      "slug": "pongal-pot-with-sugarcane",
+      "source": "festivals/pongal-pot-with-sugarcane.svg",
+      "sourceHash": "90dbd8c1fa87438ed1d012cead64e4827c52d325aba8f2a46a5b4c9eb0625eda",
+      "settingsHash": "97fc16b2f6deb762010b9ce074fd87a70c0de319b6f0e8621224c3efeaac9c32",
+      "hash": "3be684f96cedcbc7377eb5af9ada09dee008779edd5c8a51facdd323d003342f",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/festivals/pongal-pot-with-sugarcane.webp": {
+      "slug": "pongal-pot-with-sugarcane",
+      "source": "festivals/pongal-pot-with-sugarcane.svg",
+      "sourceHash": "90dbd8c1fa87438ed1d012cead64e4827c52d325aba8f2a46a5b4c9eb0625eda",
+      "settingsHash": "2b93bef5d388ab748120d246ae39a0ceba7842feda6ae6e12cd0ffadaeca8e6d",
+      "hash": "b1d9fb5d80a103cbf6fbd787824132695c917719c6677064bbb9ebb1a63511b3",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/festivals/row-of-five-lamps-print.png": {
+      "slug": "row-of-five-lamps",
+      "source": "festivals/row-of-five-lamps.svg",
+      "sourceHash": "644f5339a3f089105a7872767b7f2da206f92ccbfbb0badcb05b16dd8e3c422b",
+      "settingsHash": "72a5c32a6f4f84722fc1400daa7d0531a636e9f327b5541ed213de194f628e49",
+      "hash": "419fec5b8f573a083716892313569c0c186efc252ae82b7cb1340f56201ff540",
+      "width": 2400,
+      "height": 1200,
+      "watermarked": true
+    },
+    "/images/festivals/row-of-five-lamps.webp": {
+      "slug": "row-of-five-lamps",
+      "source": "festivals/row-of-five-lamps.svg",
+      "sourceHash": "644f5339a3f089105a7872767b7f2da206f92ccbfbb0badcb05b16dd8e3c422b",
+      "settingsHash": "063800f2a4b0f5164fb8d126beb3380860f1d55e85e89d47999de5ba2243d6cb",
+      "hash": "3e83e949ee8f0b38eefa9b2bad8a199b36c28cf120b4f8e0799ff0b258d8411a",
+      "width": 1600,
+      "height": 800,
+      "watermarked": true
+    },
+    "/images/festivals/swirling-petal-pookalam-print.png": {
+      "slug": "swirling-petal-pookalam",
+      "source": "festivals/swirling-petal-pookalam.svg",
+      "sourceHash": "628e9e495aee0ffbd4b48780fe0123749e6f2490f13da770b08ffcec9536291a",
+      "settingsHash": "6b587d454ac32e34dd4e1fa5c0fcd687ce244b17681874eb47f443ceaa4b01d3",
+      "hash": "a8e438143edb47a3e2a6379ec3e334b325cd76d576b892d2eb27c19964607be1",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/festivals/swirling-petal-pookalam.webp": {
+      "slug": "swirling-petal-pookalam",
+      "source": "festivals/swirling-petal-pookalam.svg",
+      "sourceHash": "628e9e495aee0ffbd4b48780fe0123749e6f2490f13da770b08ffcec9536291a",
+      "settingsHash": "5236601c65170acb20e9ef0a29e19be2e155241eba03085578a4ea8c596cff12",
+      "hash": "a5ee9b5ddec0f6491d058813ffa2d4a24b5dff78bb985a5a186550bb0243e235",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/festivals/three-ring-pookalam-print.png": {
+      "slug": "three-ring-pookalam",
+      "source": "festivals/three-ring-pookalam.svg",
+      "sourceHash": "1afc6de3ca35ab0c670341d0d25e59408687a2ad108bea4eff045e7637cb624a",
+      "settingsHash": "04a1cb7a8ebb0b77899a1d250b35a4677ca5e4e118004367086f4197eee143cd",
+      "hash": "8099db279bb4d1b473e99f8536a7ac9c1fa7831c95426dc74bef2c961bea84ed",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/festivals/three-ring-pookalam.webp": {
+      "slug": "three-ring-pookalam",
+      "source": "festivals/three-ring-pookalam.svg",
+      "sourceHash": "1afc6de3ca35ab0c670341d0d25e59408687a2ad108bea4eff045e7637cb624a",
+      "settingsHash": "2b2d20738e2462dd41f4e3ebbbcd51ebaffd19a23c171155588a9c47ac33f5e6",
+      "hash": "523b4d3eb1c82681b21479733e3a22eafc3aef05f796de289d8a7d1fb97fb70a",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/festivals/twelve-wedge-pookalam-print.png": {
+      "slug": "twelve-wedge-pookalam",
+      "source": "festivals/twelve-wedge-pookalam.svg",
+      "sourceHash": "f8f8c895ac8053a59864096461671a68c76441d30f681cf208c918079e69000a",
+      "settingsHash": "01a5b6003ff365efb2ec85f2c71223f30383faa98a18d346f285d9e1e6772b6f",
+      "hash": "a4917790088e6afa07c3fe621f42045a32bca78a73594986f046f25681e69be6",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/festivals/twelve-wedge-pookalam.webp": {
+      "slug": "twelve-wedge-pookalam",
+      "source": "festivals/twelve-wedge-pookalam.svg",
+      "sourceHash": "f8f8c895ac8053a59864096461671a68c76441d30f681cf208c918079e69000a",
+      "settingsHash": "54581028301f080ce18b939d40380485cdf140b0d978ea3f1192260c5becaee8",
+      "hash": "456eaba17e11dbad95cd343fc1d95498847263b33bddb55a0973f6cde77312e0",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/festivals/twin-lamps-and-garland-print.png": {
+      "slug": "twin-lamps-and-garland",
+      "source": "festivals/twin-lamps-and-garland.svg",
+      "sourceHash": "a688f25f56cc35fcadcedf4aba4da74a70918795b8430f6551f9f7a68bdfb17c",
+      "settingsHash": "3e506b759996031e990c3924488904b1c7e7c8e25b0fa83840337aedd0ad83a1",
+      "hash": "fe433c585e6e2990686e846a85a39b1270c37aa0613427b303b2f0a0c31cc512",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/festivals/twin-lamps-and-garland.webp": {
+      "slug": "twin-lamps-and-garland",
+      "source": "festivals/twin-lamps-and-garland.svg",
+      "sourceHash": "a688f25f56cc35fcadcedf4aba4da74a70918795b8430f6551f9f7a68bdfb17c",
+      "settingsHash": "486179189c5e7e81eca6ff2a144a46a234b98fa288d21f036b89da94eae91efb",
+      "hash": "1803ccf2c5675b487ac1c6d028db44b91cbdd7ec0478b69f987b47cdb9bcc67d",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/festivals/urli-with-a-lotus-print.png": {
+      "slug": "urli-with-a-lotus",
+      "source": "festivals/urli-with-a-lotus.svg",
+      "sourceHash": "d679fa678c8e578dc928c310587b21fdd3accc4979c78abac8ccd3fcb812dc62",
+      "settingsHash": "513af92c3da3279d7930f043d895fbc34b10600131119d972e96d258afc6a693",
+      "hash": "bded6bac2dede557b2b4f29aa6ffd97b3d4a7eb94830cf32de008774c5aae96f",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/festivals/urli-with-a-lotus.webp": {
+      "slug": "urli-with-a-lotus",
+      "source": "festivals/urli-with-a-lotus.svg",
+      "sourceHash": "d679fa678c8e578dc928c310587b21fdd3accc4979c78abac8ccd3fcb812dc62",
+      "settingsHash": "433cedc1f9e3642d598c26e7e2c1c0cfc870a17aae4b311efac884de0c4f97e4",
+      "hash": "7ae51129ce636f53eac95b2c272b21b236fff6017901d5998c491deee3989081",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/festivals/urli-with-a-ring-of-rose-petals-print.png": {
+      "slug": "urli-with-a-ring-of-rose-petals",
+      "source": "festivals/urli-with-a-ring-of-rose-petals.svg",
+      "sourceHash": "ddaf48df854b1b6ce04d59723b7e85ebc8edc37a9399d355810947eefae30605",
+      "settingsHash": "c01f11cb8af91dc6371e2252c61ae007818c21bc3d0b3c3fbe6473b26a85963d",
+      "hash": "a89680e332d17892d07b907563c99ea69416dcb1e51e13a8be4b8834a482c3f0",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/festivals/urli-with-a-ring-of-rose-petals.webp": {
+      "slug": "urli-with-a-ring-of-rose-petals",
+      "source": "festivals/urli-with-a-ring-of-rose-petals.svg",
+      "sourceHash": "ddaf48df854b1b6ce04d59723b7e85ebc8edc37a9399d355810947eefae30605",
+      "settingsHash": "4ed1825a499ff9493dd0829f3aeea087139ec621927250c777993f1f48b7a2e2",
+      "hash": "e29213a3effea5bbb368a8e2752fa9b11dfe42d6c810b84c77b3d41c2af198c6",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/festivals/urli-with-five-floating-flowers-print.png": {
+      "slug": "urli-with-five-floating-flowers",
+      "source": "festivals/urli-with-five-floating-flowers.svg",
+      "sourceHash": "01637240a9934eb08860bbe5e5bbc16af4dda606b2ac1277c56d9155db78b2ec",
+      "settingsHash": "1fa1da09ee8cfa2b4e1dd4a6d620bcf6e7a68ade09f486c767f5c7064de8fa41",
+      "hash": "50237ea3ac3fb5e43c7a277c14ddabc5f84286486e780f762d2f95f4d45e4666",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/festivals/urli-with-five-floating-flowers.webp": {
+      "slug": "urli-with-five-floating-flowers",
+      "source": "festivals/urli-with-five-floating-flowers.svg",
+      "sourceHash": "01637240a9934eb08860bbe5e5bbc16af4dda606b2ac1277c56d9155db78b2ec",
+      "settingsHash": "c4fad36c2b4165fb1f033f7fec9d31360526835f4f7ebbd391b85edaba70647d",
+      "hash": "bbcadf97c1c20d3046fc6b5c97d07c472b14c6d4a89988f4a779bf022b11b89b",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/festivals/urli-with-floating-lamps-print.png": {
+      "slug": "urli-with-floating-lamps",
+      "source": "festivals/urli-with-floating-lamps.svg",
+      "sourceHash": "14a90373bd5f582a21ec3b7c1e83cc45df3dae53ba00936efe280371bf4a2872",
+      "settingsHash": "9b8bbafa22a475000c75ee39b9f50e00860ec9416d604962463ed7d8329d2532",
+      "hash": "9020f4f79baea5daa15b08035925739f268fec3801f14b8d0f5cf2ce50fb5be3",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/festivals/urli-with-floating-lamps.webp": {
+      "slug": "urli-with-floating-lamps",
+      "source": "festivals/urli-with-floating-lamps.svg",
+      "sourceHash": "14a90373bd5f582a21ec3b7c1e83cc45df3dae53ba00936efe280371bf4a2872",
+      "settingsHash": "a8678d58dd4fb22d5fdf066b7bf236652d7cebdc2d3183b671adea31ca29f29e",
+      "hash": "8b86e7cac258ac7fa89ed6ce4d0b5e6af477a419b8475d04f33f87c81cb5407f",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/festivals/violet-star-pookalam-print.png": {
+      "slug": "violet-star-pookalam",
+      "source": "festivals/violet-star-pookalam.svg",
+      "sourceHash": "2fd260c40c7f9cb7a1999c13840e0eddb2018b6a0109a4d8c166893d16b062b6",
+      "settingsHash": "18a34a03b35e8a564e51eaea50e2d41848c64b9ba1389f14dc133e12ee19facc",
+      "hash": "2a120f15f8bcb133757586dd873456218c1fe164d289120e8cd6ea07f6c5f7e0",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/festivals/violet-star-pookalam.webp": {
+      "slug": "violet-star-pookalam",
+      "source": "festivals/violet-star-pookalam.svg",
+      "sourceHash": "2fd260c40c7f9cb7a1999c13840e0eddb2018b6a0109a4d8c166893d16b062b6",
+      "settingsHash": "c8db0ed2851a91a5e98c36810aa9e5051ecdf12ac8c500498738a0f7d64e3577",
+      "hash": "783527aab0e6855705e108ea0335636bb36eb07b88072ae2e3aee741aaf0bfb3",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/festivals/welcome-border-with-kalash-and-lamps-print.png": {
+      "slug": "welcome-border-with-kalash-and-lamps",
+      "source": "festivals/welcome-border-with-kalash-and-lamps.svg",
+      "sourceHash": "221388c89ba9c464ae27748fc79d9165ffbfc9caa4d862e1ff54a5ff79920fac",
+      "settingsHash": "2c3593a8be377fcc567564ccbca7ef5c507b8124552f9d4bfe7f23e9e3798543",
+      "hash": "1bb644b6b7bfee78110127cf4ba3d349fb8604b2a503a94d8ec109ac76c0a562",
+      "width": 2400,
+      "height": 1200,
+      "watermarked": true
+    },
+    "/images/festivals/welcome-border-with-kalash-and-lamps.webp": {
+      "slug": "welcome-border-with-kalash-and-lamps",
+      "source": "festivals/welcome-border-with-kalash-and-lamps.svg",
+      "sourceHash": "221388c89ba9c464ae27748fc79d9165ffbfc9caa4d862e1ff54a5ff79920fac",
+      "settingsHash": "27ee766b270c83ac11b01b20c1c3aaa109678798bca9a21e2f28e357b9d03525",
+      "hash": "bb94269c71bd98e75d8d61f4fa5f1cf0b9ae68d965562dae399131ebf22ac466",
+      "width": 1600,
+      "height": 800,
+      "watermarked": true
+    },
+    "/images/kolams/diamond-of-twenty-five-print.png": {
+      "slug": "diamond-of-twenty-five",
+      "source": "kolams/diamond-of-twenty-five.svg",
+      "sourceHash": "cfdd52dc347ea531010b4d80e16b03a5e56118eea53769d2caeec4eb9b0cb2d3",
+      "settingsHash": "2b86e7a8cbdaba2932ff8cc8327caa88f4872eda700242391280c674da2ffe0b",
+      "hash": "cecabd955939d620d6a5e0c4fb11613af9fddae5d38cdb7611706785b23dbf3c",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/kolams/diamond-of-twenty-five.webp": {
+      "slug": "diamond-of-twenty-five",
+      "source": "kolams/diamond-of-twenty-five.svg",
+      "sourceHash": "cfdd52dc347ea531010b4d80e16b03a5e56118eea53769d2caeec4eb9b0cb2d3",
+      "settingsHash": "590f2ca07231ffd41c76f83a1fdd316af05df4e775e555aa0dbbdfa1df8125ea",
+      "hash": "742cb791db18d32a3ccfad8bbc2995b4c3fc1b5a1f1fd5148b6a51b950cc61b4",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/kolams/eighty-one-dot-corner-squares-print.png": {
+      "slug": "eighty-one-dot-corner-squares",
+      "source": "kolams/eighty-one-dot-corner-squares.svg",
+      "sourceHash": "e5872b66852372613311ee0942ec1264c6ef57d14099ae37117a9177b5590bff",
+      "settingsHash": "b1dc6c5d59f0ccd3100db66c5236ca454af9e5ba95fed0c5dd9f28316bacd162",
+      "hash": "3bb07787f69dc522f3d6e5eb068922ba0060ad13923e6351b91e7156378963be",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/kolams/eighty-one-dot-corner-squares.webp": {
+      "slug": "eighty-one-dot-corner-squares",
+      "source": "kolams/eighty-one-dot-corner-squares.svg",
+      "sourceHash": "e5872b66852372613311ee0942ec1264c6ef57d14099ae37117a9177b5590bff",
+      "settingsHash": "863e916a80150502e81c7ed7349666a5260511034833277884fd19cae00f709e",
+      "hash": "3817a3e6248efa342fb00b7a2e66d08b04eaa696c9a358b9b9c17b11a194b995",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/kolams/eighty-one-dot-star-lattice-print.png": {
+      "slug": "eighty-one-dot-star-lattice",
+      "source": "kolams/eighty-one-dot-star-lattice.svg",
+      "sourceHash": "af3303796a47e8c6a9d2c1e3d6415535fbf6a50eb5e5fee52009db3de4de8b5e",
+      "settingsHash": "ff75220738d03fa6b996425d893b89dfb7877fb489e43fc8f308ff9c72478370",
+      "hash": "914d5c5c4950cee0d9d2d97b0167eccc4d8f35d831876e2668a181addbda91b6",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/kolams/eighty-one-dot-star-lattice.webp": {
+      "slug": "eighty-one-dot-star-lattice",
+      "source": "kolams/eighty-one-dot-star-lattice.svg",
+      "sourceHash": "af3303796a47e8c6a9d2c1e3d6415535fbf6a50eb5e5fee52009db3de4de8b5e",
+      "settingsHash": "94c8b3c2871a0b0f724211ed1864cace1eb84786b29884f7cb1591b755bc4f7d",
+      "hash": "5a2364856275fa7cf398a5b56c0b2e28c5c6edb835e0e2e6ff412f5f5478f8c9",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/kolams/five-colour-square-print.png": {
+      "slug": "five-colour-square",
+      "source": "kolams/five-colour-square.svg",
+      "sourceHash": "13558c1e6bb31e8dcf8a456e50990dcd274d3f165c3bd26a9a1ea034de9b5995",
+      "settingsHash": "bae2a1b80dd1b25769213ce9bb4975442f15d216ae67d6d8e3e517bd18d3b118",
+      "hash": "1c69bf9820187e6f93f1be5d6ae4cee39c7b1f39f95b2c1aa59160e139f2f4fd",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/kolams/five-colour-square.webp": {
+      "slug": "five-colour-square",
+      "source": "kolams/five-colour-square.svg",
+      "sourceHash": "13558c1e6bb31e8dcf8a456e50990dcd274d3f165c3bd26a9a1ea034de9b5995",
+      "settingsHash": "430d0d9a934d0d28e2440fa322301dd398b9fb4a0ec3d0dc9e32a9f96417579d",
+      "hash": "ed2fff0b502de60a41f34d1b9cce676729d6bcb98d89d8bb78a2fd7485d77b1a",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/kolams/five-loop-square-print.png": {
+      "slug": "five-loop-square",
+      "source": "kolams/five-loop-square.svg",
+      "sourceHash": "d286227f198c5f27533d6adaef7d3ee96d3814747c7fbfac7671472d6ed283c0",
+      "settingsHash": "2aed95db139947988da0d489d8c0b92194cfadc5cb1c2a9b260327125962a586",
+      "hash": "3a8d84a02a7f1d8e2b9500b45b56485341d8955479bdb65dc69db1dbae28d0d4",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/kolams/five-loop-square.webp": {
+      "slug": "five-loop-square",
+      "source": "kolams/five-loop-square.svg",
+      "sourceHash": "d286227f198c5f27533d6adaef7d3ee96d3814747c7fbfac7671472d6ed283c0",
+      "settingsHash": "555ef9f64962b22e5fca7797d76b94d950fe65cf131f49ee495efbf428ffe1f4",
+      "hash": "6d97f094f816d6525d1ae339f7fc27d6c9de9a71494c82b05e506861b28f26d7",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/kolams/forty-nine-dot-crown-print.png": {
+      "slug": "forty-nine-dot-crown",
+      "source": "kolams/forty-nine-dot-crown.svg",
+      "sourceHash": "68e064cc862105935910e7a91b97cb62742c2687c76fe40168d88acc9c86bc2d",
+      "settingsHash": "a826aabbdda2f039ba9b4360389cfea79f194b72c15e77ab697f014f0e7ed4f4",
+      "hash": "0996176b0b0240131921ded0822ccef692d495388af658a1c48ce0a36aa8798f",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/kolams/forty-nine-dot-crown.webp": {
+      "slug": "forty-nine-dot-crown",
+      "source": "kolams/forty-nine-dot-crown.svg",
+      "sourceHash": "68e064cc862105935910e7a91b97cb62742c2687c76fe40168d88acc9c86bc2d",
+      "settingsHash": "856eb445bcda16ae0a60531b842523e0fd30d43c7e94aa95d75dd7bfc783333d",
+      "hash": "1f9ec5043a3a76ff48b7ba9b729e568750d5658c7a019bcbd05488ed305b3e55",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/kolams/forty-nine-dot-lattice-print.png": {
+      "slug": "forty-nine-dot-lattice",
+      "source": "kolams/forty-nine-dot-lattice.svg",
+      "sourceHash": "e47622b4d02c984a4846d21fb5ef484162785733f9b4e7921062de3b195e389d",
+      "settingsHash": "93a88deffd4474ec277ea204011191361d42d56cc824aa6ecfa3752b9d7fe371",
+      "hash": "567e773c6b649af54819022e5d65d28c6bd8bedef869f3d2dcf430057f15f428",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/kolams/forty-nine-dot-lattice.webp": {
+      "slug": "forty-nine-dot-lattice",
+      "source": "kolams/forty-nine-dot-lattice.svg",
+      "sourceHash": "e47622b4d02c984a4846d21fb5ef484162785733f9b4e7921062de3b195e389d",
+      "settingsHash": "836edcd278b4abeaf1ec615343b30a0ed21c63bc66ad4d7531024c91863a239e",
+      "hash": "4dadc874d97ae25201cb7a443deada019ecd34df2b7bfa731676198a1ad59a1c",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/kolams/forty-nine-dot-side-diamonds-print.png": {
+      "slug": "forty-nine-dot-side-diamonds",
+      "source": "kolams/forty-nine-dot-side-diamonds.svg",
+      "sourceHash": "2639930abf6bc181964ac28d5774b53443ff987870fc3e75d459e337a4610840",
+      "settingsHash": "eff2f523caaad5986440caa55c18d36ac71d6770ec5dda7fe9fa9d255c66729f",
+      "hash": "00768d1b23d01dad07fd98bb1dbceb46fdab8b3404fa39f78eb0740df3f78f1f",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/kolams/forty-nine-dot-side-diamonds.webp": {
+      "slug": "forty-nine-dot-side-diamonds",
+      "source": "kolams/forty-nine-dot-side-diamonds.svg",
+      "sourceHash": "2639930abf6bc181964ac28d5774b53443ff987870fc3e75d459e337a4610840",
+      "settingsHash": "d59bce5ab76b44a835d76217bf5da1c46371edd54c3850595a67905feb41603c",
+      "hash": "3b94a980aa8e085ba6d17223710c73ec342ad61688d2125e4b5720bb2fb2bdb3",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/kolams/forty-one-dot-diamond-print.png": {
+      "slug": "forty-one-dot-diamond",
+      "source": "kolams/forty-one-dot-diamond.svg",
+      "sourceHash": "8b4613efd7a9bdd2b85cac4bef7e5fe32d22090af6ff318c7b270fdb883e40e5",
+      "settingsHash": "13a6e7002c9558947cb4cf533b0fb06407ae3b11ca5795eb2b0f69c745ba96aa",
+      "hash": "4a00860202c09d1bccf7f9d4d43bfa26d2acc4d56721a44ca4ada7d5278c5227",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/kolams/forty-one-dot-diamond.webp": {
+      "slug": "forty-one-dot-diamond",
+      "source": "kolams/forty-one-dot-diamond.svg",
+      "sourceHash": "8b4613efd7a9bdd2b85cac4bef7e5fe32d22090af6ff318c7b270fdb883e40e5",
+      "settingsHash": "e3b024f985e5890f9f5b2def739d698857156f982b224f8dbaf5fb3c102d3c9c",
+      "hash": "d043679b0f537d5af8bc63b290f4f34cbc43a5a6d7340706ec894cc2f51db588",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/kolams/forty-one-dot-nested-diamonds-print.png": {
+      "slug": "forty-one-dot-nested-diamonds",
+      "source": "kolams/forty-one-dot-nested-diamonds.svg",
+      "sourceHash": "93abdbedeb2997c97ae0240b061716dcc7bedc27c59499362432cdcfbdc4399b",
+      "settingsHash": "f1370a98eb6675d4362f017d83a61fa6f71566bafe6acc3d31ae228751782d5b",
+      "hash": "b98d3609acc9d73a2d554883522540bfc0ec5cd9308e36e970c0b822d7856ef3",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/kolams/forty-one-dot-nested-diamonds.webp": {
+      "slug": "forty-one-dot-nested-diamonds",
+      "source": "kolams/forty-one-dot-nested-diamonds.svg",
+      "sourceHash": "93abdbedeb2997c97ae0240b061716dcc7bedc27c59499362432cdcfbdc4399b",
+      "settingsHash": "1b32d65224ecb7e0195f077157badc6da0caf2a0b081a51c4e0785882a4a8984",
+      "hash": "61fda02d46403adc19cd50cd54ab4dbcdeebdc71c1b6d48b3250fcb9f91a7519",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/kolams/nine-dot-knot-print.png": {
+      "slug": "nine-dot-knot",
+      "source": "kolams/nine-dot-knot.svg",
+      "sourceHash": "851b4a0aaf68bc8d5544154044d9f096971233b2961a61671c125c40865a8ca8",
+      "settingsHash": "caec283c3cd5fe010fa933c45643c1d25c8bc065e42a8cd7f104e2bc713c7916",
+      "hash": "4bb4416d036798107c5622240b52680a1bee57f4e38610348c522d4d8b253987",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/kolams/nine-dot-knot.webp": {
+      "slug": "nine-dot-knot",
+      "source": "kolams/nine-dot-knot.svg",
+      "sourceHash": "851b4a0aaf68bc8d5544154044d9f096971233b2961a61671c125c40865a8ca8",
+      "settingsHash": "aee804b027d24b0aa017b48786274165795f57f5f3082053a1cad3facdcfaa3e",
+      "hash": "95928b2fedb7f343e566641d068ead1117336f0c254f7c8fdd544f31ee8614f8",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/kolams/nine-dot-petals-print.png": {
+      "slug": "nine-dot-petals",
+      "source": "kolams/nine-dot-petals.svg",
+      "sourceHash": "ac48a012477d97bd8b7b284f0e1bfaefdcebc973998376c2f8f2836d446d975e",
+      "settingsHash": "b34eedc1989bf2d200b53a2c9159a093f0fe1f2e5631b7fc5ce19beddd7e2b0f",
+      "hash": "fb7ad6528822b352d3551cfaa75ae7c208f1073ca835da69c5e21513b7459f68",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/kolams/nine-dot-petals.webp": {
+      "slug": "nine-dot-petals",
+      "source": "kolams/nine-dot-petals.svg",
+      "sourceHash": "ac48a012477d97bd8b7b284f0e1bfaefdcebc973998376c2f8f2836d446d975e",
+      "settingsHash": "31bce1a1e1b22a26d53f5c840f0a7add7695e17b19ec5fa63851ea00c9adcb42",
+      "hash": "d00b540419dd8bf81cb5ddeb696c3c5fae36156a6e23ac2678a8d7580535adcf",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/kolams/nine-dot-square-and-diamond-print.png": {
+      "slug": "nine-dot-square-and-diamond",
+      "source": "kolams/nine-dot-square-and-diamond.svg",
+      "sourceHash": "bf3aade107d5b46d83962799815a6251ff853d16ce238da93bcf276964d990af",
+      "settingsHash": "6178979026bd8f03b0583eff82a74222b24e2f234965fe55c8dd2dd7b8ae6d03",
+      "hash": "5f8e5945806adee8de0ad029cc58f2f7e17374b34900ba6c9ff3dc67b3b716d4",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/kolams/nine-dot-square-and-diamond.webp": {
+      "slug": "nine-dot-square-and-diamond",
+      "source": "kolams/nine-dot-square-and-diamond.svg",
+      "sourceHash": "bf3aade107d5b46d83962799815a6251ff853d16ce238da93bcf276964d990af",
+      "settingsHash": "71584d0a72daf494b1aa9b9c0dfcb037bf9121ba23f0a2977c4850f59b957edc",
+      "hash": "7cbf79c58b384ea5edd3bbacb2b1868905bcb0b86435e2436ec843b36828d5be",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/kolams/nineteen-dot-hexagon-arms-print.png": {
+      "slug": "nineteen-dot-hexagon-arms",
+      "source": "kolams/nineteen-dot-hexagon-arms.svg",
+      "sourceHash": "f1202b484a795a996ca13940c80b02c26615f320d2dad9e15a3f6f74518f72ad",
+      "settingsHash": "0664f42bb087161627dd1246d88a5d24794e4904f0631dbdcb5662eec6a4fae7",
+      "hash": "2afd841a29cb482b22a9488645b21e22bb42c5ffb40dfb5d3b8a1d9e886bea6a",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/kolams/nineteen-dot-hexagon-arms.webp": {
+      "slug": "nineteen-dot-hexagon-arms",
+      "source": "kolams/nineteen-dot-hexagon-arms.svg",
+      "sourceHash": "f1202b484a795a996ca13940c80b02c26615f320d2dad9e15a3f6f74518f72ad",
+      "settingsHash": "4dc57771194226ede89467abd30a69cbee7b1b6c6d902fe2a8294b4f3fe5133c",
+      "hash": "81e2129a119676ba8a082cd282dc36d437f9fd0501d524a3cf89b9dc8282a4ff",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/kolams/nineteen-dot-hexagon-flower-print.png": {
+      "slug": "nineteen-dot-hexagon-flower",
+      "source": "kolams/nineteen-dot-hexagon-flower.svg",
+      "sourceHash": "e9c8bd0eefd1e3191ec93e2c3db26994133c78cb343bc419d41c2b485099e179",
+      "settingsHash": "f7e1d3c2c4b83742aa804f39f57a69f501c808d2cdaf2b3794424e87ded83ed9",
+      "hash": "87d6b4190f966f486013db3231e8a23f07a57cd2311f9bb53e35402def5de3ff",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/kolams/nineteen-dot-hexagon-flower.webp": {
+      "slug": "nineteen-dot-hexagon-flower",
+      "source": "kolams/nineteen-dot-hexagon-flower.svg",
+      "sourceHash": "e9c8bd0eefd1e3191ec93e2c3db26994133c78cb343bc419d41c2b485099e179",
+      "settingsHash": "f8add5e1a0c722df725c754c2dd385e9f5a2bb4d14aa9980dc117e2da4876de6",
+      "hash": "ed376bc5c1013a6e3e503c1f082c53670f99656d7aab8986698aa9dbb544bd4b",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/kolams/nineteen-dot-six-pointed-star-print.png": {
+      "slug": "nineteen-dot-six-pointed-star",
+      "source": "kolams/nineteen-dot-six-pointed-star.svg",
+      "sourceHash": "f42d3e3e1ea3c9d927330ba95803a9165ed54fb4390d3ea7f803270ca511408d",
+      "settingsHash": "3f385f8e53ed4976ceaed71fe08a45b5bff2d4923f7f78bfd0afb293ec4bb980",
+      "hash": "0babc90bbd95e83f10f9e9cff761878db67c42f300bc036fbba6fa0d88498b69",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/kolams/nineteen-dot-six-pointed-star.webp": {
+      "slug": "nineteen-dot-six-pointed-star",
+      "source": "kolams/nineteen-dot-six-pointed-star.svg",
+      "sourceHash": "f42d3e3e1ea3c9d927330ba95803a9165ed54fb4390d3ea7f803270ca511408d",
+      "settingsHash": "81bc61187d21679e49532824169e8e33aabe4d9d63d128d9a91d7af7c99e6133",
+      "hash": "0089325484bf6738f45707195c0a8ec289524663cad96522183910094888d518",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/kolams/sixteen-dot-twin-loops-print.png": {
+      "slug": "sixteen-dot-twin-loops",
+      "source": "kolams/sixteen-dot-twin-loops.svg",
+      "sourceHash": "a528e1be1f1c521e2ec2525fce87ebbc2ce942865929f2b0a4f6ef754220b85f",
+      "settingsHash": "6f2ca2c28976a6333cae0610dd45aa90e7af0f625e03a074e33832c7619271c6",
+      "hash": "405169d54e2c22facac7753cc0009f3ccb64b152b1aeb972111f5df5935857ca",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/kolams/sixteen-dot-twin-loops.webp": {
+      "slug": "sixteen-dot-twin-loops",
+      "source": "kolams/sixteen-dot-twin-loops.svg",
+      "sourceHash": "a528e1be1f1c521e2ec2525fce87ebbc2ce942865929f2b0a4f6ef754220b85f",
+      "settingsHash": "c03f0eb84f9d2ba110b9c5580b4e56a7db12b25f6c17cd20462e13d081c85dcd",
+      "hash": "a7016b65ade1d7283da05ab1e8f56673ff65c4d62fa50309fad70dbf981ccb2d",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/kolams/sixty-one-dot-diamond-print.png": {
+      "slug": "sixty-one-dot-diamond",
+      "source": "kolams/sixty-one-dot-diamond.svg",
+      "sourceHash": "ac088b9009a2539e1e39551afb77a5d94135d1c449cb31ec22e198d6a07b349f",
+      "settingsHash": "c39341317f280e1530a6fa243babc532ed666c8a39340e35fc963ae7c2c967b8",
+      "hash": "f84dedaff1653235ef554c3a0cc7685608c00eef434c66738cf5e3df918ac183",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/kolams/sixty-one-dot-diamond-star-print.png": {
+      "slug": "sixty-one-dot-diamond-star",
+      "source": "kolams/sixty-one-dot-diamond-star.svg",
+      "sourceHash": "c5f912603f7b45f66cde50f848f229551080093a4f033db102332c8befc7cc3a",
+      "settingsHash": "50322acc627d97af9d32baf2c8fdc98b6ffe5f20bc9646bf3c090eb28ddff674",
+      "hash": "aeab12cf220fe7132667a6344215b5c7b567de9a5dcb7ec040b9ee03d3993a8f",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/kolams/sixty-one-dot-diamond-star.webp": {
+      "slug": "sixty-one-dot-diamond-star",
+      "source": "kolams/sixty-one-dot-diamond-star.svg",
+      "sourceHash": "c5f912603f7b45f66cde50f848f229551080093a4f033db102332c8befc7cc3a",
+      "settingsHash": "e68b9986032759cade5b6196e692079484d9d5c5c54018150ca304c02a734c54",
+      "hash": "4786a1fdcc5b650947d07cacac4e064c802b788606985154967062aa6a1055c7",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/kolams/sixty-one-dot-diamond.webp": {
+      "slug": "sixty-one-dot-diamond",
+      "source": "kolams/sixty-one-dot-diamond.svg",
+      "sourceHash": "ac088b9009a2539e1e39551afb77a5d94135d1c449cb31ec22e198d6a07b349f",
+      "settingsHash": "37a2f2071880a172d69bc53ed777cd28a9a41cf2851f5897d3a58f08ec50eae2",
+      "hash": "4208bec5e7b6ddea7347593ecaa0de9391300db379880079b09b446690b284fb",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/kolams/sixty-one-dot-great-star-print.png": {
+      "slug": "sixty-one-dot-great-star",
+      "source": "kolams/sixty-one-dot-great-star.svg",
+      "sourceHash": "30c9092395343bc01302e1a3cbdc068bc6e01ab49745b167adaf3db63396741e",
+      "settingsHash": "57a8af70d45787ef6649ee2a3168499fbcd990fcea2f5c887b7aa24b24bb03f4",
+      "hash": "ecc7ff2a5f3163a34d0edcc8ad0b66b65749692be411d499c02a1ee3051ba45f",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/kolams/sixty-one-dot-great-star.webp": {
+      "slug": "sixty-one-dot-great-star",
+      "source": "kolams/sixty-one-dot-great-star.svg",
+      "sourceHash": "30c9092395343bc01302e1a3cbdc068bc6e01ab49745b167adaf3db63396741e",
+      "settingsHash": "9558318ddb44e9936702cd27ee35d5f9326d2079fb9afac03e35c30178f2df18",
+      "hash": "afccb95d8e23808c2c830201d7740ce107bf9fc1294cd777d2f8f98eb39dc41b",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/kolams/sixty-one-dot-petal-hexagon-print.png": {
+      "slug": "sixty-one-dot-petal-hexagon",
+      "source": "kolams/sixty-one-dot-petal-hexagon.svg",
+      "sourceHash": "ca45c316f36820bae4293182e001670cfba956182372b1e575fc3ea663fc5cbe",
+      "settingsHash": "c7aaaea9c8c558c8e1d58615a001778246c11b2c34daa00566b843a67c170d6b",
+      "hash": "70f00a53f9600bd75419e87c7ecd3ec2f214a7980e4848f9597700a64932d31a",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/kolams/sixty-one-dot-petal-hexagon.webp": {
+      "slug": "sixty-one-dot-petal-hexagon",
+      "source": "kolams/sixty-one-dot-petal-hexagon.svg",
+      "sourceHash": "ca45c316f36820bae4293182e001670cfba956182372b1e575fc3ea663fc5cbe",
+      "settingsHash": "be666910912c9745cf4117489be9b4bb7f5a08f86bd794b720a54cef6d61db20",
+      "hash": "01653d91c6e4cd5034e70470d01531cca70fbd9505c9c9b1f7f903a2c654a135",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/kolams/sixty-one-dot-star-and-rhombi-print.png": {
+      "slug": "sixty-one-dot-star-and-rhombi",
+      "source": "kolams/sixty-one-dot-star-and-rhombi.svg",
+      "sourceHash": "7332d9a309dd35c2f0e144aef79295691cce25e7daa0c79014ed9a941ebf81b8",
+      "settingsHash": "d9087fe5a4abcd5f90acb254673dc2918cabf22fd03acd7ffccf551c84ac995e",
+      "hash": "d7c4aaba943c00c73a9caa46931abfb8da71460be6f55713fee81b4a0535c01d",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/kolams/sixty-one-dot-star-and-rhombi.webp": {
+      "slug": "sixty-one-dot-star-and-rhombi",
+      "source": "kolams/sixty-one-dot-star-and-rhombi.svg",
+      "sourceHash": "7332d9a309dd35c2f0e144aef79295691cce25e7daa0c79014ed9a941ebf81b8",
+      "settingsHash": "c2154400564e6046a71482a69ff31129f3734f495680ee8170ed06162c5167aa",
+      "hash": "755ead2a4736f6ae4eb97b116928ffb50c6b37526ac3df45e47e238a7ffb0472",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/kolams/thirteen-dot-diamond-print.png": {
+      "slug": "thirteen-dot-diamond",
+      "source": "kolams/thirteen-dot-diamond.svg",
+      "sourceHash": "60f28c35f454b048aae8b2811ce6beee7175f1c8d44ae766a074368ff1894c75",
+      "settingsHash": "b8d8b0c4d1ac1a540d09b06c15d979e20752ad03cd518c56f7b772b72f6f857f",
+      "hash": "14842f0cd145f9191c6063d8fb75c75fee4b2c275e05cb9bb17766a70519eb3a",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/kolams/thirteen-dot-diamond.webp": {
+      "slug": "thirteen-dot-diamond",
+      "source": "kolams/thirteen-dot-diamond.svg",
+      "sourceHash": "60f28c35f454b048aae8b2811ce6beee7175f1c8d44ae766a074368ff1894c75",
+      "settingsHash": "9024912b8dd103ffaae83b1c9f91aaca6d78e6c9918ed4d5f42bcd09a959e354",
+      "hash": "7d8d3ab94fa6a010307dfda629fda41bbd182e248307feafc53a2e2c39a793ed",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/kolams/thirteen-dot-three-loops-print.png": {
+      "slug": "thirteen-dot-three-loops",
+      "source": "kolams/thirteen-dot-three-loops.svg",
+      "sourceHash": "6dd8457ae57e152dcafb21ba44730386ad4ba7af6b55bc3c0dd94e21a9b634ff",
+      "settingsHash": "9b072ec3e00f93714e627f158e10abed0ae5c3ca4867aa6d5708cd3d426c7d5c",
+      "hash": "03fdedd57c620759f3e3f25a3fc903922a362f56b8d1d63cfab8711cff4160cb",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/kolams/thirteen-dot-three-loops.webp": {
+      "slug": "thirteen-dot-three-loops",
+      "source": "kolams/thirteen-dot-three-loops.svg",
+      "sourceHash": "6dd8457ae57e152dcafb21ba44730386ad4ba7af6b55bc3c0dd94e21a9b634ff",
+      "settingsHash": "f1a6b783a5c7cd961afd1e857139ad7f9c285cc7a88a7a64df26e9fb67890d18",
+      "hash": "d46b596e1e7b00d39bb8af8448a5507ec8a9168db2624f51fb6bba169c7862d6",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/kolams/thirty-seven-dot-outer-petals-print.png": {
+      "slug": "thirty-seven-dot-outer-petals",
+      "source": "kolams/thirty-seven-dot-outer-petals.svg",
+      "sourceHash": "ef218f0f060506ef352c6820891342b24b47a15e4fdd202b7c3985316798f58e",
+      "settingsHash": "66eb37dbf4d967c06ff360fdb54c8e2f4075d23a2e26a2719bac75f21000943c",
+      "hash": "a68f597d504c12e709aaffc2f0ab6d854044940b9360084b418eadef896b0785",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/kolams/thirty-seven-dot-outer-petals.webp": {
+      "slug": "thirty-seven-dot-outer-petals",
+      "source": "kolams/thirty-seven-dot-outer-petals.svg",
+      "sourceHash": "ef218f0f060506ef352c6820891342b24b47a15e4fdd202b7c3985316798f58e",
+      "settingsHash": "6ae5ca37a6d917abf71f9e30b80a422088863dd7a7b2fdbd967671357d9bf9e8",
+      "hash": "372dcee521529a73c539b65543f75a936fb8db8a46cef8809c8a0b3719ff9f3b",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/kolams/thirty-seven-dot-rhombus-ring-print.png": {
+      "slug": "thirty-seven-dot-rhombus-ring",
+      "source": "kolams/thirty-seven-dot-rhombus-ring.svg",
+      "sourceHash": "370a8a2462aaefa2362b94da95f9d165d8d88885040a2f46e4cfddb9e7648256",
+      "settingsHash": "2e8c223cb20d2ef26f9f9f9928d25fe2a6deb232b93d473221f53d1e14ecc1e5",
+      "hash": "bcdb58de2968845ffc3404219450a412973a6bbfed2df642e7f1319974b5b944",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/kolams/thirty-seven-dot-rhombus-ring.webp": {
+      "slug": "thirty-seven-dot-rhombus-ring",
+      "source": "kolams/thirty-seven-dot-rhombus-ring.svg",
+      "sourceHash": "370a8a2462aaefa2362b94da95f9d165d8d88885040a2f46e4cfddb9e7648256",
+      "settingsHash": "4521a71edc76c1e86784f5b26b58a5f8f20a0f31dd910a4b64e1286b981d2f57",
+      "hash": "e84f0b78df97f81205071d48eca80a9594bd3dbb06e467544a3130e0e91de7b0",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/kolams/thirty-seven-dot-six-spokes-print.png": {
+      "slug": "thirty-seven-dot-six-spokes",
+      "source": "kolams/thirty-seven-dot-six-spokes.svg",
+      "sourceHash": "c60ad331bb0f4e4e7f5147fb0aaac561c516d7f497038d0c5751cb67f6eb9668",
+      "settingsHash": "bf9c06a70de547b82f3b6dbfd963a38b0b507b609b43c8dfc49e7890cd312e68",
+      "hash": "6e3bbffafbcc47f73fde3f549f6ab4a92d10221b65a6c57d548ff342c2fb1f6c",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/kolams/thirty-seven-dot-six-spokes.webp": {
+      "slug": "thirty-seven-dot-six-spokes",
+      "source": "kolams/thirty-seven-dot-six-spokes.svg",
+      "sourceHash": "c60ad331bb0f4e4e7f5147fb0aaac561c516d7f497038d0c5751cb67f6eb9668",
+      "settingsHash": "202cb7f151a827802cf04a3880db224efd32ae86bab42528d02358534799478f",
+      "hash": "2fcaa26a8b18c6ad2afd43d12f68b06cc3da2a16170f63a44f1c987a2ae3030b",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/kolams/thirty-seven-dot-star-and-petals-print.png": {
+      "slug": "thirty-seven-dot-star-and-petals",
+      "source": "kolams/thirty-seven-dot-star-and-petals.svg",
+      "sourceHash": "5d2e625c17f4d3ac07bf12f570c83e0380d1c4b02413375d02ef591457a05273",
+      "settingsHash": "0f56385a2d3f8bc239fb0748b8a027feb50833c043177fe79f58a61a1395f47e",
+      "hash": "b6e825dead7432a4c59646f5f9b87ef9cbea8b4c09ec6c10be25481a265dea04",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/kolams/thirty-seven-dot-star-and-petals.webp": {
+      "slug": "thirty-seven-dot-star-and-petals",
+      "source": "kolams/thirty-seven-dot-star-and-petals.svg",
+      "sourceHash": "5d2e625c17f4d3ac07bf12f570c83e0380d1c4b02413375d02ef591457a05273",
+      "settingsHash": "74e3ea7fe9a01855449509e5528f5f8fa7645bce89dcb718bec4c28088941bb6",
+      "hash": "9fabc826332729dafdbcccb59de7477d1c033260ece8556d9ec00d4dc4c892eb",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/kolams/thirty-six-dot-twin-loops-print.png": {
+      "slug": "thirty-six-dot-twin-loops",
+      "source": "kolams/thirty-six-dot-twin-loops.svg",
+      "sourceHash": "97edbbfddea3b8f6ad9f16bdf6c667f2fec13a6bb9a4c9cf42a001f76819a63d",
+      "settingsHash": "539c7cc42fed7a20363733d7166c8a91307a37c88c17fae71e47940314a48cca",
+      "hash": "de6c4904be6fac5643c2324e9d95d30fcc2c9d5ad76362e5f37b7516b82f326d",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/kolams/thirty-six-dot-twin-loops.webp": {
+      "slug": "thirty-six-dot-twin-loops",
+      "source": "kolams/thirty-six-dot-twin-loops.svg",
+      "sourceHash": "97edbbfddea3b8f6ad9f16bdf6c667f2fec13a6bb9a4c9cf42a001f76819a63d",
+      "settingsHash": "72cf3857da55e52deeb54ddd04c1c829302a7291b5b8878f2f4f87fc0ceb4c37",
+      "hash": "bc3d652bf8cd678c61d24e5342f94b8806d414f4edb8686b77b4812565a3f001",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/kolams/three-loop-diamond-print.png": {
+      "slug": "three-loop-diamond",
+      "source": "kolams/three-loop-diamond.svg",
+      "sourceHash": "5be9bd869ff1137e1fe6f91c4f2639d3fac1f2672fd9bf9614784ddc07411622",
+      "settingsHash": "397f14905182cbe27c91b35fc007622f643fc3fb134dec958b98bda986bf1e67",
+      "hash": "b04a9f3f85b7961291ded5586866a1b9fb2b35dc8ebb96295ad126c1a6abc81f",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/kolams/three-loop-diamond.webp": {
+      "slug": "three-loop-diamond",
+      "source": "kolams/three-loop-diamond.svg",
+      "sourceHash": "5be9bd869ff1137e1fe6f91c4f2639d3fac1f2672fd9bf9614784ddc07411622",
+      "settingsHash": "91e3cb2a1b45a173b951ec1da27f959be8bd4a3f86ccc36b5946b1cd41bc65cf",
+      "hash": "529601169035cb0a5acb1216d7720d472a078b1b7308592c816718ac86e3c136",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/kolams/twenty-five-dot-cross-and-petals-print.png": {
+      "slug": "twenty-five-dot-cross-and-petals",
+      "source": "kolams/twenty-five-dot-cross-and-petals.svg",
+      "sourceHash": "e2b107178423c4de4303be8dec83270a5f2ce284b5550937ea38c31814aac836",
+      "settingsHash": "d905971cf9c40011b27cb974056c50b24f26ae9c854c6038dafe8ad0353e48b3",
+      "hash": "09207ea37aad381ea7e5eb29d087e1ec8ea4bc21ec6515cf4f3ae785e1dc72ab",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/kolams/twenty-five-dot-cross-and-petals.webp": {
+      "slug": "twenty-five-dot-cross-and-petals",
+      "source": "kolams/twenty-five-dot-cross-and-petals.svg",
+      "sourceHash": "e2b107178423c4de4303be8dec83270a5f2ce284b5550937ea38c31814aac836",
+      "settingsHash": "bb73c89509408ddb1579ad2fa378b2adab3a67835b0c6848744f8477b24d246c",
+      "hash": "a9167ba2cdd01c845ee255b275fd9759622eca4d42f582c4116e5bfb59a1f37d",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/kolams/twenty-five-dot-diamond-cross-print.png": {
+      "slug": "twenty-five-dot-diamond-cross",
+      "source": "kolams/twenty-five-dot-diamond-cross.svg",
+      "sourceHash": "269872d8f795ff023b489ad81bad28e39653393bdb57ae4019efc229d28bb141",
+      "settingsHash": "7ac9bb8f4ed31f77765b3f1e5ca84eaecbf281004ec4742cb4a15c28156dd0ce",
+      "hash": "dfe6854cebac5895f5a9e9f89f7423604cf215d748422117e113fafb7930216c",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/kolams/twenty-five-dot-diamond-cross.webp": {
+      "slug": "twenty-five-dot-diamond-cross",
+      "source": "kolams/twenty-five-dot-diamond-cross.svg",
+      "sourceHash": "269872d8f795ff023b489ad81bad28e39653393bdb57ae4019efc229d28bb141",
+      "settingsHash": "6df37f5b0406269769d735fcb3315f63028341449ca20a908c4d3759d14075e6",
+      "hash": "41a95636ef2d8aafb611e5d1207355448a74cd313b35c390303dc09eac710bd4",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/kolams/twenty-five-dot-framed-diamond-print.png": {
+      "slug": "twenty-five-dot-framed-diamond",
+      "source": "kolams/twenty-five-dot-framed-diamond.svg",
+      "sourceHash": "cae50296c36e071b566a1e1b3d7ac93f735f5b6e295597f905faf8d0e4f6a0f9",
+      "settingsHash": "6f2707922b1d4d9987006c141ca4f930882061a59039f229947047e127d842d3",
+      "hash": "af00e814675e6b4effd25d72de708f49640823760e0b04111368eab9bf4f1bf9",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/kolams/twenty-five-dot-framed-diamond.webp": {
+      "slug": "twenty-five-dot-framed-diamond",
+      "source": "kolams/twenty-five-dot-framed-diamond.svg",
+      "sourceHash": "cae50296c36e071b566a1e1b3d7ac93f735f5b6e295597f905faf8d0e4f6a0f9",
+      "settingsHash": "89faa67264925ceec74cf857f3ace862c3796d8d78adc84cf06db75edec5198d",
+      "hash": "9eea37e02df708292d87ca5794c12fb36dfd1fdc08f38a7d20ebe8d9f42ab3ef",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/kolams/twenty-five-dot-single-line-print.png": {
+      "slug": "twenty-five-dot-single-line",
+      "source": "kolams/twenty-five-dot-single-line.svg",
+      "sourceHash": "48c4ed2711b70a36c851396d392b64087ddfe42e373a4d9aa58942ee9f21e1e3",
+      "settingsHash": "6d325cb383486704d20253781648cabdb4cf80bddc1ac3a683ae053edde7aad3",
+      "hash": "e6a681c7e7e46aa8570da39d622486360fc1c33ee86b783039f22af3a02a805a",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/kolams/twenty-five-dot-single-line.webp": {
+      "slug": "twenty-five-dot-single-line",
+      "source": "kolams/twenty-five-dot-single-line.svg",
+      "sourceHash": "48c4ed2711b70a36c851396d392b64087ddfe42e373a4d9aa58942ee9f21e1e3",
+      "settingsHash": "bb24af760b7f031e95cbda91102900095a8bd99e1bdf04ba0ce8007c5b071670",
+      "hash": "f00372a63ec10557a0574f2ac86f08f7e10496435a0fc8bd062eb9e505149e9d",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/kolams/woven-twenty-print.png": {
+      "slug": "woven-twenty",
+      "source": "kolams/woven-twenty.svg",
+      "sourceHash": "6bd0f23d30c5732683f6804e95ca9a627fcdd6b1fbab0179e6a434b96b2daade",
+      "settingsHash": "2048a27f5c0f7442199ee6d7658e6a36cd41a68ef9d126287c8b6e2a9bd439f8",
+      "hash": "924ada3386e920bec31998ec715df33923b42d3074eb695d4ff3fab5eb4576c5",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/kolams/woven-twenty.webp": {
+      "slug": "woven-twenty",
+      "source": "kolams/woven-twenty.svg",
+      "sourceHash": "6bd0f23d30c5732683f6804e95ca9a627fcdd6b1fbab0179e6a434b96b2daade",
+      "settingsHash": "b538b457cdd35756a6628cb69ffa07c66d07f187908406791abf77f9db9fb19f",
+      "hash": "40d7441dc1e32cdbd79b258d89e27e906908d1db7d8c59b1a89bcb974e0b1887",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/rangolis/dancing-peacock-print.png": {
+      "slug": "dancing-peacock",
+      "source": "rangolis/dancing-peacock.svg",
+      "sourceHash": "c3e067cd440cf73ac8eae1963fcb4aa6f7dfc2dde674de2ebfafd266b65bdb44",
+      "settingsHash": "14ae54e5303976c93445d70651ca8b8e9f804e73ae10be29c8e555503272d7b1",
+      "hash": "bddbf145e49d43af2ba22f46f8e8fc0b2eab16ef9857e63ffaa33bd26148746a",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/rangolis/dancing-peacock.webp": {
+      "slug": "dancing-peacock",
+      "source": "rangolis/dancing-peacock.svg",
+      "sourceHash": "c3e067cd440cf73ac8eae1963fcb4aa6f7dfc2dde674de2ebfafd266b65bdb44",
+      "settingsHash": "f5a84f46be0a7c2c521dbf82bb7784b1ed5a06c0dadd0fce8c1cd37876e19637",
+      "hash": "d21adb42b4925b40ef674434f474b487f5efe880228d8ca949b5f57e18a501ce",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/rangolis/diwali-lamp-circle-print.png": {
+      "slug": "diwali-lamp-circle",
+      "source": "rangolis/diwali-lamp-circle.svg",
+      "sourceHash": "f98ab1e3920af7eca50f51a14f1df8c204dcb96f3df52117dee9dc0bd2f99ad1",
+      "settingsHash": "1baac5e2e269b3fedca647c365e6017b651ab1084e40818b01eea5d27181f532",
+      "hash": "5b827f85fa928eca44d14d1d1dd1bea8ea3ab304b269a21fd2710a17bfc9c82e",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/rangolis/diwali-lamp-circle.webp": {
+      "slug": "diwali-lamp-circle",
+      "source": "rangolis/diwali-lamp-circle.svg",
+      "sourceHash": "f98ab1e3920af7eca50f51a14f1df8c204dcb96f3df52117dee9dc0bd2f99ad1",
+      "settingsHash": "d310e2ab6b6d78e0d9c1aa63047c98840f27483baf63ac5c88679cc5afa08fb5",
+      "hash": "b847df70966cd52888afcc7279c2aeaf0fbeeaf0d198e5cd8f6f4bf5350cb52a",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/rangolis/eight-petal-sunflower-print.png": {
+      "slug": "eight-petal-sunflower",
+      "source": "rangolis/eight-petal-sunflower.svg",
+      "sourceHash": "98fa0e3350ef380f5160246f6521cdb96304613978f5ae587eaf1bf244ccd721",
+      "settingsHash": "bf85e95babaa572e4671ebe66c7ddf8473362629a9054ee0bcc8d60560dd27cb",
+      "hash": "48ab541c78dbf8d51acbf4f8a98cf16d39d3d3ae65f588c77a202975ecd36c5e",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/rangolis/eight-petal-sunflower.webp": {
+      "slug": "eight-petal-sunflower",
+      "source": "rangolis/eight-petal-sunflower.svg",
+      "sourceHash": "98fa0e3350ef380f5160246f6521cdb96304613978f5ae587eaf1bf244ccd721",
+      "settingsHash": "a6feba9989995da73bccd76b8d22d674ca76b8b3a0656b01d48427925dd922d5",
+      "hash": "2477f50e28839c9139b49b782ae9749c44e4307d6def152b688363da553f7b7d",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/rangolis/flower-and-vine-wreath-print.png": {
+      "slug": "flower-and-vine-wreath",
+      "source": "rangolis/flower-and-vine-wreath.svg",
+      "sourceHash": "3378e33b8daf774c28c0262a9e4a6f85c71ff167dbee7e294137c791c4c84d14",
+      "settingsHash": "8ce3a63a49a197432eefd46f65ffafa3318c4164057d4958965ee69fab5e080f",
+      "hash": "7c4dff509c4e4dd7ceff0dc2bee1cf6be67a767d49a7279311dd909a0f6b7c23",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/rangolis/flower-and-vine-wreath.webp": {
+      "slug": "flower-and-vine-wreath",
+      "source": "rangolis/flower-and-vine-wreath.svg",
+      "sourceHash": "3378e33b8daf774c28c0262a9e4a6f85c71ff167dbee7e294137c791c4c84d14",
+      "settingsHash": "c84921f7702a884c8ef734c8ddc99eeecc464c44c954514ea423172f0d819d8d",
+      "hash": "e62ce931cc9486939ddfe76eb924e3d24989cbc9ea348a8f26f126a06d6ecf28",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/rangolis/four-lamp-lotus-print.png": {
+      "slug": "four-lamp-lotus",
+      "source": "rangolis/four-lamp-lotus.svg",
+      "sourceHash": "231e50122d3b8ccd804bc485e6934788a7dceb15ada9c78e2910e57651f3d253",
+      "settingsHash": "c7e953ee6434764352adb5f155118593ce679451189aeb34cfeb68d31d04c9c6",
+      "hash": "e86184529b670aaae85f1f3700313996a89b576df42d3355ad5af70f151a30b3",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/rangolis/four-lamp-lotus.webp": {
+      "slug": "four-lamp-lotus",
+      "source": "rangolis/four-lamp-lotus.svg",
+      "sourceHash": "231e50122d3b8ccd804bc485e6934788a7dceb15ada9c78e2910e57651f3d253",
+      "settingsHash": "34edc05bb4bc2c61a8cf0eb712eec67548cd05086d59072d18cafe60e9afe76e",
+      "hash": "ba9f0368e48165de71201f3baff0b12e8248cc0076e80a66abd6fa9d1e3082f8",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/rangolis/hexagon-star-rangoli-print.png": {
+      "slug": "hexagon-star-rangoli",
+      "source": "rangolis/hexagon-star-rangoli.svg",
+      "sourceHash": "fb90522788ca9851f992c6d802dc329eeca646db49baf4833a56caebf0f238fb",
+      "settingsHash": "cddb2c9f530e056fd893509ed545979bd718f212488bca552fa25a564d58f2ad",
+      "hash": "834055da0b4737a42e246a645f14d4884fc6b5a944288b8063f22d7645a67554",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/rangolis/hexagon-star-rangoli.webp": {
+      "slug": "hexagon-star-rangoli",
+      "source": "rangolis/hexagon-star-rangoli.svg",
+      "sourceHash": "fb90522788ca9851f992c6d802dc329eeca646db49baf4833a56caebf0f238fb",
+      "settingsHash": "ea7751172e2bc9e9b982555653411fae76bb1f71fcf2f4576c00f8f55e477514",
+      "hash": "2ee52d7612e217e37e2a0ae4bc02eb698adf2cd680410d16de5a3fe8c67b25f5",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/rangolis/indigo-lattice-star-print.png": {
+      "slug": "indigo-lattice-star",
+      "source": "rangolis/indigo-lattice-star.svg",
+      "sourceHash": "bc8145d005edc0592b892c4270b9ca2f493671c36b053ee672711c04f895604a",
+      "settingsHash": "943424dc765f4a5ba247a1a04c331c6109cc0483862b04cc342ee119866207f0",
+      "hash": "42f48bf31c1c30751a1aad4c49c355945a897554225011e91356ab41da1ac2fc",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/rangolis/indigo-lattice-star-terracotta.webp": {
+      "slug": "indigo-lattice-star",
+      "source": "rangolis/indigo-lattice-star-terracotta.svg",
+      "sourceHash": "d1b9e89691431764deea8f5f790339c94c69ef587e2cc87c05c5283c2e1d7206",
+      "settingsHash": "5e83267ff2817b68c975ed06ffdb3d9a393056a7a269937feffc90fa232488de",
+      "hash": "846f08b9f9677f4963e548c2cd64b8163e8777051d44c611a7b72e4e5460d2c8",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/rangolis/indigo-lattice-star.webp": {
+      "slug": "indigo-lattice-star",
+      "source": "rangolis/indigo-lattice-star.svg",
+      "sourceHash": "bc8145d005edc0592b892c4270b9ca2f493671c36b053ee672711c04f895604a",
+      "settingsHash": "822e43a3b2f584eade3558f59d0bf0f226cddefe489a2f6a1595755c45d2c364",
+      "hash": "2a0266660601ec70674f1aa78b4760b16a111f36e0c07cbcd644e0e9a88572f6",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/rangolis/kumkum-and-turmeric-star-print.png": {
+      "slug": "kumkum-and-turmeric-star",
+      "source": "rangolis/kumkum-and-turmeric-star.svg",
+      "sourceHash": "6c7c48a3e6e0ae4fe3226adbeffe69e17cad67d6f216c8e176e06a178aae2575",
+      "settingsHash": "d3604032a2717813c86d35e62c0fba914f313010bde3e037d92f4a3c88aa8c37",
+      "hash": "4dba6be0408ec83ad1ba2c60a3d74fba19c2882d063cf1c54a396bb23d649080",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/rangolis/kumkum-and-turmeric-star.webp": {
+      "slug": "kumkum-and-turmeric-star",
+      "source": "rangolis/kumkum-and-turmeric-star.svg",
+      "sourceHash": "6c7c48a3e6e0ae4fe3226adbeffe69e17cad67d6f216c8e176e06a178aae2575",
+      "settingsHash": "fd9e895ba560d8f84769b419ae84beea75516a96af09b7ff50da6860b5de66f9",
+      "hash": "3431cb0cc57422d8c556bd8b88718b395e681e55d2037be7b2f9aa29feb632d7",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/rangolis/lotus-border-print.png": {
+      "slug": "lotus-border",
+      "source": "rangolis/lotus-border.svg",
+      "sourceHash": "903e032dac11a33bf4c52dfc260c95255176f449dd3ea1451f688da7d3f2bba5",
+      "settingsHash": "9cc19a83f3779f069ded797e5a0d70e1b1982348954e2e04cd9227648d957272",
+      "hash": "e6b343b63fadc2ee745bbe81190570eff8dc8daaa4cd580985a8975d065eeab8",
+      "width": 2400,
+      "height": 1000,
+      "watermarked": true
+    },
+    "/images/rangolis/lotus-border.webp": {
+      "slug": "lotus-border",
+      "source": "rangolis/lotus-border.svg",
+      "sourceHash": "903e032dac11a33bf4c52dfc260c95255176f449dd3ea1451f688da7d3f2bba5",
+      "settingsHash": "d794707caeab52e46bb795dd91a93006ecd23c1b74a01bcefa488dcb953a6891",
+      "hash": "31d7eba09c48db8d4da5e07ac5385b453392c3a7f8290a2e77bcedb9a3b7a257",
+      "width": 1600,
+      "height": 667,
+      "watermarked": true
+    },
+    "/images/rangolis/lotus-pond-mandala-print.png": {
+      "slug": "lotus-pond-mandala",
+      "source": "rangolis/lotus-pond-mandala.svg",
+      "sourceHash": "7d625efa57a6f8e0b7d718fe685fef6f12967094f2ade3124abd0e4b94681226",
+      "settingsHash": "dd73ecb977479ba7e07a2a13cdb9f2fa335f70f19ab8c47989ea7088c3855833",
+      "hash": "0a2e533eea3ffa5e5fd41c1d73632fccb231bc9c0afeec9bc0b32656216f7ac7",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/rangolis/lotus-pond-mandala-sunrise.webp": {
+      "slug": "lotus-pond-mandala",
+      "source": "rangolis/lotus-pond-mandala-sunrise.svg",
+      "sourceHash": "f6bd675ddfda0624d5581050e315d9c301979ce1c99dc20995a72bf5234d13d5",
+      "settingsHash": "b4d823e5e55195298e4784d0f9e2f16f090cc73e3438cde887b35fc0f232aca6",
+      "hash": "5c46974030478f72b44614d1e603e505024a2fa3b0df536479c2a3637a44b16e",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/rangolis/lotus-pond-mandala.webp": {
+      "slug": "lotus-pond-mandala",
+      "source": "rangolis/lotus-pond-mandala.svg",
+      "sourceHash": "7d625efa57a6f8e0b7d718fe685fef6f12967094f2ade3124abd0e4b94681226",
+      "settingsHash": "3c7342ca3b9ba2c2564b1c339cb185e2ca83c7833620bd6784ca1c02b30ccf91",
+      "hash": "56eadb5d2eb1b006d285fffc8c98d076a5b442bf7de1d2abff07c7ad704015dc",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/rangolis/magenta-wheel-of-petals-leaf-green.webp": {
+      "slug": "magenta-wheel-of-petals",
+      "source": "rangolis/magenta-wheel-of-petals-leaf-green.svg",
+      "sourceHash": "80cf06950f8903ceee6ff2f304cde648a6108566d1bb57c255c808d39b93378d",
+      "settingsHash": "b6f67019a28ecdd195b605cf5950a2559afe8932981b34bf7576c8c790704e71",
+      "hash": "39852a3c29e746ffedc5f125f2e2ca6688121f9e9105a1119361b72908dde642",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/rangolis/magenta-wheel-of-petals-print.png": {
+      "slug": "magenta-wheel-of-petals",
+      "source": "rangolis/magenta-wheel-of-petals.svg",
+      "sourceHash": "96548e238a07ec412fc0155597cac1bc2b2d0b2af58b98f7b043bedf2259ff75",
+      "settingsHash": "c26db95590b4e81e4543707466860b4a3bf660ad04a7611ceb89dd3eb0546781",
+      "hash": "ad9c5884bf66e7f306f0fcfafed8208ba7f5e2ec523370b14c81468fc3718d03",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/rangolis/magenta-wheel-of-petals.webp": {
+      "slug": "magenta-wheel-of-petals",
+      "source": "rangolis/magenta-wheel-of-petals.svg",
+      "sourceHash": "96548e238a07ec412fc0155597cac1bc2b2d0b2af58b98f7b043bedf2259ff75",
+      "settingsHash": "d0d56fb92f465d23a28eea61dbd0fa77c8ac4a6211eaa5384f4b5d5cc37e33b8",
+      "hash": "9ff971274eca6bca8554c952e45828d14d81f5d4ec10df19bff8f77c38fb4edd",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/rangolis/marigold-and-leaf-border-print.png": {
+      "slug": "marigold-and-leaf-border",
+      "source": "rangolis/marigold-and-leaf-border.svg",
+      "sourceHash": "804e5cbadce00da90852b7033be400db164c2828d7c1e2f0860677713aa52cb9",
+      "settingsHash": "e9d67d76435e382f26f98cc9da34bf31a02c45038065ac96dfc14d3d3cc2914a",
+      "hash": "abcbf487c583811c6fcb113897d9b430ba47fde001a41729e3f6615b66fcc190",
+      "width": 2400,
+      "height": 1000,
+      "watermarked": true
+    },
+    "/images/rangolis/marigold-and-leaf-border.webp": {
+      "slug": "marigold-and-leaf-border",
+      "source": "rangolis/marigold-and-leaf-border.svg",
+      "sourceHash": "804e5cbadce00da90852b7033be400db164c2828d7c1e2f0860677713aa52cb9",
+      "settingsHash": "1afc1c5f7af4de46da3090fb5ea9fbdf71091a16d7d9711775a213fbd149a360",
+      "hash": "9bdc55b7147d198763015434dd9c72685b084fac0e0970d14a2dd26625589bf4",
+      "width": 1600,
+      "height": 667,
+      "watermarked": true
+    },
+    "/images/rangolis/marigold-lotus-mandala-indigo-night.webp": {
+      "slug": "marigold-lotus-mandala",
+      "source": "rangolis/marigold-lotus-mandala-indigo-night.svg",
+      "sourceHash": "41eff16a400eb323ab8cca800af59a90d2843e594a79080b165989d0e0a3c5e9",
+      "settingsHash": "9d5e6bc73b02436ae671a15aead4ebd8c98d7430f086c3474cfb4a3671997fd2",
+      "hash": "4096f3bb8eb712b7fd2f42965efbe07ec8aa918ac524472688eae944869423b1",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/rangolis/marigold-lotus-mandala-print.png": {
+      "slug": "marigold-lotus-mandala",
+      "source": "rangolis/marigold-lotus-mandala.svg",
+      "sourceHash": "d69c5296b5b90d14467d7aee0105c41b5e26028e7235cac722f2c9eab09d5020",
+      "settingsHash": "292b0c055ad8c6c692ce8223422feb2c62a556f0bdae23338722ded11e6076e1",
+      "hash": "b03d4da5205e5dcc9532f2ac3374a4d98fcd80d499e58c70d83cd8d6a6676f78",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/rangolis/marigold-lotus-mandala.webp": {
+      "slug": "marigold-lotus-mandala",
+      "source": "rangolis/marigold-lotus-mandala.svg",
+      "sourceHash": "d69c5296b5b90d14467d7aee0105c41b5e26028e7235cac722f2c9eab09d5020",
+      "settingsHash": "e3f9051e6924541e779f71d66310f5df206f535bb3b2c1fcbeb9ad3ecfe8630a",
+      "hash": "a3bca96eba08f2df27546f5fb389a22fca03d382c0d7fe88a1d83e04bdd53a57",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/rangolis/marigold-ring-of-lamps-print.png": {
+      "slug": "marigold-ring-of-lamps",
+      "source": "rangolis/marigold-ring-of-lamps.svg",
+      "sourceHash": "4fb1d2226437886b5d4542cef7b2bbb97ae0ea8c7dbd90d9c58043373c02063f",
+      "settingsHash": "f7f0b06e9fe7cf642e4f34eef34009e2fe32ccdce2b7bb026ae11afe020c88a2",
+      "hash": "76ad060536aaec78cbdde2cba25e24d05466cb6e8a79de4f64cf3844503d4ded",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/rangolis/marigold-ring-of-lamps.webp": {
+      "slug": "marigold-ring-of-lamps",
+      "source": "rangolis/marigold-ring-of-lamps.svg",
+      "sourceHash": "4fb1d2226437886b5d4542cef7b2bbb97ae0ea8c7dbd90d9c58043373c02063f",
+      "settingsHash": "9d3f17bcf0f6c1276dcad0f052b7757d6d5180994a824aab41112fdac00f1c4e",
+      "hash": "98988ea1235b7173406e4aac3b8e4dbbeea967b62e7d0bc2f8f526586415baa1",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/rangolis/nested-squares-rangoli-print.png": {
+      "slug": "nested-squares-rangoli",
+      "source": "rangolis/nested-squares-rangoli.svg",
+      "sourceHash": "8de07d8e59b25281f61c376838d2c349579207e911a42ebb9b46f7d2c0032a56",
+      "settingsHash": "fb51bcfdd5b1d641f8f1e9645130a2b30ec43c8b0da75d55482fff431e13ec09",
+      "hash": "a749a24758e2c8eae8a151495111b08c481ac72306efb47273452fe42d48ad5c",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/rangolis/nested-squares-rangoli.webp": {
+      "slug": "nested-squares-rangoli",
+      "source": "rangolis/nested-squares-rangoli.svg",
+      "sourceHash": "8de07d8e59b25281f61c376838d2c349579207e911a42ebb9b46f7d2c0032a56",
+      "settingsHash": "827692eb7c4e0af468f97dc709aaaef725aabbf79d0fb37ef9d4c12efa462070",
+      "hash": "8aba15dab9e9f4bff96edfc829697178a96dba038c8279722d3589d5bba92671",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/rangolis/nine-fold-mandala-print.png": {
+      "slug": "nine-fold-mandala",
+      "source": "rangolis/nine-fold-mandala.svg",
+      "sourceHash": "4cf6368e5d1ad1f6e6c7596f581899db421439ad1265add2933d2719d218b45a",
+      "settingsHash": "dce5f3049924c85e12f6be65c21a36c59e6c9000ed7db957cc03c5cdd54663f5",
+      "hash": "c28f7fb98d63ad7779129c221636d1e1d1e5fe2b75ac2da4d4b31ff58fbda333",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/rangolis/nine-fold-mandala.webp": {
+      "slug": "nine-fold-mandala",
+      "source": "rangolis/nine-fold-mandala.svg",
+      "sourceHash": "4cf6368e5d1ad1f6e6c7596f581899db421439ad1265add2933d2719d218b45a",
+      "settingsHash": "dcce4bcd60e0fe8f3a7f0533150317b068b3dfae1ac40964bea93bd92a27ad84",
+      "hash": "ea2ebb559e41303f72b20622acd0beb88302f8174f7285e01ab5ed1597d4c8c4",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/rangolis/pair-of-parrots-with-a-lotus-print.png": {
+      "slug": "pair-of-parrots-with-a-lotus",
+      "source": "rangolis/pair-of-parrots-with-a-lotus.svg",
+      "sourceHash": "4c758a1610ece2449d1c1e3dfc59340db31f988c249df11a0b7d56e22b035845",
+      "settingsHash": "c45cdb0010a913cc045c2297d19739507bb8358a932f4f843b5ba3a025a0b1ac",
+      "hash": "65bbc5d8cfcc7f3059733d3c964faffbb7ca7a806ec140e421aab819038c1b19",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/rangolis/pair-of-parrots-with-a-lotus.webp": {
+      "slug": "pair-of-parrots-with-a-lotus",
+      "source": "rangolis/pair-of-parrots-with-a-lotus.svg",
+      "sourceHash": "4c758a1610ece2449d1c1e3dfc59340db31f988c249df11a0b7d56e22b035845",
+      "settingsHash": "78904483fb1e9829481a9051992f859a6638daf48609a615f508c8a761a6b0e5",
+      "hash": "ca0f93d2e26950552c8891b8f5a3c7495920be08b7a751ab1cd4603904363385",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/rangolis/pair-of-peacocks-print.png": {
+      "slug": "pair-of-peacocks",
+      "source": "rangolis/pair-of-peacocks.svg",
+      "sourceHash": "7903cf274ff0443700987298f2a039c27cf6d575ffff55ffec81ab37c1c569ef",
+      "settingsHash": "4237425c83b787b1fed2335087cfb0f2e53360b78a182d3ee31dc91455482465",
+      "hash": "1fd99858a1617728ab51b810c1d05694c3fe68c8773338acc043e5fc0218a1e4",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/rangolis/pair-of-peacocks.webp": {
+      "slug": "pair-of-peacocks",
+      "source": "rangolis/pair-of-peacocks.svg",
+      "sourceHash": "7903cf274ff0443700987298f2a039c27cf6d575ffff55ffec81ab37c1c569ef",
+      "settingsHash": "bdda1e2d860f049da702edc905f3dec3f596e9c84b333c4c5d80b1e28ad8cd9c",
+      "hash": "871f419d4206d3b05caecb2a45f0c1259a0d11c3f0530ce2a3551d2cfebf59c5",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/rangolis/pair-of-swans-print.png": {
+      "slug": "pair-of-swans",
+      "source": "rangolis/pair-of-swans.svg",
+      "sourceHash": "062d610a576b2ec764904d6d9d338ca126078ed989220b66e505ce1d32b248a9",
+      "settingsHash": "15ada051270b30b416ab3ca2d3d89b990880b6e52a3aca463433d5bb9bf26fc6",
+      "hash": "ca8bc4dfdc179ff9f7e1b02494779afbba433012f5001cc39435ec730ee78b42",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/rangolis/pair-of-swans.webp": {
+      "slug": "pair-of-swans",
+      "source": "rangolis/pair-of-swans.svg",
+      "sourceHash": "062d610a576b2ec764904d6d9d338ca126078ed989220b66e505ce1d32b248a9",
+      "settingsHash": "0007d75ad786ff0ca27af61f6ce83cefd4175c2216737d4756c37b86a2ab534c",
+      "hash": "f8f986bfe0f660aeb72958bc84049c4519ef51f09b123f23f8ee838a233e136a",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/rangolis/paisley-star-print.png": {
+      "slug": "paisley-star",
+      "source": "rangolis/paisley-star.svg",
+      "sourceHash": "cc2294843af17023eb2e2f091e47908b9326b13962ae23b5241834fb057a761e",
+      "settingsHash": "a956f160c9bfba7b1dd4a7de5aea78599caf721d0a0aa757bd23f61735561d4a",
+      "hash": "b1bf4acbcc833a3f58d60a4cc1b58b0947c0f08381ac455d98f1b35059a72f04",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/rangolis/paisley-star.webp": {
+      "slug": "paisley-star",
+      "source": "rangolis/paisley-star.svg",
+      "sourceHash": "cc2294843af17023eb2e2f091e47908b9326b13962ae23b5241834fb057a761e",
+      "settingsHash": "254d3e4b86846107499a430bcc7f6d3da0240244c534135c794fd1ca5c37ca1e",
+      "hash": "9c80cff7ca7ae931ad74a2ae5e713e1a8ab3f8d2870f96d801c96d4ef2b98d87",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/rangolis/parrot-green-wheel-print.png": {
+      "slug": "parrot-green-wheel",
+      "source": "rangolis/parrot-green-wheel.svg",
+      "sourceHash": "70a8f03fd4ee9b78178e82bf382285a418b16fa03b8f4e29c5ece4180c281607",
+      "settingsHash": "f637e57eff8b322eeeb04b133b921242bf5dd866917e4715edbef846fd4506e7",
+      "hash": "229e94afe51207ff5b9938c18c219dbcacfebd0dddaa4c1a32fe6b0a9b1787c7",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/rangolis/parrot-green-wheel.webp": {
+      "slug": "parrot-green-wheel",
+      "source": "rangolis/parrot-green-wheel.svg",
+      "sourceHash": "70a8f03fd4ee9b78178e82bf382285a418b16fa03b8f4e29c5ece4180c281607",
+      "settingsHash": "a043d5e213dc8ffb6b2faace9692b675506b5670017e23c6bf1266e338fc4de2",
+      "hash": "953a8dfad0760b4eeeb573dec13434cf6dfbb525bfb89d7cda43e7155616e1a5",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/rangolis/parrot-on-a-flowering-branch-print.png": {
+      "slug": "parrot-on-a-flowering-branch",
+      "source": "rangolis/parrot-on-a-flowering-branch.svg",
+      "sourceHash": "52b93acbff687931038410c775616909b7f68f797f10e9805c6f2e4518481823",
+      "settingsHash": "bcc35cfe3a8a62c077c4378d10c998e020ecac9112225346cd9ad692b79969ce",
+      "hash": "cb70952962d92b1416d187b46d404abeaa789126e8215f55849a42974d37b032",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/rangolis/parrot-on-a-flowering-branch.webp": {
+      "slug": "parrot-on-a-flowering-branch",
+      "source": "rangolis/parrot-on-a-flowering-branch.svg",
+      "sourceHash": "52b93acbff687931038410c775616909b7f68f797f10e9805c6f2e4518481823",
+      "settingsHash": "66d05beb2ad478d44cb67263b1841f1e8a4864818cd03fffd86526e8ffa50693",
+      "hash": "3721b5196a1066e74e9812e2793d8e17416923edcc3aa2dc4c3361f9f5997431",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/rangolis/peacock-blue-star-print.png": {
+      "slug": "peacock-blue-star",
+      "source": "rangolis/peacock-blue-star.svg",
+      "sourceHash": "0c35d695a3c48b185f691f6c3510ff0e1a389ed71132db5c7f0139ad7a6097d2",
+      "settingsHash": "e14782d35bea66000ab4dee5826a884d96b09e698ac3ff172ed72f3b15f7812b",
+      "hash": "27f664532a97fc9a8c8cdefb9c03c7f8fe6e06e072dec9bbff83a5f21326007b",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/rangolis/peacock-blue-star.webp": {
+      "slug": "peacock-blue-star",
+      "source": "rangolis/peacock-blue-star.svg",
+      "sourceHash": "0c35d695a3c48b185f691f6c3510ff0e1a389ed71132db5c7f0139ad7a6097d2",
+      "settingsHash": "57ece673893c9327f3ccfc9185ba043b8cc29af914c1337a03099fdb22b86f59",
+      "hash": "16ff0ea82fe7ca957395db38616768fff4aa5b2eacd10758952a8f664bc38852",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/rangolis/peacock-in-a-lotus-circle-print.png": {
+      "slug": "peacock-in-a-lotus-circle",
+      "source": "rangolis/peacock-in-a-lotus-circle.svg",
+      "sourceHash": "2c9e582310b863e152975b488c4eb534778cfd816eacbdbf0ad555b775318df9",
+      "settingsHash": "195f68baaac9216a6814128edf628bce034af55b9213b277d816272ff4163349",
+      "hash": "a2d1e97d82311544388c46cdefc8440671ca8d9f6aec8035f367c39ecb29a8f3",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/rangolis/peacock-in-a-lotus-circle.webp": {
+      "slug": "peacock-in-a-lotus-circle",
+      "source": "rangolis/peacock-in-a-lotus-circle.svg",
+      "sourceHash": "2c9e582310b863e152975b488c4eb534778cfd816eacbdbf0ad555b775318df9",
+      "settingsHash": "7d32bf8d4a4e3affa1834f41b8b7a7f2930e99a58dda3ce4b2864fae130b6424",
+      "hash": "3ac7337dd03a5ddd0cdc644ba9eff96be785d64c78e4e4a275541325cccde944",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/rangolis/peacock-with-fanned-tail-print.png": {
+      "slug": "peacock-with-fanned-tail",
+      "source": "rangolis/peacock-with-fanned-tail.svg",
+      "sourceHash": "5722cfe12495da8e45a1e0f80274e9e647b420a7015c38dc8210672b27751a84",
+      "settingsHash": "24b4a9d69f68f0d92678123df64b8bc0bff53657bd1573f7d3dbe9a7050a48f0",
+      "hash": "a004b6ea062b8f8b2e2b2c09fbfe3bfef248bb5648fc911f0f0cac50335f7f6a",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/rangolis/peacock-with-fanned-tail.webp": {
+      "slug": "peacock-with-fanned-tail",
+      "source": "rangolis/peacock-with-fanned-tail.svg",
+      "sourceHash": "5722cfe12495da8e45a1e0f80274e9e647b420a7015c38dc8210672b27751a84",
+      "settingsHash": "c14f33f3e37130eb6b9c71152c92f9708893d04b0c76bbbe23042893e18ad33b",
+      "hash": "b7c9712f26c8c8b9878af8cddd35153b783155a8baeaabf0012aef370801e822",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/rangolis/ring-of-eight-paisleys-print.png": {
+      "slug": "ring-of-eight-paisleys",
+      "source": "rangolis/ring-of-eight-paisleys.svg",
+      "sourceHash": "3adcf87f2c9cb7d8e0ffac55c0249cd1dc2af290e5114b161fd2e2c0dc15e8a4",
+      "settingsHash": "b0b97c2660ea26f8094d7f02f84c6c0d1893f8892aa96086cdd6075569c4d8f1",
+      "hash": "00294dda8e19912e89a3f18150e9f765d571ce30963c59fb95fe03e1df8bf497",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/rangolis/ring-of-eight-paisleys.webp": {
+      "slug": "ring-of-eight-paisleys",
+      "source": "rangolis/ring-of-eight-paisleys.svg",
+      "sourceHash": "3adcf87f2c9cb7d8e0ffac55c0249cd1dc2af290e5114b161fd2e2c0dc15e8a4",
+      "settingsHash": "662671c98d48e36eff02baca0e30f5c8cf0e450cf6bd699ce7e7db0feed44b07",
+      "hash": "c2c731a39e3a1af6293540a0d36d908606a4c04bbb14ce9a3809500ee4edc660",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/rangolis/rose-and-jasmine-border-print.png": {
+      "slug": "rose-and-jasmine-border",
+      "source": "rangolis/rose-and-jasmine-border.svg",
+      "sourceHash": "f7563263db6b1e56026a5b9b9759ac898dc13a215a56e71955c308b6d665c60b",
+      "settingsHash": "19f4f76b445444594393ee0c2891644f9bab221ec60c3cb9cdbcee14a5d07c56",
+      "hash": "4f07b542cbcd2ca7997b0404b7922f1cd337ab31205ba5a2da07f4c52f70961d",
+      "width": 2400,
+      "height": 1000,
+      "watermarked": true
+    },
+    "/images/rangolis/rose-and-jasmine-border.webp": {
+      "slug": "rose-and-jasmine-border",
+      "source": "rangolis/rose-and-jasmine-border.svg",
+      "sourceHash": "f7563263db6b1e56026a5b9b9759ac898dc13a215a56e71955c308b6d665c60b",
+      "settingsHash": "fce54c93ef41c8abcdf69de89bde9be55a7aea53e7b84a52036124b34417e924",
+      "hash": "75c548461722676f38b26e2e13264e0fd808f1824102e53f714c9092043410ba",
+      "width": 1600,
+      "height": 667,
+      "watermarked": true
+    },
+    "/images/rangolis/rose-and-leaf-garland-print.png": {
+      "slug": "rose-and-leaf-garland",
+      "source": "rangolis/rose-and-leaf-garland.svg",
+      "sourceHash": "2e5bcb5940c0008dee8a28175f7654be7698fd7e9744e199664a18965ebc5884",
+      "settingsHash": "205b5ccec5bd3110091fa05688619a379609b9fabcfffafefef7156e71a518c7",
+      "hash": "e296e869322ef9ca4382ee2210a205f0590d6c7d591e0e4b4923dfa01b37523e",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/rangolis/rose-and-leaf-garland.webp": {
+      "slug": "rose-and-leaf-garland",
+      "source": "rangolis/rose-and-leaf-garland.svg",
+      "sourceHash": "2e5bcb5940c0008dee8a28175f7654be7698fd7e9744e199664a18965ebc5884",
+      "settingsHash": "5126e020d0797ee9261511366993eb21b7afbdf46580c48abaca802bf6036fbe",
+      "hash": "76f77f26e7864fab36019ab17c77460e093b934e5da267e582242b8cc129dba0",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/rangolis/saffron-and-green-star-print.png": {
+      "slug": "saffron-and-green-star",
+      "source": "rangolis/saffron-and-green-star.svg",
+      "sourceHash": "d076ce2272b451900054655426f05746f68bcf160ee8740c45660fffd613790c",
+      "settingsHash": "fcf2ecd768c262897315d92c1e9c605c68a0351d7e96eb9dde8c47da8d0c83b0",
+      "hash": "30c4e080ac36c0a5ef975092ae0ad7ed4859b8bc8f940abea13c9ff826b090de",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/rangolis/saffron-and-green-star.webp": {
+      "slug": "saffron-and-green-star",
+      "source": "rangolis/saffron-and-green-star.svg",
+      "sourceHash": "d076ce2272b451900054655426f05746f68bcf160ee8740c45660fffd613790c",
+      "settingsHash": "ed44b614a44c859f563b165a3ecaa6f601fefe3ab19f275a9f601d3eaad393ba",
+      "hash": "0e67463cf68a2336e25ed69f21d17be64e0c4f7622b42f7bcce75bff9d633c8f",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/rangolis/scalloped-sun-mandala-print.png": {
+      "slug": "scalloped-sun-mandala",
+      "source": "rangolis/scalloped-sun-mandala.svg",
+      "sourceHash": "25dbae0b73cd109bb9c04b4af5f6933a55faac5c510dc2f55a2022a961f8f5a5",
+      "settingsHash": "069fa543f965dd62fc72f771a82f3a8fe10affb777d55784baa1f60b284e6dde",
+      "hash": "b4aa2f2f02a82f0aef933a6abc43493c91d858b7b22517eaf02948413f2761a0",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/rangolis/scalloped-sun-mandala.webp": {
+      "slug": "scalloped-sun-mandala",
+      "source": "rangolis/scalloped-sun-mandala.svg",
+      "sourceHash": "25dbae0b73cd109bb9c04b4af5f6933a55faac5c510dc2f55a2022a961f8f5a5",
+      "settingsHash": "76558616aa03583003a160c322b33aae1331ac02bd279b7f1bd34af41bef1241",
+      "hash": "b79c9f9131a1909ef868ea1ce8aa7277e9766b48d93b5716c5a29b6a2553d6d5",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/rangolis/simple-five-petal-flower-print.png": {
+      "slug": "simple-five-petal-flower",
+      "source": "rangolis/simple-five-petal-flower.svg",
+      "sourceHash": "3f28f95b2ec9b41f9394f1e43fac52f6a2e868bf367eefe692392250470ce91c",
+      "settingsHash": "4eb06fac920e6495db22385e21e8cc5985bf3adcfdc62c64162a16e8fc2d3d75",
+      "hash": "1df42aaf9622a559f60687386cbf1d84cc65a53eefc229f921791fa4a0b7128c",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/rangolis/simple-five-petal-flower.webp": {
+      "slug": "simple-five-petal-flower",
+      "source": "rangolis/simple-five-petal-flower.svg",
+      "sourceHash": "3f28f95b2ec9b41f9394f1e43fac52f6a2e868bf367eefe692392250470ce91c",
+      "settingsHash": "3946cba35c661d4175aa55deb8e7fe7a56c834155a6d5f094de1729c9cea41be",
+      "hash": "b17f874151ee7553a032ef598e694ba6f631c40a781368a28cced014bda4aeba",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/rangolis/six-petal-jasmine-print.png": {
+      "slug": "six-petal-jasmine",
+      "source": "rangolis/six-petal-jasmine.svg",
+      "sourceHash": "79270fe4255785992b41ffcbaff8f33efa736dd75b07f3704f268eb0e5fa3ef7",
+      "settingsHash": "17ff5b3c280cf55800211f18d57732e4a7a18bce5a135aa5f78accce8174a974",
+      "hash": "e7fff4ae11a41627d9ec8670a78c0c1afabe3045b32611312bdf3087eaa4fd3e",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/rangolis/six-petal-jasmine.webp": {
+      "slug": "six-petal-jasmine",
+      "source": "rangolis/six-petal-jasmine.svg",
+      "sourceHash": "79270fe4255785992b41ffcbaff8f33efa736dd75b07f3704f268eb0e5fa3ef7",
+      "settingsHash": "d2b0d8c8f624a47070427427b49f3800c9238d756608d6df88441e8eb7e283a7",
+      "hash": "4533e71ac34ec0afbfdb692d8436a7ec10a0e6a398c2abfd89c8f8d4a14d465c",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/rangolis/sixteen-petal-dahlia-print.png": {
+      "slug": "sixteen-petal-dahlia",
+      "source": "rangolis/sixteen-petal-dahlia.svg",
+      "sourceHash": "c684482d1ddf3c0782e719b53b6ac1a057500c3888cc5df20f55545a4f81a41f",
+      "settingsHash": "0b7a74e4284b76d0520a8f51c6d12435fad1e889d244ced26a2410fbce7a4100",
+      "hash": "01c220ec5aa30649abf0eb1f7182190055cc105ac9f84b97c6bdbe1402f782ca",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/rangolis/sixteen-petal-dahlia.webp": {
+      "slug": "sixteen-petal-dahlia",
+      "source": "rangolis/sixteen-petal-dahlia.svg",
+      "sourceHash": "c684482d1ddf3c0782e719b53b6ac1a057500c3888cc5df20f55545a4f81a41f",
+      "settingsHash": "e408564be3d7985e414522a6661003d2c3fe8eb34bbe8d6ac0c43ba00432025c",
+      "hash": "2f5fb5360a63a41dc697cbf11de5198c0804f65b12e0ec9c735a05f38150cadd",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/rangolis/swan-in-a-lotus-pond-print.png": {
+      "slug": "swan-in-a-lotus-pond",
+      "source": "rangolis/swan-in-a-lotus-pond.svg",
+      "sourceHash": "ff56708e4ee34b62466a804d01e3b34110d8653891b3d9de631e3704f5b245e8",
+      "settingsHash": "118877a6b28cb3c034d46d66df02dc8de36c7ed07805e3aa9205e35449b6aed7",
+      "hash": "4715cc8fc013e7ce8a89fbd0e86f167d7068e9f58c6656c3e744f3487120750f",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/rangolis/swan-in-a-lotus-pond.webp": {
+      "slug": "swan-in-a-lotus-pond",
+      "source": "rangolis/swan-in-a-lotus-pond.svg",
+      "sourceHash": "ff56708e4ee34b62466a804d01e3b34110d8653891b3d9de631e3704f5b245e8",
+      "settingsHash": "68977b5bcda4efe3a7294a5db58972652e8b48fb94c9a48b46dc4b35429a40ee",
+      "hash": "7787d117cbd565a5a30a4a90c65374688103625c34cccf70ff033dfd6901d85c",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/rangolis/twelve-point-geometric-wheel-print.png": {
+      "slug": "twelve-point-geometric-wheel",
+      "source": "rangolis/twelve-point-geometric-wheel.svg",
+      "sourceHash": "5104a9ddb7e09aa02800178b05bdbb3b1d50c688f3d59a2a87a5fb0bff079305",
+      "settingsHash": "02ba1f2d7f38ffe97c5c6bbe27b74d110b3bf8bcab9a70f7dba27b0b3ab26a46",
+      "hash": "6f355cf1163b1b930633899abcad8dc62e2121dc83881d692efeb89662918357",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/rangolis/twelve-point-geometric-wheel.webp": {
+      "slug": "twelve-point-geometric-wheel",
+      "source": "rangolis/twelve-point-geometric-wheel.svg",
+      "sourceHash": "5104a9ddb7e09aa02800178b05bdbb3b1d50c688f3d59a2a87a5fb0bff079305",
+      "settingsHash": "4a4b3786a774da1e48a3d60b0c5e60a61cc120697a6114690824209511f70a18",
+      "hash": "a80c63a45546423873f37f0c80ef35ac8ab3a213535c2740a91fd99f5f76449e",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/rangolis/vine-wreath-with-lotus-print.png": {
+      "slug": "vine-wreath-with-lotus",
+      "source": "rangolis/vine-wreath-with-lotus.svg",
+      "sourceHash": "ae6f544795eaf2e972d4f4bdb79599c630cdf591221eddec856b2556ad783303",
+      "settingsHash": "f0026a6f27249b746b93881eb258c578bff1d311ef8f07f4f284910f2db37455",
+      "hash": "db555c393e62385e96e555f5c7fcbe25ef92ce8d7a47913b87cd00b07dfe52cf",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/rangolis/vine-wreath-with-lotus.webp": {
+      "slug": "vine-wreath-with-lotus",
+      "source": "rangolis/vine-wreath-with-lotus.svg",
+      "sourceHash": "ae6f544795eaf2e972d4f4bdb79599c630cdf591221eddec856b2556ad783303",
+      "settingsHash": "8199f476cac0f9a569c34d21abacef7ecec8a7fcd1eaf94522d2bf244b8be4f3",
+      "hash": "c616a7315727fc4738cc1c477ff56b14620000ab1fe5830337b68256d8406e41",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/rangolis/violet-chrysanthemum-print.png": {
+      "slug": "violet-chrysanthemum",
+      "source": "rangolis/violet-chrysanthemum.svg",
+      "sourceHash": "afc520b2de0294e5d4b775082ea2f9e6e935e8166cebc285fa7d635e176e28c5",
+      "settingsHash": "221aaeb19a205c21e403bf97e0f1d009a58b9b29678e6ece0107af1481f25106",
+      "hash": "1b8bc1d8944b5ecf208825b5b45987ea52dffcfbe381081fbe2085f2f6f03e38",
+      "width": 2400,
+      "height": 2400,
+      "watermarked": true
+    },
+    "/images/rangolis/violet-chrysanthemum.webp": {
+      "slug": "violet-chrysanthemum",
+      "source": "rangolis/violet-chrysanthemum.svg",
+      "sourceHash": "afc520b2de0294e5d4b775082ea2f9e6e935e8166cebc285fa7d635e176e28c5",
+      "settingsHash": "5ed86d401463f6de72a84489bb0dd5f144364f4070feb3b7d269fa4624de9ad0",
+      "hash": "9b2df4e5930a3bffb243c90e393a777182fc8110afdcdbe0302c5b7573f0b1d6",
+      "width": 1600,
+      "height": 1600,
+      "watermarked": true
+    },
+    "/images/thumbnails/checkered-ring-pookalam.webp": {
+      "slug": "checkered-ring-pookalam",
+      "source": "festivals/checkered-ring-pookalam.svg",
+      "sourceHash": "597e1e76f40d741a3608474e48a607916c86b490baccaf1c369bae1159b0513f",
+      "settingsHash": "24174adaaa5fa71521edce8c83cae8a1ff93a9fa527f9813c6bfb310aee66c2c",
+      "hash": "b1e45cfd6e1ddecf0dfdbc92917fbc8f540211d8785ff9e333fd23c36d296862",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/cow-and-calf-in-a-flower-circle.webp": {
+      "slug": "cow-and-calf-in-a-flower-circle",
+      "source": "festivals/cow-and-calf-in-a-flower-circle.svg",
+      "sourceHash": "f192b4fcd2dcd81be88ac4a2fda7deb958f96169b4c1e9b615d603608c03f8e8",
+      "settingsHash": "00934807003008ec7e9cae83de43ce33d267b6d8269ffa12234529996e0a2a26",
+      "hash": "0f2280a76354228f7dfa26450ebc4686c96aff01336cd1f9972cbf951fbdc5eb",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/cow-and-calf.webp": {
+      "slug": "cow-and-calf",
+      "source": "festivals/cow-and-calf.svg",
+      "sourceHash": "fb52701f341ef061d9c1b5ea5a19fb5e1b32b533f88e4e78b242c55b2c301807",
+      "settingsHash": "037ef88bed25b86b7ab2827bc0977b1f2a5097e1324a238f1342b00b8e6734fe",
+      "hash": "445322ac7b16611025c21fdb7678b2a7bdac1e68701e98f94fd8bf5ae6b9aefe",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/cow-beside-a-pongal-pot.webp": {
+      "slug": "cow-beside-a-pongal-pot",
+      "source": "festivals/cow-beside-a-pongal-pot.svg",
+      "sourceHash": "d082c343ecf5710737f78b111221008559dce9e1ba4f626da52af2c3bda2f953",
+      "settingsHash": "63fc9a8ced44dbe9b6100af784a1e8c868685b34d23c503ea5003e3de4cfe9b2",
+      "hash": "968850b4969b31746a1dc8cb49d2538a315f76c66bfc51c1f2d4640450f948b7",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/dancing-peacock.webp": {
+      "slug": "dancing-peacock",
+      "source": "rangolis/dancing-peacock.svg",
+      "sourceHash": "c3e067cd440cf73ac8eae1963fcb4aa6f7dfc2dde674de2ebfafd266b65bdb44",
+      "settingsHash": "b42dead3c13584396d44f02a67b2049e20f423d5fdaac63eb64da39cc76b0e0d",
+      "hash": "d97449378735daffd664a05d04c6330e8e8a2e19b25d8a4559925b537cd5186f",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/decorated-cow-with-sun-and-sugarcane.webp": {
+      "slug": "decorated-cow-with-sun-and-sugarcane",
+      "source": "festivals/decorated-cow-with-sun-and-sugarcane.svg",
+      "sourceHash": "1786e1413c4509fd55fe148174abfc0c985016d6ad3af6ecff8b0dbf60549240",
+      "settingsHash": "c3f65e462057bae97179ededfd8e6fb712b52d596cfa079f2da780c74bfb2953",
+      "hash": "b079fc368618419da400be51e48660746fc406a4b286a240c2ccd87e39406250",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/diamond-of-twenty-five.webp": {
+      "slug": "diamond-of-twenty-five",
+      "source": "kolams/diamond-of-twenty-five.svg",
+      "sourceHash": "cfdd52dc347ea531010b4d80e16b03a5e56118eea53769d2caeec4eb9b0cb2d3",
+      "settingsHash": "d9052a5e0a575407d9dd4111a6b367700ae8523164365e4b9118777e11bbcf0e",
+      "hash": "d251bdcfbad7457d6b99bdd409393eab6efb2a9ecb0ac5c2aacaf56c076b04a2",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/diwali-lamp-circle.webp": {
+      "slug": "diwali-lamp-circle",
+      "source": "rangolis/diwali-lamp-circle.svg",
+      "sourceHash": "f98ab1e3920af7eca50f51a14f1df8c204dcb96f3df52117dee9dc0bd2f99ad1",
+      "settingsHash": "9bae75934b1e9e8124051a61a101d99a8988dc7030a7ea03d4672b55634eae8a",
+      "hash": "35eee355c0fab8ebc485f4c314eb095d33c6c816b8ea5da7c409d92ae366dcc9",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/eight-petal-sunflower.webp": {
+      "slug": "eight-petal-sunflower",
+      "source": "rangolis/eight-petal-sunflower.svg",
+      "sourceHash": "98fa0e3350ef380f5160246f6521cdb96304613978f5ae587eaf1bf244ccd721",
+      "settingsHash": "f666220c120a038781bdb68bd7327e87ab77613ea8269535afee2804dff4f487",
+      "hash": "e33233b69cb74c8f444b2e547220f6d23f79476bdc85beeac039cb1169d3d2f7",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/eight-wedge-pookalam.webp": {
+      "slug": "eight-wedge-pookalam",
+      "source": "festivals/eight-wedge-pookalam.svg",
+      "sourceHash": "ad58958f7b6836f7c01429fe3f79ac2364a3bba4ba413807ef9656a12d1ec7bc",
+      "settingsHash": "88a8638d06cd2bec7c3bb00af38853c5be8253e1685df2be98df2a1a792acfc2",
+      "hash": "6e2a9703036308f7ec4448ab2211616bbef7362c23d8134cb2897b3234d28466",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/eighty-one-dot-corner-squares.webp": {
+      "slug": "eighty-one-dot-corner-squares",
+      "source": "kolams/eighty-one-dot-corner-squares.svg",
+      "sourceHash": "e5872b66852372613311ee0942ec1264c6ef57d14099ae37117a9177b5590bff",
+      "settingsHash": "6511a9cd619e34a2dd2fd68df599e3322d884a007c067062df227d89fa409409",
+      "hash": "2006485bb98cc18352f402862c133c1abe02d2a108a28327d4fe9b5720f1ead0",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/eighty-one-dot-star-lattice.webp": {
+      "slug": "eighty-one-dot-star-lattice",
+      "source": "kolams/eighty-one-dot-star-lattice.svg",
+      "sourceHash": "af3303796a47e8c6a9d2c1e3d6415535fbf6a50eb5e5fee52009db3de4de8b5e",
+      "settingsHash": "77bb879e3437126d8a8976ae9ca94dfd2abb13e410d67ace7837dfdce342f6e1",
+      "hash": "0216206f85ea83aab3fd2587adba4295d2008d000dd923e0caf68762b541053b",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/five-colour-square.webp": {
+      "slug": "five-colour-square",
+      "source": "kolams/five-colour-square.svg",
+      "sourceHash": "13558c1e6bb31e8dcf8a456e50990dcd274d3f165c3bd26a9a1ea034de9b5995",
+      "settingsHash": "9c0c93824a55151c443e6962d703b7968efe7fcbcc5e1564fb391e98ee93c81d",
+      "hash": "4358e3e531bf931aea052aa934c01cf3b81d9772b7bed4138b46edfab304571c",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/five-loop-square.webp": {
+      "slug": "five-loop-square",
+      "source": "kolams/five-loop-square.svg",
+      "sourceHash": "d286227f198c5f27533d6adaef7d3ee96d3814747c7fbfac7671472d6ed283c0",
+      "settingsHash": "12a04219b8be5cdb309ab3b2b62cdb50b1d5d4e7c9ac4113c7d0015cb3bf5c81",
+      "hash": "e7f5cefdf994dcdc98850eafec5e0e5e42b5d92982c3b6de49a05fbbaf91eab1",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/floating-flowers-in-a-glass-bowl.webp": {
+      "slug": "floating-flowers-in-a-glass-bowl",
+      "source": "festivals/floating-flowers-in-a-glass-bowl.svg",
+      "sourceHash": "4e9dba5431de3251d8caf33a1d2d594fd8857fe958872fd8d05e7408e47a2741",
+      "settingsHash": "30e91deeba9362eba447da2bcfc52e75da27de1016dab21f39ad393e38832aae",
+      "hash": "df427a640b9ecab966aadf6bb7989691a175ed124d5ffea14142bf0ca2e56910",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/floating-marigold-ring.webp": {
+      "slug": "floating-marigold-ring",
+      "source": "festivals/floating-marigold-ring.svg",
+      "sourceHash": "9c26e4019285f477d830076ec243745a1082941e2e7a301dbe2aa4ea88cf8189",
+      "settingsHash": "6777a63b8a2f49ff176633d365cbdfc69f123fa7b9505a157c66224b91878bb4",
+      "hash": "5c261bc924019b27301f5c861fec22bfe73ebf3a5737bd88324df88840e49207",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/flower-and-vine-wreath.webp": {
+      "slug": "flower-and-vine-wreath",
+      "source": "rangolis/flower-and-vine-wreath.svg",
+      "sourceHash": "3378e33b8daf774c28c0262a9e4a6f85c71ff167dbee7e294137c791c4c84d14",
+      "settingsHash": "5baaba5033bb37071668e5c2413ad670dcd71600d0087d7e1e31e5529d5e9559",
+      "hash": "04e91b5831324a9c102d8a40cb0c8cf737c2db2cf66a318e9ac6952fecb1193e",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/forty-nine-dot-crown.webp": {
+      "slug": "forty-nine-dot-crown",
+      "source": "kolams/forty-nine-dot-crown.svg",
+      "sourceHash": "68e064cc862105935910e7a91b97cb62742c2687c76fe40168d88acc9c86bc2d",
+      "settingsHash": "13033dd1d330164b04632ffa262dad01f9dda7813064e667b7f5bf9d25759db9",
+      "hash": "d6235b10818fdba77e0042036b460d4d7a32c7f51bf2f559b46d4261e900aed6",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/forty-nine-dot-lattice.webp": {
+      "slug": "forty-nine-dot-lattice",
+      "source": "kolams/forty-nine-dot-lattice.svg",
+      "sourceHash": "e47622b4d02c984a4846d21fb5ef484162785733f9b4e7921062de3b195e389d",
+      "settingsHash": "52334de1c7b07dedd51ac6d36652f9c3976dc140615495d18a1500e59ba9efe5",
+      "hash": "ab6be19d6b721f56bc0381570af50561b0aaaaec7d648edd9ad2a3f1f21caa64",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/forty-nine-dot-side-diamonds.webp": {
+      "slug": "forty-nine-dot-side-diamonds",
+      "source": "kolams/forty-nine-dot-side-diamonds.svg",
+      "sourceHash": "2639930abf6bc181964ac28d5774b53443ff987870fc3e75d459e337a4610840",
+      "settingsHash": "0ed08844cfcfed4442c098ce3c99df2984637ae19ee0437c6f2ac7881359ce0a",
+      "hash": "19be4d24bc28329a6e92f9efa08fd5f57775b2279c73998e1817e5c4c7d22be4",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/forty-one-dot-diamond.webp": {
+      "slug": "forty-one-dot-diamond",
+      "source": "kolams/forty-one-dot-diamond.svg",
+      "sourceHash": "8b4613efd7a9bdd2b85cac4bef7e5fe32d22090af6ff318c7b270fdb883e40e5",
+      "settingsHash": "9b1c9087a893094b557f89af14f7c435a4527493d450afae20b84d8a835e8604",
+      "hash": "c7ddc8e7cb12ac3107730b6071c731108495f2f20df4c582c2ef5b8f4e591de9",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/forty-one-dot-nested-diamonds.webp": {
+      "slug": "forty-one-dot-nested-diamonds",
+      "source": "kolams/forty-one-dot-nested-diamonds.svg",
+      "sourceHash": "93abdbedeb2997c97ae0240b061716dcc7bedc27c59499362432cdcfbdc4399b",
+      "settingsHash": "8e6ba38ae9e1dc90d92a5e6a8993b2228134c631b4a08ffc66c0389e935535e3",
+      "hash": "f1db8484a76d3fb01827b1eb12eae7f2021e8e923d9cb7640e9eeb4569605769",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/four-lamp-lotus.webp": {
+      "slug": "four-lamp-lotus",
+      "source": "rangolis/four-lamp-lotus.svg",
+      "sourceHash": "231e50122d3b8ccd804bc485e6934788a7dceb15ada9c78e2910e57651f3d253",
+      "settingsHash": "1d73a02f4ec7726e0ac87afef9737d8558862e3dc517e414bd56e33940f39503",
+      "hash": "9c28bead97491a04a615a98a888afb237b65020e1af0a35031336ba4bf6fb69e",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/four-lamps-around-a-flower.webp": {
+      "slug": "four-lamps-around-a-flower",
+      "source": "festivals/four-lamps-around-a-flower.svg",
+      "sourceHash": "af2b3aebb55d5a19322025c97db3d5a0f28d719183c5c89c2a9a2b363acaa065",
+      "settingsHash": "8b8c5f068bf820c9d0178e5fd5fc946e6bbadef4066992adf77d574760e750f2",
+      "hash": "4cc34348a02ace6aa37f1df04b402b5cc388dcf2aa084d8f98020f7b7c158bc1",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/hexagon-star-rangoli.webp": {
+      "slug": "hexagon-star-rangoli",
+      "source": "rangolis/hexagon-star-rangoli.svg",
+      "sourceHash": "fb90522788ca9851f992c6d802dc329eeca646db49baf4833a56caebf0f238fb",
+      "settingsHash": "dc4df3e68c3398f2757c7352172707a778c31ed82739dcdd4a8f4292143489ab",
+      "hash": "6c04f31cf1c12a0ed6c3de1d3ff508db080ffba4d9eda4aaa0cc0a4e495e70b6",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/indigo-lattice-star.webp": {
+      "slug": "indigo-lattice-star",
+      "source": "rangolis/indigo-lattice-star.svg",
+      "sourceHash": "bc8145d005edc0592b892c4270b9ca2f493671c36b053ee672711c04f895604a",
+      "settingsHash": "30d60e862e2d0520926539732b67ba136ac4fa1c3bf96311d7cca7c121aae2ba",
+      "hash": "93e9b89fe8b402fd3a17d278164c69f0feb71335a33924def8c16f5efd9a4b0d",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/kalash-rangoli-with-lamps.webp": {
+      "slug": "kalash-rangoli-with-lamps",
+      "source": "festivals/kalash-rangoli-with-lamps.svg",
+      "sourceHash": "b4b4a855262e29439f8daef0ea7347b602130eddffcb46e81927f0e94db93bb8",
+      "settingsHash": "8e7f284a04e947790fe7a3b80bdae597d4a58a0f681af6bc91c730b91a662513",
+      "hash": "cbc35e69781de8e20d7932549cb25d415472648d8acf54413c4b6c8d15f3a838",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/kalash-under-a-toran.webp": {
+      "slug": "kalash-under-a-toran",
+      "source": "festivals/kalash-under-a-toran.svg",
+      "sourceHash": "ad63b9714590b2165a1a2c299873c94462f631086df454451a83386564efca14",
+      "settingsHash": "512b348531d778bf049468607ac65980f2962d98f62c4a6cdd2ca4f773824026",
+      "hash": "a7068e4f463d141dbe03a987d8ddddc79386dfe81c38b3e112c65c2fa0e6ee4d",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/kumkum-and-turmeric-star.webp": {
+      "slug": "kumkum-and-turmeric-star",
+      "source": "rangolis/kumkum-and-turmeric-star.svg",
+      "sourceHash": "6c7c48a3e6e0ae4fe3226adbeffe69e17cad67d6f216c8e176e06a178aae2575",
+      "settingsHash": "8b923c575f787c614d27a83174dae228a8e78b0106a5b039c61ebebe34c2aa8c",
+      "hash": "071b63e0a6ff6cfb3dceff1b8347df3be53d7269233c5440710e9ae33fff5a95",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/lamp-in-an-eight-pointed-star.webp": {
+      "slug": "lamp-in-an-eight-pointed-star",
+      "source": "festivals/lamp-in-an-eight-pointed-star.svg",
+      "sourceHash": "df09bbd930469c73523c190ea89ada25040b943b78faab138abc4a46c4d484f7",
+      "settingsHash": "cf2c6a5c705d354bb6764222cdd384a635d8da447a44552960d2b799acdcf1b3",
+      "hash": "9be7d562b525752652fde21907e4a0de3e39adcde7f27712c73752300ccf9823",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/lamp-on-a-lotus.webp": {
+      "slug": "lamp-on-a-lotus",
+      "source": "festivals/lamp-on-a-lotus.svg",
+      "sourceHash": "d00b4f5b634a97569765a3b4e4bcac176378771d7e6690b2d82fb126bef2b7d7",
+      "settingsHash": "37c6ec0f06e9bb5f61ee9909d58427efc2d3892e5066d51696d934238dc5831c",
+      "hash": "928817f95c0532d44bf73c9524c8f5a9688331c1770bb24404cd67932d08c5df",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/lamp-on-a-marigold.webp": {
+      "slug": "lamp-on-a-marigold",
+      "source": "festivals/lamp-on-a-marigold.svg",
+      "sourceHash": "5710b1030a4e490442a564f88e39414e418cdeb2d56a56652cbc0059cc9a8b60",
+      "settingsHash": "46cd68122a5d4735376fd01b9a028d9408ed5e8a8576950ed3b4d2ef25fb897f",
+      "hash": "35c79143bcc1dd370c4fde764edee9f1387d57cd20438da6173b7e4961521e84",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/leaf-border-pookalam.webp": {
+      "slug": "leaf-border-pookalam",
+      "source": "festivals/leaf-border-pookalam.svg",
+      "sourceHash": "799acebe89eea7107c7f5dc63ed7c578e9bfa66ab47fa809ff512005071ee839",
+      "settingsHash": "0d785a6b0e7abda553e49d2fb4c9e32d9829272228f9b74f64e23ea377d9201a",
+      "hash": "235cd8d2ba55a4fa203e0ba3c3cbd084ec19b917f784bedbbc598be39e176af8",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/lotus-border.webp": {
+      "slug": "lotus-border",
+      "source": "rangolis/lotus-border.svg",
+      "sourceHash": "903e032dac11a33bf4c52dfc260c95255176f449dd3ea1451f688da7d3f2bba5",
+      "settingsHash": "c17150830dfece3ec811f8587e7779baa0597295c04990e00b92f2ead1765a9f",
+      "hash": "db4da6dcce283d83b80f4ebbef1bf306d95beada3eb49bfc8cee1a78919767f2",
+      "width": 600,
+      "height": 250,
+      "watermarked": true
+    },
+    "/images/thumbnails/lotus-centre-pookalam.webp": {
+      "slug": "lotus-centre-pookalam",
+      "source": "festivals/lotus-centre-pookalam.svg",
+      "sourceHash": "de6f555fb26e3c0520a39fea215d1945b4cf7b4de38c49214ac9fa89515e1293",
+      "settingsHash": "8e4f3908c24187d042c219e7314739845e3605e17ac08cd62e4b6eeefa087461",
+      "hash": "787f2a6e4129674a06a4c7428813865d518393fde1fa3c731c2a654781036449",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/lotus-pond-mandala.webp": {
+      "slug": "lotus-pond-mandala",
+      "source": "rangolis/lotus-pond-mandala.svg",
+      "sourceHash": "7d625efa57a6f8e0b7d718fe685fef6f12967094f2ade3124abd0e4b94681226",
+      "settingsHash": "a53e2a012c0f3e4125442a28e35f28e534dc2b69fe23277ecf16b8f07877fc4f",
+      "hash": "7bc32c2b6cb1240eefee3496a30e56f3443c50d0a2db3852a79bc73f5249c2f2",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/magenta-wheel-of-petals.webp": {
+      "slug": "magenta-wheel-of-petals",
+      "source": "rangolis/magenta-wheel-of-petals.svg",
+      "sourceHash": "96548e238a07ec412fc0155597cac1bc2b2d0b2af58b98f7b043bedf2259ff75",
+      "settingsHash": "e3418620b226fb180da7a8b84e465b61a06619a1e01c7d545adc845d93309b11",
+      "hash": "65461a20b1cc7c18ba963d01b96c9c3f2b2bbe0759d399a6292c2ed51d60eff9",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/mango-leaf-toran.webp": {
+      "slug": "mango-leaf-toran",
+      "source": "festivals/mango-leaf-toran.svg",
+      "sourceHash": "50543e9782c20464caad765a6db43233620e775efe0c777607ad3521ebfa790f",
+      "settingsHash": "7e084c22b2e95ca9a134933346e1f38ace628670ccc1cec17a5e5b60f0fac951",
+      "hash": "645114df2107da7579595e8840a6a14dbd56a076cc26bc97a9ec669cfb7bb105",
+      "width": 600,
+      "height": 300,
+      "watermarked": true
+    },
+    "/images/thumbnails/marigold-and-leaf-border.webp": {
+      "slug": "marigold-and-leaf-border",
+      "source": "rangolis/marigold-and-leaf-border.svg",
+      "sourceHash": "804e5cbadce00da90852b7033be400db164c2828d7c1e2f0860677713aa52cb9",
+      "settingsHash": "f0792a6378cc4ca96877a2a089ba69beaa6b6a2d7cac1415a7ec0ea256bf6b75",
+      "hash": "6b550e23cc849e4128ab99d731084c5039d480261676bbb315546409f91b0145",
+      "width": 600,
+      "height": 250,
+      "watermarked": true
+    },
+    "/images/thumbnails/marigold-lotus-mandala.webp": {
+      "slug": "marigold-lotus-mandala",
+      "source": "rangolis/marigold-lotus-mandala.svg",
+      "sourceHash": "d69c5296b5b90d14467d7aee0105c41b5e26028e7235cac722f2c9eab09d5020",
+      "settingsHash": "e5b7150dfba69797e56ffc3e1c50473ed9c85e6ab59ac72383d911bfd10d4e20",
+      "hash": "d6379b9d1428491044b117420d3bcea71d31c74ccb2dd3bb102118928bda6ea5",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/marigold-ring-of-lamps.webp": {
+      "slug": "marigold-ring-of-lamps",
+      "source": "rangolis/marigold-ring-of-lamps.svg",
+      "sourceHash": "4fb1d2226437886b5d4542cef7b2bbb97ae0ea8c7dbd90d9c58043373c02063f",
+      "settingsHash": "0a0a55d4d9f2192dd24126cb95a0848e84abaff8268c8f4c6859e1ceb9251e0d",
+      "hash": "2c9c642dc8d2aa562508f9ff429dc84a4c3f6ad9777102790ce90848627b48a0",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/marigold-string-toran.webp": {
+      "slug": "marigold-string-toran",
+      "source": "festivals/marigold-string-toran.svg",
+      "sourceHash": "f312bed55b3366408cf03f46b2ea91126a57543f8f4b8a51000c10237baf9715",
+      "settingsHash": "c1c69636cfa7e262d58f7efa4ac9c7dd16bb75c5d954b36d8cb7dec0a8637820",
+      "hash": "d7fad5d7c90a466d2803b62385415aa942edb3aaf6f471103c5571c5cf804182",
+      "width": 600,
+      "height": 400,
+      "watermarked": true
+    },
+    "/images/thumbnails/nested-squares-rangoli.webp": {
+      "slug": "nested-squares-rangoli",
+      "source": "rangolis/nested-squares-rangoli.svg",
+      "sourceHash": "8de07d8e59b25281f61c376838d2c349579207e911a42ebb9b46f7d2c0032a56",
+      "settingsHash": "c6a7092908ac5ad1ca493b71597589642f2eade6fc058d06914d78e89b3f7964",
+      "hash": "89a5fafb9167f4f920f3fb33c934871072532cb0f88c2bee482f96f29fc7bd6e",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/nine-dot-knot.webp": {
+      "slug": "nine-dot-knot",
+      "source": "kolams/nine-dot-knot.svg",
+      "sourceHash": "851b4a0aaf68bc8d5544154044d9f096971233b2961a61671c125c40865a8ca8",
+      "settingsHash": "b6e54351fc74177f29bdc7932ecfd8b73c2a718cd50581397fed80b4d2641670",
+      "hash": "6ff03b32b089bbec9be2fba3b5385ebafe9f49ca234d934dd8d68370de8d06cc",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/nine-dot-petals.webp": {
+      "slug": "nine-dot-petals",
+      "source": "kolams/nine-dot-petals.svg",
+      "sourceHash": "ac48a012477d97bd8b7b284f0e1bfaefdcebc973998376c2f8f2836d446d975e",
+      "settingsHash": "8627a7e15d42cf1c093c4721637b73dfad102a8457bcf62838154dae4504cd1a",
+      "hash": "9d52819173bde28737b012d9504d07c7496569f86e1f4a78ae52c65a51161576",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/nine-dot-square-and-diamond.webp": {
+      "slug": "nine-dot-square-and-diamond",
+      "source": "kolams/nine-dot-square-and-diamond.svg",
+      "sourceHash": "bf3aade107d5b46d83962799815a6251ff853d16ce238da93bcf276964d990af",
+      "settingsHash": "759f962d7bcbf781638c912a185c4ba4a77db21b2342cbbf1492b69b9e5e4907",
+      "hash": "36b491cbbcbb5cb891e11a85bf641c4e94859ba739e9a5d163dca089227ddbfa",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/nine-fold-mandala.webp": {
+      "slug": "nine-fold-mandala",
+      "source": "rangolis/nine-fold-mandala.svg",
+      "sourceHash": "4cf6368e5d1ad1f6e6c7596f581899db421439ad1265add2933d2719d218b45a",
+      "settingsHash": "46fae10985e10e757e5c98398b60ec5c58922c7518b66d23b6edc4f8090e48c0",
+      "hash": "cde37bc70c59e28a83f5afd9bc140c9ef6ef8dee3a255f5b06d1ed07e4d1f6ab",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/nineteen-dot-hexagon-arms.webp": {
+      "slug": "nineteen-dot-hexagon-arms",
+      "source": "kolams/nineteen-dot-hexagon-arms.svg",
+      "sourceHash": "f1202b484a795a996ca13940c80b02c26615f320d2dad9e15a3f6f74518f72ad",
+      "settingsHash": "9ca1e41e869621da423890de05f26b7dc10022333b3d52839d38299014dc3f1a",
+      "hash": "93a4b925d74280ba64017bde7a131f74d02b3e550b59ddb71437831695035c53",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/nineteen-dot-hexagon-flower.webp": {
+      "slug": "nineteen-dot-hexagon-flower",
+      "source": "kolams/nineteen-dot-hexagon-flower.svg",
+      "sourceHash": "e9c8bd0eefd1e3191ec93e2c3db26994133c78cb343bc419d41c2b485099e179",
+      "settingsHash": "04a4b5ceb7c45330073dc9f5ed5cac88ea67ab385476c166c6869fc620f78074",
+      "hash": "3a4929ce94561f51a51cdb95c05ba32eefd231bfc5aea628ff3bc42e257ad16c",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/nineteen-dot-six-pointed-star.webp": {
+      "slug": "nineteen-dot-six-pointed-star",
+      "source": "kolams/nineteen-dot-six-pointed-star.svg",
+      "sourceHash": "f42d3e3e1ea3c9d927330ba95803a9165ed54fb4390d3ea7f803270ca511408d",
+      "settingsHash": "b6bae547e90f8a626daa2b26b8070af41bcdae624b2e7b6a0a218d48f8dcc054",
+      "hash": "9ae8488e48d067ec95d23e4b54057b38afcbdf22545afabc1eec6476307847e4",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/pair-of-parrots-with-a-lotus.webp": {
+      "slug": "pair-of-parrots-with-a-lotus",
+      "source": "rangolis/pair-of-parrots-with-a-lotus.svg",
+      "sourceHash": "4c758a1610ece2449d1c1e3dfc59340db31f988c249df11a0b7d56e22b035845",
+      "settingsHash": "2c35d742355fa3c844fe60222dc518ad3ad2ee95a42cbae51feca5a223f1bfc5",
+      "hash": "d688479026bfbbee9ced18c107069a2ea86675c133d6d50eb73ed2d25f8b34c8",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/pair-of-peacocks.webp": {
+      "slug": "pair-of-peacocks",
+      "source": "rangolis/pair-of-peacocks.svg",
+      "sourceHash": "7903cf274ff0443700987298f2a039c27cf6d575ffff55ffec81ab37c1c569ef",
+      "settingsHash": "4381ee87e96ff08d1fd89aa76de00e6e923bbfab31b093bfcbf66adee8c70f34",
+      "hash": "435a328d6629918aac8d07e3b35c31aa3dd2075d3ce504c3e5b04cc975adb01f",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/pair-of-swans.webp": {
+      "slug": "pair-of-swans",
+      "source": "rangolis/pair-of-swans.svg",
+      "sourceHash": "062d610a576b2ec764904d6d9d338ca126078ed989220b66e505ce1d32b248a9",
+      "settingsHash": "de8a02ada6c46d4276f1367efbee04d1860298dc3bb334d8de5876b80d37ef81",
+      "hash": "08d1bcf6f5d7301660bf99d480f3b34a7a27e3044522beb032a76847b7e125ea",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/paisley-star.webp": {
+      "slug": "paisley-star",
+      "source": "rangolis/paisley-star.svg",
+      "sourceHash": "cc2294843af17023eb2e2f091e47908b9326b13962ae23b5241834fb057a761e",
+      "settingsHash": "dbcb2231355838f8508ddac66ac03e604e9d739a8d51900d4275e0f40de79a01",
+      "hash": "41064676a9a4b3f4a3cae9a3218c15beaef3fc3d98094c2ca208a347f1da98fb",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/parrot-green-wheel.webp": {
+      "slug": "parrot-green-wheel",
+      "source": "rangolis/parrot-green-wheel.svg",
+      "sourceHash": "70a8f03fd4ee9b78178e82bf382285a418b16fa03b8f4e29c5ece4180c281607",
+      "settingsHash": "8b497d93a252753bbbf7c7e1e90d713789eac6ef73cd96e568cb1f0db5c51c1c",
+      "hash": "979ba3637e6a4a6a7eba5cc8cb321171be352deab65160120c621ebf7aea6c41",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/parrot-on-a-flowering-branch.webp": {
+      "slug": "parrot-on-a-flowering-branch",
+      "source": "rangolis/parrot-on-a-flowering-branch.svg",
+      "sourceHash": "52b93acbff687931038410c775616909b7f68f797f10e9805c6f2e4518481823",
+      "settingsHash": "391a88be169c0a920f1f99a97940fc1b82b621f66d2700381771357c83ecdff4",
+      "hash": "e26e2377d5cf4a8e748b407b6043c338b156198e33fc11b09569c41dd18c4195",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/peacock-blue-star.webp": {
+      "slug": "peacock-blue-star",
+      "source": "rangolis/peacock-blue-star.svg",
+      "sourceHash": "0c35d695a3c48b185f691f6c3510ff0e1a389ed71132db5c7f0139ad7a6097d2",
+      "settingsHash": "5cc55367129186d0a9c87f93df2a4d2704bedc617b59d31fde8b0b49cdc9646f",
+      "hash": "d696f2b5521b76f4d1c9def8b1579f35ff2bda08f5f03b06ec28a20d1b50034a",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/peacock-in-a-lotus-circle.webp": {
+      "slug": "peacock-in-a-lotus-circle",
+      "source": "rangolis/peacock-in-a-lotus-circle.svg",
+      "sourceHash": "2c9e582310b863e152975b488c4eb534778cfd816eacbdbf0ad555b775318df9",
+      "settingsHash": "f902609c0dae3a3e1e6f082b0df48987d7c4c6858af0ce1179bcb2a77a550893",
+      "hash": "24fa53a93b37442803519b5909df976b42205897204ce75ce6ac469b328b4b81",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/peacock-with-fanned-tail.webp": {
+      "slug": "peacock-with-fanned-tail",
+      "source": "rangolis/peacock-with-fanned-tail.svg",
+      "sourceHash": "5722cfe12495da8e45a1e0f80274e9e647b420a7015c38dc8210672b27751a84",
+      "settingsHash": "5183b6aab1433738de32852506b880996676899393ca370a26af9e7d721fd378",
+      "hash": "29b5c638c6fbf4ee87a6135ee0f3c65600778d62da77291b9e2551f92461bcfc",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/pongal-pot-and-sun.webp": {
+      "slug": "pongal-pot-and-sun",
+      "source": "festivals/pongal-pot-and-sun.svg",
+      "sourceHash": "258f517577640035b7c1fe2d13bf093d71700d3f4a96b83d15ff13aecfd28805",
+      "settingsHash": "544fd3f244f75d2e477187a2a5a5cd6f341211afdd5cc550c5e7d3833ab890bc",
+      "hash": "40a34f2d2dc9764fc389ce9e4cb0b807ce3fe298d4e1188b961b8a7a9abadee9",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/pongal-pot-in-a-flower-circle.webp": {
+      "slug": "pongal-pot-in-a-flower-circle",
+      "source": "festivals/pongal-pot-in-a-flower-circle.svg",
+      "sourceHash": "b0d4623c013ee86069f3660a575fb78528d89c4881b785f6a63414f71d157e49",
+      "settingsHash": "6d0b50c0f7eb5bd9d3f7f7433ff7745e64b1f07ccb5681a66cf482cfe368b751",
+      "hash": "da2a66989fd23c9b04ab6146b66ff0fa955c18599d99d8bb1071d89d47cae7ff",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/pongal-pot-with-sugarcane.webp": {
+      "slug": "pongal-pot-with-sugarcane",
+      "source": "festivals/pongal-pot-with-sugarcane.svg",
+      "sourceHash": "90dbd8c1fa87438ed1d012cead64e4827c52d325aba8f2a46a5b4c9eb0625eda",
+      "settingsHash": "e76ced167bf4411faa7b2129788fe38c74fa33f1f442451fb748de025ef56077",
+      "hash": "2743e141294362adba46c7d4318b80861e69654768c85f87e70fe3aa122572dc",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/ring-of-eight-paisleys.webp": {
+      "slug": "ring-of-eight-paisleys",
+      "source": "rangolis/ring-of-eight-paisleys.svg",
+      "sourceHash": "3adcf87f2c9cb7d8e0ffac55c0249cd1dc2af290e5114b161fd2e2c0dc15e8a4",
+      "settingsHash": "739952b6b2eeb976a43e3a7cc61ca8f83164812d6adb8ae02d3ff3de574b9509",
+      "hash": "b405ed997d9270478a5d9f8ab47e7966c6f852df65f12d96c58256df5158a5be",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/rose-and-jasmine-border.webp": {
+      "slug": "rose-and-jasmine-border",
+      "source": "rangolis/rose-and-jasmine-border.svg",
+      "sourceHash": "f7563263db6b1e56026a5b9b9759ac898dc13a215a56e71955c308b6d665c60b",
+      "settingsHash": "937bebefffee56bee4f294ae2bbcc002b18776b90ce9a6175ad4e5b1d7307988",
+      "hash": "f1ce3cc04cde4d489772fc89d99c380a7dc648b61a10e992f597223749ab54af",
+      "width": 600,
+      "height": 250,
+      "watermarked": true
+    },
+    "/images/thumbnails/rose-and-leaf-garland.webp": {
+      "slug": "rose-and-leaf-garland",
+      "source": "rangolis/rose-and-leaf-garland.svg",
+      "sourceHash": "2e5bcb5940c0008dee8a28175f7654be7698fd7e9744e199664a18965ebc5884",
+      "settingsHash": "41c08b729a2185850b02562123833f153eb93dd57ee86b2965b3b1393ad9d667",
+      "hash": "10d811e6171bd1a518aa3ee7b42f7d8d102b78f8189f70b512b6296bb1e5ebe3",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/row-of-five-lamps.webp": {
+      "slug": "row-of-five-lamps",
+      "source": "festivals/row-of-five-lamps.svg",
+      "sourceHash": "644f5339a3f089105a7872767b7f2da206f92ccbfbb0badcb05b16dd8e3c422b",
+      "settingsHash": "1774f74e1889f327209c1d8312c262a945cf15f254f0ad5d7c1f85c05d9afb9a",
+      "hash": "4e5b85d9217701e4a058156f529888d2d4ecca35b2efa4359acc6d2f6b24b966",
+      "width": 600,
+      "height": 300,
+      "watermarked": true
+    },
+    "/images/thumbnails/saffron-and-green-star.webp": {
+      "slug": "saffron-and-green-star",
+      "source": "rangolis/saffron-and-green-star.svg",
+      "sourceHash": "d076ce2272b451900054655426f05746f68bcf160ee8740c45660fffd613790c",
+      "settingsHash": "9b8ab5d64342003e22221a152686f010a31ab29df86174a166802fa8986f3f5b",
+      "hash": "d61687fa51ce8ced295587c00c7db4ca68bf47f33bd1060e05ca543864e85999",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/scalloped-sun-mandala.webp": {
+      "slug": "scalloped-sun-mandala",
+      "source": "rangolis/scalloped-sun-mandala.svg",
+      "sourceHash": "25dbae0b73cd109bb9c04b4af5f6933a55faac5c510dc2f55a2022a961f8f5a5",
+      "settingsHash": "cfd44decc47e04793189c3c809fb05f35becd3d3f8dfade841c1367d1b29ee26",
+      "hash": "0206d5685ec8dd50f7ff8ea4bdc90553f7e5d8941db4fdbe6c1f63081b065177",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/simple-five-petal-flower.webp": {
+      "slug": "simple-five-petal-flower",
+      "source": "rangolis/simple-five-petal-flower.svg",
+      "sourceHash": "3f28f95b2ec9b41f9394f1e43fac52f6a2e868bf367eefe692392250470ce91c",
+      "settingsHash": "78b9f201d6382f5da7d930a555e8abd04659f074543b5db7a6b5e9aa5dce8338",
+      "hash": "e70e4d15674c3275fe95964630a12165fdb90d97795a6e772e060ed50042b04e",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/six-petal-jasmine.webp": {
+      "slug": "six-petal-jasmine",
+      "source": "rangolis/six-petal-jasmine.svg",
+      "sourceHash": "79270fe4255785992b41ffcbaff8f33efa736dd75b07f3704f268eb0e5fa3ef7",
+      "settingsHash": "40a031b10c2db909cb385e245065f9b6e5babeca0d0f7adc5fbf56698e05348c",
+      "hash": "ab14ad7cfe99323d15c7e4af780195d3cc0ae1cf4c1e47df73d4a71facea7a76",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/sixteen-dot-twin-loops.webp": {
+      "slug": "sixteen-dot-twin-loops",
+      "source": "kolams/sixteen-dot-twin-loops.svg",
+      "sourceHash": "a528e1be1f1c521e2ec2525fce87ebbc2ce942865929f2b0a4f6ef754220b85f",
+      "settingsHash": "caeb58f5c447302050f6f9baa7a4711efc7be7fcbf2229e0df28d89061bb266c",
+      "hash": "370ebc009fcc827a4bd2de906699333c7891d8368bf9bb3544a3e5db08731502",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/sixteen-petal-dahlia.webp": {
+      "slug": "sixteen-petal-dahlia",
+      "source": "rangolis/sixteen-petal-dahlia.svg",
+      "sourceHash": "c684482d1ddf3c0782e719b53b6ac1a057500c3888cc5df20f55545a4f81a41f",
+      "settingsHash": "f9dab10b3d473ed2f81f1d8aca8b4eb4f0d840616dc4a6a202463b7d043f40ee",
+      "hash": "42e58d42b0b8108b488c0fe056b15e824ee7502ee7d4435cd7d58ff735e7fcea",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/sixty-one-dot-diamond-star.webp": {
+      "slug": "sixty-one-dot-diamond-star",
+      "source": "kolams/sixty-one-dot-diamond-star.svg",
+      "sourceHash": "c5f912603f7b45f66cde50f848f229551080093a4f033db102332c8befc7cc3a",
+      "settingsHash": "1b2650ada552486a7d64bc93c86f0333f25e369d68d42f27c2f00615814d42a6",
+      "hash": "1a89690897132ad983cf8c6b1e48d341e6214a78359685b22a538cc9969d0bbe",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/sixty-one-dot-diamond.webp": {
+      "slug": "sixty-one-dot-diamond",
+      "source": "kolams/sixty-one-dot-diamond.svg",
+      "sourceHash": "ac088b9009a2539e1e39551afb77a5d94135d1c449cb31ec22e198d6a07b349f",
+      "settingsHash": "a5933e2cb7749de001103b8a74ae8e8f78b692200f52532db588aa0f822579de",
+      "hash": "b761ede71b0da8d11d0d22bb2a4c0a35a485ed5ffc47ba2bfa6f6bbaf3d2dbce",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/sixty-one-dot-great-star.webp": {
+      "slug": "sixty-one-dot-great-star",
+      "source": "kolams/sixty-one-dot-great-star.svg",
+      "sourceHash": "30c9092395343bc01302e1a3cbdc068bc6e01ab49745b167adaf3db63396741e",
+      "settingsHash": "2c50ec390f4139cec4d50f939f2f48bf04ea0a9526bce7dcd2f2a5e4f62b3955",
+      "hash": "f38e29dbf69efdec34e7b6f1e24e3a2ad300559fb85fde66ff221ee8bd9735f4",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/sixty-one-dot-petal-hexagon.webp": {
+      "slug": "sixty-one-dot-petal-hexagon",
+      "source": "kolams/sixty-one-dot-petal-hexagon.svg",
+      "sourceHash": "ca45c316f36820bae4293182e001670cfba956182372b1e575fc3ea663fc5cbe",
+      "settingsHash": "764300d74fe46c015708f071800b0adf04fa9cbf83adbb0ff2b3a2998cbc1993",
+      "hash": "c0ef4c2e25e941634baa8f7fdee8216130f419a80570bad04b7cdfe19e2cc41c",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/sixty-one-dot-star-and-rhombi.webp": {
+      "slug": "sixty-one-dot-star-and-rhombi",
+      "source": "kolams/sixty-one-dot-star-and-rhombi.svg",
+      "sourceHash": "7332d9a309dd35c2f0e144aef79295691cce25e7daa0c79014ed9a941ebf81b8",
+      "settingsHash": "eac4a392189df72b501ff096e9014740c0ed9a401db5a975a3427375f3b5f528",
+      "hash": "4c8fa5a540fa6d35503a45728bea32bf278ae39a36b7536e35c89021b01dd78b",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/swan-in-a-lotus-pond.webp": {
+      "slug": "swan-in-a-lotus-pond",
+      "source": "rangolis/swan-in-a-lotus-pond.svg",
+      "sourceHash": "ff56708e4ee34b62466a804d01e3b34110d8653891b3d9de631e3704f5b245e8",
+      "settingsHash": "3bc8ecaab6807559e7dae8ff09ad0eefd25d1733cf02b066a50a2b3a1bcbbf22",
+      "hash": "783c1256929294cc61da3cc901eed81f80b354b52486a3dc528df8dd9f822bac",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/swirling-petal-pookalam.webp": {
+      "slug": "swirling-petal-pookalam",
+      "source": "festivals/swirling-petal-pookalam.svg",
+      "sourceHash": "628e9e495aee0ffbd4b48780fe0123749e6f2490f13da770b08ffcec9536291a",
+      "settingsHash": "208116f33503fba8092c8827bcaa448a5389d1512d7fe7911465168360677f45",
+      "hash": "724b06db1261095ba7b4374be58d872e8ef5befad3ae88e56ba18fa58d202404",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/thirteen-dot-diamond.webp": {
+      "slug": "thirteen-dot-diamond",
+      "source": "kolams/thirteen-dot-diamond.svg",
+      "sourceHash": "60f28c35f454b048aae8b2811ce6beee7175f1c8d44ae766a074368ff1894c75",
+      "settingsHash": "dc24ab443deb2e43d05bcbb1b6a55636654864ca3190007913b64c5c8af05ae2",
+      "hash": "898a1d901c747b4ac7bbb9c9b52380ed81bcab02620a12601708de39f94c859b",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/thirteen-dot-three-loops.webp": {
+      "slug": "thirteen-dot-three-loops",
+      "source": "kolams/thirteen-dot-three-loops.svg",
+      "sourceHash": "6dd8457ae57e152dcafb21ba44730386ad4ba7af6b55bc3c0dd94e21a9b634ff",
+      "settingsHash": "4cf9f4bc7d9b101b508d77fc36bab3407eca513d59ab7e7bb31f5cbc8471060f",
+      "hash": "bd18c68979135d8e0b5c28b81ad8814764bcfe29566763b53465a9ff5a0d3eff",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/thirty-seven-dot-outer-petals.webp": {
+      "slug": "thirty-seven-dot-outer-petals",
+      "source": "kolams/thirty-seven-dot-outer-petals.svg",
+      "sourceHash": "ef218f0f060506ef352c6820891342b24b47a15e4fdd202b7c3985316798f58e",
+      "settingsHash": "78e3587b8e27bd50e235f1bce399859035f7471a215f50f503141e0f1a15b986",
+      "hash": "4963ddf07f6d263ffb0b2013afbc4e74f36262fd2514c8989664906483718288",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/thirty-seven-dot-rhombus-ring.webp": {
+      "slug": "thirty-seven-dot-rhombus-ring",
+      "source": "kolams/thirty-seven-dot-rhombus-ring.svg",
+      "sourceHash": "370a8a2462aaefa2362b94da95f9d165d8d88885040a2f46e4cfddb9e7648256",
+      "settingsHash": "37d5afa867069ffa8e1e76f468e0fa2116465f76254f687005ab53604413f415",
+      "hash": "52fceeb1db84ff4874e5c4a8dd225015e37b7602fd4c1a9ca6086abe577fb711",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/thirty-seven-dot-six-spokes.webp": {
+      "slug": "thirty-seven-dot-six-spokes",
+      "source": "kolams/thirty-seven-dot-six-spokes.svg",
+      "sourceHash": "c60ad331bb0f4e4e7f5147fb0aaac561c516d7f497038d0c5751cb67f6eb9668",
+      "settingsHash": "da199161d3a01465dd8eaf4ba2adc60b94e4ef1e7cd79bb8c758d1f5fefcf3cb",
+      "hash": "cd424f1a9eda92c63d9380fe716fe1277b4bb8de034594ecd0f2ca496a2505ea",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/thirty-seven-dot-star-and-petals.webp": {
+      "slug": "thirty-seven-dot-star-and-petals",
+      "source": "kolams/thirty-seven-dot-star-and-petals.svg",
+      "sourceHash": "5d2e625c17f4d3ac07bf12f570c83e0380d1c4b02413375d02ef591457a05273",
+      "settingsHash": "a54332f6afa4a5742678fe039ae80383f4866c41da72c910fff0e835ebd262d7",
+      "hash": "9b7ed4203c6d492ec22cc76fe15d5748e249a691f2a9b6de18c8df2e94aba97b",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/thirty-six-dot-twin-loops.webp": {
+      "slug": "thirty-six-dot-twin-loops",
+      "source": "kolams/thirty-six-dot-twin-loops.svg",
+      "sourceHash": "97edbbfddea3b8f6ad9f16bdf6c667f2fec13a6bb9a4c9cf42a001f76819a63d",
+      "settingsHash": "f653de1524995578835e256ef72a5da0e7608d11a5b175867585b975629e9b65",
+      "hash": "1446c80ede9c1569b9ff562e6eab2f91488c2e052f73742f3e7a7cff8f5b720b",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/three-loop-diamond.webp": {
+      "slug": "three-loop-diamond",
+      "source": "kolams/three-loop-diamond.svg",
+      "sourceHash": "5be9bd869ff1137e1fe6f91c4f2639d3fac1f2672fd9bf9614784ddc07411622",
+      "settingsHash": "598bcd45d4a5d762b8bc6c3cc48a52185acbc7048904fc830ccc83d4c3ba1dab",
+      "hash": "630f34ee273af5abf89ec759cd82f1909c0cc3fbf7bdc3280f4cfb742c5a9566",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/three-ring-pookalam.webp": {
+      "slug": "three-ring-pookalam",
+      "source": "festivals/three-ring-pookalam.svg",
+      "sourceHash": "1afc6de3ca35ab0c670341d0d25e59408687a2ad108bea4eff045e7637cb624a",
+      "settingsHash": "0eee3a844b570ab83ce65b18502b6e82a1fb8af18beeea30e663fd38a4a9dd49",
+      "hash": "07a787eabadb7467a9df964697d9860486048d65a711dd1ab0da6093e304e588",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/twelve-point-geometric-wheel.webp": {
+      "slug": "twelve-point-geometric-wheel",
+      "source": "rangolis/twelve-point-geometric-wheel.svg",
+      "sourceHash": "5104a9ddb7e09aa02800178b05bdbb3b1d50c688f3d59a2a87a5fb0bff079305",
+      "settingsHash": "3257c1ab007e9879cd97123e13dc5aba5ed7e3d2678955d993b92466a45ea4d8",
+      "hash": "4395754bbde88ecb225e424e34da5dc0ee7b3c0e582efebf6782478f47f71fdf",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/twelve-wedge-pookalam.webp": {
+      "slug": "twelve-wedge-pookalam",
+      "source": "festivals/twelve-wedge-pookalam.svg",
+      "sourceHash": "f8f8c895ac8053a59864096461671a68c76441d30f681cf208c918079e69000a",
+      "settingsHash": "489b9f20eb56f71f16de349284652a59a897e6d3b005ca5c64a9b4d8ed842439",
+      "hash": "764016c3f4cfec4b2ce7baccf5fd5b09ea17e58a0fd3802a3a7119ea25de0ba1",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/twenty-five-dot-cross-and-petals.webp": {
+      "slug": "twenty-five-dot-cross-and-petals",
+      "source": "kolams/twenty-five-dot-cross-and-petals.svg",
+      "sourceHash": "e2b107178423c4de4303be8dec83270a5f2ce284b5550937ea38c31814aac836",
+      "settingsHash": "5dbc283c7aa3dcd9ca8feb4e8437daa6bd220b27ab83b50758a03e456fac06d2",
+      "hash": "d587d576c3bfa1014a693814e077ce545434d119745e29e93c3337e5ac1ec27a",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/twenty-five-dot-diamond-cross.webp": {
+      "slug": "twenty-five-dot-diamond-cross",
+      "source": "kolams/twenty-five-dot-diamond-cross.svg",
+      "sourceHash": "269872d8f795ff023b489ad81bad28e39653393bdb57ae4019efc229d28bb141",
+      "settingsHash": "33664726fff6bdf08e3d3bf25fbe9dc62900d91c7f8a06c219053d91604ff125",
+      "hash": "07f205574931e00eab26d03c2c695506d2163e9aa06f2926e516e702f421da14",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/twenty-five-dot-framed-diamond.webp": {
+      "slug": "twenty-five-dot-framed-diamond",
+      "source": "kolams/twenty-five-dot-framed-diamond.svg",
+      "sourceHash": "cae50296c36e071b566a1e1b3d7ac93f735f5b6e295597f905faf8d0e4f6a0f9",
+      "settingsHash": "5bd6ff1f0885304a842834a020e9cfe91503a2ee607f9c4d9daf29ca845a49be",
+      "hash": "586d34698e471daf596bd374d9272ec9ef483a443069ff8f9436cf6cde1e1d4b",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/twenty-five-dot-single-line.webp": {
+      "slug": "twenty-five-dot-single-line",
+      "source": "kolams/twenty-five-dot-single-line.svg",
+      "sourceHash": "48c4ed2711b70a36c851396d392b64087ddfe42e373a4d9aa58942ee9f21e1e3",
+      "settingsHash": "2c555a8045b8bc377e615c727f98d53e94978d6cf35ef0e7b66fbced29993b30",
+      "hash": "7e5d6598c8ffb6e4af4fd3ef31b83a6a3f519fb47830ca35de4455414339b851",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/twin-lamps-and-garland.webp": {
+      "slug": "twin-lamps-and-garland",
+      "source": "festivals/twin-lamps-and-garland.svg",
+      "sourceHash": "a688f25f56cc35fcadcedf4aba4da74a70918795b8430f6551f9f7a68bdfb17c",
+      "settingsHash": "9760c0c8c1ec4b2b78edbd6cf56358e70a5d7727a467ddff21805a9aa1b4ea79",
+      "hash": "5dff2a32b49be42c6271d7289cc27c0982708b3e684b41def7f5c52884c8785c",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/urli-with-a-lotus.webp": {
+      "slug": "urli-with-a-lotus",
+      "source": "festivals/urli-with-a-lotus.svg",
+      "sourceHash": "d679fa678c8e578dc928c310587b21fdd3accc4979c78abac8ccd3fcb812dc62",
+      "settingsHash": "909c862ff44fae3e9b12c1d231f830b2bca37ef4363b6924360686591f282c93",
+      "hash": "d0716fb9cacd346a68c7cf588e29646323aa2b1805218b74134319ca344ceeb8",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/urli-with-a-ring-of-rose-petals.webp": {
+      "slug": "urli-with-a-ring-of-rose-petals",
+      "source": "festivals/urli-with-a-ring-of-rose-petals.svg",
+      "sourceHash": "ddaf48df854b1b6ce04d59723b7e85ebc8edc37a9399d355810947eefae30605",
+      "settingsHash": "f3f71532e8d492596476c1be9981b9342bbe30d473769f72e9d1b6bb3945aed8",
+      "hash": "d7f6b89222ab0dfe9b9410e5f6e29dd1fe84689589ac28fe8ab14a1d416df807",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/urli-with-five-floating-flowers.webp": {
+      "slug": "urli-with-five-floating-flowers",
+      "source": "festivals/urli-with-five-floating-flowers.svg",
+      "sourceHash": "01637240a9934eb08860bbe5e5bbc16af4dda606b2ac1277c56d9155db78b2ec",
+      "settingsHash": "1d772dc55c1aea6909ed5e83b0015f35e80bfe6c92a8e90c64f9739db9e1e691",
+      "hash": "3141daceb6d76996a2d344026157bedf7aea4246a477abad83c2dda2b5a0abc8",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/urli-with-floating-lamps.webp": {
+      "slug": "urli-with-floating-lamps",
+      "source": "festivals/urli-with-floating-lamps.svg",
+      "sourceHash": "14a90373bd5f582a21ec3b7c1e83cc45df3dae53ba00936efe280371bf4a2872",
+      "settingsHash": "8c771cf3cc9f9496966a6e5d4a55de667c2a991dcb7da4808219dba053fa19a7",
+      "hash": "a23d8022564df2d17eb20392e2e50189ef77879f7098b3a3201a389e76a8a31f",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/vine-wreath-with-lotus.webp": {
+      "slug": "vine-wreath-with-lotus",
+      "source": "rangolis/vine-wreath-with-lotus.svg",
+      "sourceHash": "ae6f544795eaf2e972d4f4bdb79599c630cdf591221eddec856b2556ad783303",
+      "settingsHash": "3f9992519e51107b038d826d20aa3b5b67ba00b72835a51398b9376796b32812",
+      "hash": "c42ac70856eabd88bde250c8d078424fe8bd5c3a787345fa0216e223a21c716a",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/violet-chrysanthemum.webp": {
+      "slug": "violet-chrysanthemum",
+      "source": "rangolis/violet-chrysanthemum.svg",
+      "sourceHash": "afc520b2de0294e5d4b775082ea2f9e6e935e8166cebc285fa7d635e176e28c5",
+      "settingsHash": "aa6d7e54f2a93c7b0084de2acc457801161f6e2929a4bf193df5e459bf9f4b4d",
+      "hash": "8db0db549c4fd8ea1d45a026c5886a558e7ca65b5b20d8e7f7be7d01d4a2f928",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/violet-star-pookalam.webp": {
+      "slug": "violet-star-pookalam",
+      "source": "festivals/violet-star-pookalam.svg",
+      "sourceHash": "2fd260c40c7f9cb7a1999c13840e0eddb2018b6a0109a4d8c166893d16b062b6",
+      "settingsHash": "441db468eba77e3c9c9ce1873afdfb12c786ac630a770938c5e801a0c6e73e87",
+      "hash": "ea5a362af3c850d1aacaf371591cd20f8067507146d5d3b986db28d4f1838b05",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    },
+    "/images/thumbnails/welcome-border-with-kalash-and-lamps.webp": {
+      "slug": "welcome-border-with-kalash-and-lamps",
+      "source": "festivals/welcome-border-with-kalash-and-lamps.svg",
+      "sourceHash": "221388c89ba9c464ae27748fc79d9165ffbfc9caa4d862e1ff54a5ff79920fac",
+      "settingsHash": "3c2da5941f58d8718cffa6d567d466cc41110fb8a983c7c6d7c62c11b9d37e4e",
+      "hash": "70f553123f33c658b4b34cee229e196c7e68912dcee7f9277d8aea97853e5a3a",
+      "width": 600,
+      "height": 300,
+      "watermarked": true
+    },
+    "/images/thumbnails/woven-twenty.webp": {
+      "slug": "woven-twenty",
+      "source": "kolams/woven-twenty.svg",
+      "sourceHash": "6bd0f23d30c5732683f6804e95ca9a627fcdd6b1fbab0179e6a434b96b2daade",
+      "settingsHash": "b44364de8c48fba9e9e330bb320cf2183c91f24d59f2d7b65d55c7a6b952854d",
+      "hash": "bca8316971f7ea9845f6113f76f3221572aac3094a3cac7be8ade7574971224a",
+      "width": 600,
+      "height": 600,
+      "watermarked": true
+    }
+  }
+}

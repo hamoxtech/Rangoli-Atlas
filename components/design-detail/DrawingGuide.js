@@ -78,8 +78,8 @@ export default function DrawingGuide({ guide, title, dots }) {
 
         {guide.source === "generated" && (
           <p className="mt-10 max-w-prose text-sm leading-relaxed text-ink-muted">
-            These diagrams are traced from the design&rsquo;s own line, so every stage matches the finished artwork.
-            The new part of the line is shown in red, the part already drawn in grey.
+            These diagrams are drawn from the design&rsquo;s own lines, so every stage matches the finished artwork.
+            The new lines in each step are shown in red, the ones already drawn in grey.
           </p>
         )}
       </Container>

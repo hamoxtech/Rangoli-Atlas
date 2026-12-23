@@ -3,15 +3,15 @@
     "slug": "beginner",
     "name": "Easy designs for beginners",
     "title": "Easy {kind} designs for beginners",
-    "description": "Small grids and short lines you can finish in one sitting, picked for anyone drawing their first designs.",
+    "description": "Small grids, short lines and simple shapes you can finish in one sitting, picked for anyone drawing their first designs.",
     "intro": [
-      "Every design here is rated Beginner: a small dot grid, a line you can follow without losing your place, and no more than a few loops. They are the designs to learn the rhythm of the hand on, before moving to larger grids.",
-      "Each one has its dot grid and a step-by-step guide, so you can see how the line is built before you start."
+      "Every design here is rated Beginner: a small dot grid with lines you can follow without losing your place, or a colour design built from a few large shapes. They are the designs to learn the rhythm of the hand on.",
+      "Dot-grid designs come with their dot grid and a step-by-step guide, so you can see how the lines are built before you start. Colour designs list the colours they use."
     ],
     "tips": [
-      "Practise on paper first. Mark the dots in pencil, then trace the line with a pen.",
-      "Keep the dots evenly spaced. Uneven spacing is the most common reason a curve will not close.",
-      "Draw slowly around each dot and keep the same distance from it all the way round.",
+      "Practise on paper first. Mark the dots in pencil, then trace the lines with a pen.",
+      "Keep the dots evenly spaced. Uneven spacing is the most common reason a pattern will not line up.",
+      "For colour designs, draw every outline first, then fill the largest shapes before the small ones.",
       "When a design feels easy, move to the next grid size up in the same style."
     ],
     "match": {
@@ -22,15 +22,15 @@
     "slug": "advanced",
     "name": "Advanced designs",
     "title": "Advanced {kind} designs",
-    "description": "Large grids and long, unbroken lines for when the beginner designs feel easy: patience and a steady hand required.",
+    "description": "Large grids, long lines and many-layered colour designs for when the beginner designs feel easy: patience and a steady hand required.",
     "intro": [
-      "Every design here is rated Advanced. The grids are large, the lines are long, and most are drawn as a single continuous line that must close exactly where it began.",
-      "Each has its dot grid and a step-by-step guide. Study the guide before you start, and expect to practise on paper more than once."
+      "Every design here is rated Advanced: large dot grids with long lines, or colour designs with many rings and fine detail.",
+      "Dot-grid designs have their dot grid and a step-by-step guide. Study the guide before you start, and expect to practise on paper more than once."
     ],
     "tips": [
       "Place every dot before drawing any line, and count each row against the dot grid.",
-      "Work outwards from one corner or the centre, and do not lift your hand mid-curve.",
-      "If a line will not close, the dot spacing has usually drifted: recheck the rows nearest the gap."
+      "Work outwards from the centre, finishing one ring before starting the next.",
+      "If a line will not close or a ring looks lopsided, the spacing has usually drifted: recheck the part nearest the gap."
     ],
     "match": {
       "difficulty": "advanced"
@@ -40,19 +40,47 @@
     "slug": "festival",
     "name": "Festival designs",
     "title": "Festival {kind} designs",
-    "description": "Designs suited to festival mornings: Pongal, Diwali, Tamil New Year, Navaratri and Karthigai Deepam.",
+    "description": "Designs suited to festival days: Pongal and Mattu Pongal, Diwali, Onam, Tamil New Year, Navaratri and Karthigai Deepam.",
     "intro": [
-      "Festivals are when the threshold gets its largest and most careful designs. These are the designs in the atlas suited to festival days, from harvest mornings at Pongal to the lamps of Diwali and Karthigai Deepam.",
-      "Larger grids take longer, so many families set out the dots the evening before and draw the line at dawn."
+      "Festivals are when the threshold gets its largest and most careful designs. These are the designs in the atlas suited to festival days: the Pongal pot and decorated cattle at harvest, pookalam for Onam, and lamps for Diwali and Karthigai Deepam.",
+      "Larger designs take longer, so plan the space the evening before and draw in the morning."
     ],
     "tips": [
-      "Choose the grid size by the space you have: count how many dots fit across the doorway at your usual spacing.",
-      "Coloured designs work well for festivals. Draw the white line first, then add colour loop by loop.",
+      "Choose the size by the space you have: measure the doorway before you start.",
+      "For colour designs, draw every outline in white first, then fill the colours from the centre outwards.",
       "Leave room around the design for lamps or flowers if you plan to add them."
     ],
     "match": {
       "occasionKind": "festival"
-    }
+    },
+    "featured": true,
+    "subgroups": [
+      {
+        "occasion": "pongal"
+      },
+      {
+        "occasion": "mattu-pongal"
+      },
+      {
+        "occasion": "diwali"
+      },
+      {
+        "occasion": "karthigai-deepam"
+      },
+      {
+        "occasion": "onam"
+      },
+      {
+        "occasion": "tamil-new-year"
+      },
+      {
+        "occasion": "navaratri"
+      },
+      {
+        "occasion": "ganesh-chaturthi"
+      }
+    ],
+    "cover": "cow-and-calf"
   },
   {
     "slug": "seasonal",
@@ -69,26 +97,198 @@
   },
   {
     "slug": "geometric",
-    "name": "Geometric designs",
-    "title": "Geometric {kind} designs",
-    "description": "Designs built from lines, grids and symmetry rather than pictures.",
+    "name": "Geometric and mandala designs",
+    "title": "Geometric and mandala {kind} designs",
+    "description": "Designs built from lines, stars, bands and symmetry, from dot-grid kolams to many-ringed mandalas.",
     "intro": [
-      "Geometric designs are built from the grid itself: lines, loops and symmetry, with no flowers or figures."
+      "Geometric designs are built from symmetry: lines between dots, stars, bands of triangles and rings. Mandalas grow ring by ring around a centre. Some colour designs here also have petals; what they share is a geometric structure."
     ],
     "match": {
       "motif": "geometric"
-    }
+    },
+    "featured": true,
+    "subgroups": [
+      {
+        "category": "sikku-kolam"
+      },
+      {
+        "collection": "ner-pulli"
+      },
+      {
+        "collection": "idukku-pulli"
+      },
+      {
+        "collection": "mandala"
+      }
+    ],
+    "cover": "marigold-lotus-mandala"
   },
   {
     "slug": "floral",
-    "name": "Floral designs",
-    "title": "Floral {kind} designs",
-    "description": "Designs built around flowers, petals and vines.",
+    "name": "Floral designs and decorations",
+    "title": "Floral {kind} designs and decorations",
+    "description": "Flowers in every form: petal rangoli and pookalam, flower borders, urlis of floating flowers, torans and wedding entrances.",
     "intro": [
-      "Floral designs take their shapes from flowers, petals and vines, freehand or on a dot grid."
+      "Designs built around flowers, petals and vines, drawn in powder, laid in petals as a pookalam, or arranged as real flowers: urlis, floating flowers and torans for the entrance."
     ],
     "match": {
       "motif": "floral"
+    },
+    "featured": true,
+    "subgroups": [
+      {
+        "category": "pookalam"
+      },
+      {
+        "collection": "flower-borders"
+      },
+      {
+        "collection": "urli"
+      },
+      {
+        "collection": "floating-flowers"
+      },
+      {
+        "collection": "torans"
+      },
+      {
+        "collection": "wedding-entrance"
+      }
+    ],
+    "cover": "swirling-petal-pookalam"
+  },
+  {
+    "slug": "ner-pulli",
+    "name": "Ner pulli kolam",
+    "title": "Ner pulli {kind} designs",
+    "description": "Kolam on dots set in straight rows and columns, the most common dot arrangement.",
+    "intro": [
+      "In ner pulli (\"straight dots\") kolam the dots sit in straight rows and columns, either as a square or set out as a diamond. Each dot has neighbours across, down and on the diagonals, so lines can run in eight directions.",
+      "Each design shows its dot grid, so you can count the rows before you start."
+    ],
+    "match": {
+      "arrangement": "ner-pulli"
+    }
+  },
+  {
+    "slug": "idukku-pulli",
+    "name": "Idukku pulli kolam",
+    "title": "Idukku pulli {kind} designs",
+    "description": "Kolam on staggered dots: every other row shifted by half a space.",
+    "intro": [
+      "In idukku pulli (\"dots in between\") kolam every other row of dots is shifted by half a space, so each dot sits in a gap of the row above. Each dot then has six neighbours, and lines meet at sixty degrees: hexagons, triangles and six-pointed stars come naturally.",
+      "Setting out the dots is the hard part. Mark the longest row first, then place each shorter row in the gaps."
+    ],
+    "match": {
+      "arrangement": "idukku-pulli"
+    }
+  },
+  {
+    "slug": "mandala",
+    "name": "Mandala rangoli",
+    "title": "Mandala {kind} designs",
+    "description": "Circular designs built ring by ring around a centre, with many layers.",
+    "intro": [
+      "A mandala rangoli grows outwards from its centre in concentric rings: petals, stars, bands and dots, each ring repeating evenly all the way round. The designs here have seven or more rings."
+    ],
+    "match": {
+      "motif": "mandala"
+    }
+  },
+  {
+    "slug": "peacock",
+    "name": "Peacock rangoli",
+    "title": "Peacock {kind} designs",
+    "description": "Rangoli with peacocks: fanned tails of eye-feathers in greens and blues.",
+    "intro": [
+      "The peacock is one of the best-loved rangoli motifs, its tail giving a reason for rich greens, blues and golds. Draw the body and neck first, then the tail feathers one by one from the body outwards."
+    ],
+    "match": {
+      "motif": "peacock"
+    }
+  },
+  {
+    "slug": "lamps",
+    "name": "Lamp designs",
+    "title": "{kind} designs with lamps",
+    "description": "Designs with lit clay lamps (diyas), for festivals of light.",
+    "intro": [
+      "Lamps belong to the festivals of light, Diwali and Karthigai Deepam. In these designs the lamps are part of the drawing, so they can stand alone or be placed beside real lamps."
+    ],
+    "match": {
+      "motif": "lamp"
+    }
+  },
+  {
+    "slug": "birds",
+    "name": "Bird rangoli",
+    "title": "Bird {kind} designs",
+    "description": "Rangoli with birds: peacocks, parrots and swans.",
+    "intro": [
+      "Birds are among the most loved rangoli motifs: the peacock for its tail, the parrot for its green and red, and the swan (hamsa) gliding on water. Draw the body first, then the wings and tail, and the eye last."
+    ],
+    "match": {
+      "motif": "bird"
+    }
+  },
+  {
+    "slug": "flower-borders",
+    "name": "Flower borders",
+    "title": "Flower borders",
+    "description": "Wide borders of marigolds, lotuses, roses and jasmine for steps, doorways and the edge of a larger design.",
+    "intro": [
+      "A flower border repeats one or two flowers along a line. Repeat it along a step, a doorway or around a larger rangoli; keep the flowers the same size and evenly spaced."
+    ],
+    "match": {
+      "tag": "flower-border"
+    }
+  },
+  {
+    "slug": "urli",
+    "name": "Urli decorations",
+    "title": "Urli decorations",
+    "description": "Brass urlis of water with floating flowers, petals and lamps.",
+    "intro": [
+      "An urli is a wide, shallow brass bowl. Filled with water, it holds floating flowers, petals or lamps at an entrance or in a courtyard. These illustrations show arrangements to plan from."
+    ],
+    "match": {
+      "tag": "urli"
+    }
+  },
+  {
+    "slug": "floating-flowers",
+    "name": "Floating flowers",
+    "title": "Floating flower arrangements",
+    "description": "Flowers and lamps floating in water: urlis and round bowls.",
+    "intro": [
+      "Flower heads cut short float level on still water. Space them evenly, float the largest first, and leave water showing between them."
+    ],
+    "match": {
+      "tag": "floating-flowers"
+    }
+  },
+  {
+    "slug": "torans",
+    "name": "Torans",
+    "title": "Torans for the doorway",
+    "description": "Strings of mango leaves and marigolds hung across the top of a door.",
+    "intro": [
+      "A toran hangs across the top of a doorway: mango leaves on a cord, often with marigolds between them or strings of marigolds below."
+    ],
+    "match": {
+      "tag": "toran"
+    }
+  },
+  {
+    "slug": "wedding-entrance",
+    "name": "Wedding entrance designs",
+    "title": "Wedding entrance designs",
+    "description": "Rangoli, torans, kalash and urlis for the entrance on a wedding or ceremony day.",
+    "intro": [
+      "For a wedding or other ceremony, the entrance is decorated together: a toran over the door, a kalash or urli beside it, and a rangoli at the threshold. These designs can be combined."
+    ],
+    "match": {
+      "tag": "wedding-entrance"
     }
   },
   {

@@ -169,9 +169,9 @@ await check("share: without a share sheet, copies the link and says so", async (
 await check("download: names the file after the design and serves the artwork", async () => {
   await open(`${BASE}/kolam/${a.slug}`);
   const link = await evaluate(`(() => { const l = [...document.querySelectorAll('main a[download]')].find(l => l.textContent.includes('Download')); return { href: l.getAttribute('href'), file: l.getAttribute('download'), label: l.textContent.trim() }; })()`);
-  eq(link, { href: a.artwork.src, file: `${a.slug}.svg`, label: "Download SVG" }, "download link");
+  eq(link, { href: a.download.src, file: `${a.slug}.png`, label: "Download PNG" }, "download link");
   const response = await fetch(BASE + link.href);
-  eq([response.status, response.headers.get("content-type")?.split(";")[0]], [200, "image/svg+xml"], "file served");
+  eq([response.status, response.headers.get("content-type")?.split(";")[0]], [200, "image/png"], "file served");
 });
 
 await check("Saved designs: lists what was saved, updates when removed, then shows the empty state", async () => {

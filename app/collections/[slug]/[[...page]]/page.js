@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import SubgroupLinks from "@/components/ui/SubgroupLinks";
 import DesignGrid from "@/components/designs/DesignGrid";
 import Container from "@/components/ui/Container";
 import JsonLd from "@/components/ui/JsonLd";
@@ -7,6 +8,7 @@ import PageHeader from "@/components/ui/PageHeader";
 import Pagination from "@/components/ui/Pagination";
 import { pageSegments, paginate, pagePath, pageSuffix, parsePageSegment } from "@/lib/pagination";
 import {
+  getCollectionSubgroups,
   getCollection,
   getCollections,
   linksWithin,
@@ -37,7 +39,7 @@ export async function generateMetadata({ params }) {
   const { pages } = paginate(collection.designs, page);
   return pageMetadata({
     title: `${collection.title}${pageSuffix(page, pages)}`,
-    description: withCount(collection.description, collection.count) + (page > 1 ? ` Page ${page} of ${pages}.` : ""),
+    description: withCount(collection.description, collection.count, "designs", page > 1 ? 145 : 160) + (page > 1 ? ` Page ${page} of ${pages}.` : ""),
     path: pagePath(basePath, page),
     image: designShareImage(collection.designs[0]),
   });
@@ -77,6 +79,7 @@ export default async function CollectionPage({ params }) {
           <Pagination basePath={path} page={page} pages={current.pages} label={`${collection.name} pages`} />
         </section>
         <aside className="space-y-10 lg:col-span-4">
+          <SubgroupLinks id="part-links" title="Inside this collection" groups={getCollectionSubgroups(collection)} />
           {collection.tips?.length > 0 && (
             <section aria-labelledby="tips-heading">
               <h2 id="tips-heading" className="text-2xl">Tips</h2>

@@ -738,5 +738,935 @@
         }
       }
     ]
+  },
+  "nine-dot-square-and-diamond": {
+    "source": "generated",
+    "dotGrid": {
+      "src": "/artwork/guides/nine-dot-square-and-diamond/grid.svg",
+      "width": 600,
+      "height": 600,
+      "alt": "Dot grid of 9 dots in 3 rows of 3, with no lines drawn",
+      "caption": "Mark 9 dots in 3 rows of 3. Keep the spacing even: every line joins two neighbouring dots."
+    },
+    "steps": [
+      {
+        "title": "Small diamond around the centre dot",
+        "body": "Join neighbouring dots to draw a small diamond around the centre dot: 4 straight lines.",
+        "image": {
+          "src": "/artwork/guides/nine-dot-square-and-diamond/step-1.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 1: a small diamond around the centre dot drawn in red"
+        }
+      },
+      {
+        "title": "Small square around the centre dot",
+        "body": "Join neighbouring dots to draw a small square around the centre dot: 8 straight lines, shown in red, with earlier lines in grey. That completes all 12 lines on the 9 dots.",
+        "image": {
+          "src": "/artwork/guides/nine-dot-square-and-diamond/step-2.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 2: a small square around the centre dot drawn in red, earlier lines in grey"
+        }
+      }
+    ]
+  },
+  "twenty-five-dot-framed-diamond": {
+    "source": "generated",
+    "dotGrid": {
+      "src": "/artwork/guides/twenty-five-dot-framed-diamond/grid.svg",
+      "width": 600,
+      "height": 600,
+      "alt": "Dot grid of 25 dots in 5 rows of 5, with no lines drawn",
+      "caption": "Mark 25 dots in 5 rows of 5. Keep the spacing even: every line joins two neighbouring dots."
+    },
+    "steps": [
+      {
+        "title": "Small diamond around the centre dot",
+        "body": "Join neighbouring dots to draw a small diamond around the centre dot: 4 straight lines.",
+        "image": {
+          "src": "/artwork/guides/twenty-five-dot-framed-diamond/step-1.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 1: a small diamond around the centre dot drawn in red"
+        }
+      },
+      {
+        "title": "Square frame two dots out",
+        "body": "Join neighbouring dots to draw a square frame two dots out: 16 straight lines, shown in red, with earlier lines in grey.",
+        "image": {
+          "src": "/artwork/guides/twenty-five-dot-framed-diamond/step-2.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 2: a square frame two dots out drawn in red, earlier lines in grey"
+        }
+      },
+      {
+        "title": "Four diagonal rays towards the corners",
+        "body": "Join neighbouring dots to draw four diagonal rays towards the corners: 4 straight lines, shown in red, with earlier lines in grey.",
+        "image": {
+          "src": "/artwork/guides/twenty-five-dot-framed-diamond/step-3.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 3: four diagonal rays towards the corners drawn in red, earlier lines in grey"
+        }
+      },
+      {
+        "title": "Pointed tips on the four arms",
+        "body": "Join neighbouring dots to draw pointed tips on the four arms: 8 straight lines, shown in red, with earlier lines in grey. That completes all 32 lines on the 25 dots.",
+        "image": {
+          "src": "/artwork/guides/twenty-five-dot-framed-diamond/step-4.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 4: pointed tips on the four arms drawn in red, earlier lines in grey"
+        }
+      }
+    ]
+  },
+  "twenty-five-dot-cross-and-petals": {
+    "source": "generated",
+    "dotGrid": {
+      "src": "/artwork/guides/twenty-five-dot-cross-and-petals/grid.svg",
+      "width": 600,
+      "height": 600,
+      "alt": "Dot grid of 25 dots in 5 rows of 5, with no lines drawn",
+      "caption": "Mark 25 dots in 5 rows of 5. Keep the spacing even: every line joins two neighbouring dots."
+    },
+    "steps": [
+      {
+        "title": "Cross through the centre",
+        "body": "Join neighbouring dots to draw a cross through the centre: 8 straight lines.",
+        "image": {
+          "src": "/artwork/guides/twenty-five-dot-cross-and-petals/step-1.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 1: a cross through the centre drawn in red"
+        }
+      },
+      {
+        "title": "Small diamond at each corner",
+        "body": "Join neighbouring dots to draw a small diamond at each corner: 16 straight lines, shown in red, with earlier lines in grey.",
+        "image": {
+          "src": "/artwork/guides/twenty-five-dot-cross-and-petals/step-2.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 2: a small diamond at each corner drawn in red, earlier lines in grey"
+        }
+      },
+      {
+        "title": "Square frame two dots out",
+        "body": "Join neighbouring dots to draw a square frame two dots out: 16 straight lines, shown in red, with earlier lines in grey. That completes all 40 lines on the 25 dots.",
+        "image": {
+          "src": "/artwork/guides/twenty-five-dot-cross-and-petals/step-3.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 3: a square frame two dots out drawn in red, earlier lines in grey"
+        }
+      }
+    ]
+  },
+  "forty-nine-dot-crown": {
+    "source": "generated",
+    "dotGrid": {
+      "src": "/artwork/guides/forty-nine-dot-crown/grid.svg",
+      "width": 600,
+      "height": 600,
+      "alt": "Dot grid of 49 dots in 7 rows of 7, with no lines drawn",
+      "caption": "Mark 49 dots in 7 rows of 7. Keep the spacing even: every line joins two neighbouring dots."
+    },
+    "steps": [
+      {
+        "title": "Small square around the centre dot",
+        "body": "Join neighbouring dots to draw a small square around the centre dot: 8 straight lines.",
+        "image": {
+          "src": "/artwork/guides/forty-nine-dot-crown/step-1.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 1: a small square around the centre dot drawn in red"
+        }
+      },
+      {
+        "title": "Diamond two dots out",
+        "body": "Join neighbouring dots to draw a diamond two dots out: 8 straight lines, shown in red, with earlier lines in grey.",
+        "image": {
+          "src": "/artwork/guides/forty-nine-dot-crown/step-2.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 2: a diamond two dots out drawn in red, earlier lines in grey"
+        }
+      },
+      {
+        "title": "Four arms reaching outwards",
+        "body": "Join neighbouring dots to draw four arms reaching outwards: 4 straight lines, shown in red, with earlier lines in grey.",
+        "image": {
+          "src": "/artwork/guides/forty-nine-dot-crown/step-3.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 3: four arms reaching outwards drawn in red, earlier lines in grey"
+        }
+      },
+      {
+        "title": "Zigzag border",
+        "body": "Join neighbouring dots to draw a zigzag border: 20 straight lines, shown in red, with earlier lines in grey. That completes all 40 lines on the 49 dots.",
+        "image": {
+          "src": "/artwork/guides/forty-nine-dot-crown/step-4.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 4: a zigzag border drawn in red, earlier lines in grey"
+        }
+      }
+    ]
+  },
+  "forty-nine-dot-side-diamonds": {
+    "source": "generated",
+    "dotGrid": {
+      "src": "/artwork/guides/forty-nine-dot-side-diamonds/grid.svg",
+      "width": 600,
+      "height": 600,
+      "alt": "Dot grid of 49 dots in 7 rows of 7, with no lines drawn",
+      "caption": "Mark 49 dots in 7 rows of 7. Keep the spacing even: every line joins two neighbouring dots."
+    },
+    "steps": [
+      {
+        "title": "Small square around the centre dot",
+        "body": "Join neighbouring dots to draw a small square around the centre dot: 8 straight lines.",
+        "image": {
+          "src": "/artwork/guides/forty-nine-dot-side-diamonds/step-1.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 1: a small square around the centre dot drawn in red"
+        }
+      },
+      {
+        "title": "Small diamond on each side",
+        "body": "Join neighbouring dots to draw a small diamond on each side: 16 straight lines, shown in red, with earlier lines in grey.",
+        "image": {
+          "src": "/artwork/guides/forty-nine-dot-side-diamonds/step-2.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 2: a small diamond on each side drawn in red, earlier lines in grey"
+        }
+      },
+      {
+        "title": "Diagonal rays from the centre",
+        "body": "Join neighbouring dots to draw diagonal rays from the centre: 12 straight lines, shown in red, with earlier lines in grey.",
+        "image": {
+          "src": "/artwork/guides/forty-nine-dot-side-diamonds/step-3.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 3: diagonal rays from the centre drawn in red, earlier lines in grey"
+        }
+      },
+      {
+        "title": "Diamond three dots out",
+        "body": "Join neighbouring dots to draw a diamond three dots out: 4 straight lines, shown in red, with earlier lines in grey. That completes all 40 lines on the 49 dots.",
+        "image": {
+          "src": "/artwork/guides/forty-nine-dot-side-diamonds/step-4.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 4: a diamond three dots out drawn in red, earlier lines in grey"
+        }
+      }
+    ]
+  },
+  "eighty-one-dot-star-lattice": {
+    "source": "generated",
+    "dotGrid": {
+      "src": "/artwork/guides/eighty-one-dot-star-lattice/grid.svg",
+      "width": 600,
+      "height": 600,
+      "alt": "Dot grid of 81 dots in 9 rows of 9, with no lines drawn",
+      "caption": "Mark 81 dots in 9 rows of 9. Keep the spacing even: every line joins two neighbouring dots."
+    },
+    "steps": [
+      {
+        "title": "Small diamond around the centre dot",
+        "body": "Join neighbouring dots to draw a small diamond around the centre dot: 4 straight lines.",
+        "image": {
+          "src": "/artwork/guides/eighty-one-dot-star-lattice/step-1.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 1: a small diamond around the centre dot drawn in red"
+        }
+      },
+      {
+        "title": "Four arms reaching outwards",
+        "body": "Join neighbouring dots to draw four arms reaching outwards: 12 straight lines, shown in red, with earlier lines in grey.",
+        "image": {
+          "src": "/artwork/guides/eighty-one-dot-star-lattice/step-2.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 2: four arms reaching outwards drawn in red, earlier lines in grey"
+        }
+      },
+      {
+        "title": "Diamond three dots out",
+        "body": "Join neighbouring dots to draw a diamond three dots out: 12 straight lines, shown in red, with earlier lines in grey.",
+        "image": {
+          "src": "/artwork/guides/eighty-one-dot-star-lattice/step-3.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 3: a diamond three dots out drawn in red, earlier lines in grey"
+        }
+      },
+      {
+        "title": "Four diagonal rays towards the corners",
+        "body": "Join neighbouring dots to draw four diagonal rays towards the corners: 8 straight lines, shown in red, with earlier lines in grey.",
+        "image": {
+          "src": "/artwork/guides/eighty-one-dot-star-lattice/step-4.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 4: four diagonal rays towards the corners drawn in red, earlier lines in grey"
+        }
+      },
+      {
+        "title": "Square frame four dots out",
+        "body": "Join neighbouring dots to draw a square frame four dots out: 32 straight lines, shown in red, with earlier lines in grey. That completes all 68 lines on the 81 dots.",
+        "image": {
+          "src": "/artwork/guides/eighty-one-dot-star-lattice/step-5.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 5: a square frame four dots out drawn in red, earlier lines in grey"
+        }
+      }
+    ]
+  },
+  "eighty-one-dot-corner-squares": {
+    "source": "generated",
+    "dotGrid": {
+      "src": "/artwork/guides/eighty-one-dot-corner-squares/grid.svg",
+      "width": 600,
+      "height": 600,
+      "alt": "Dot grid of 81 dots in 9 rows of 9, with no lines drawn",
+      "caption": "Mark 81 dots in 9 rows of 9. Keep the spacing even: every line joins two neighbouring dots."
+    },
+    "steps": [
+      {
+        "title": "Small diamond around the centre dot",
+        "body": "Join neighbouring dots to draw a small diamond around the centre dot: 4 straight lines.",
+        "image": {
+          "src": "/artwork/guides/eighty-one-dot-corner-squares/step-1.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 1: a small diamond around the centre dot drawn in red"
+        }
+      },
+      {
+        "title": "Square frame two dots out",
+        "body": "Join neighbouring dots to draw a square frame two dots out: 16 straight lines, shown in red, with earlier lines in grey.",
+        "image": {
+          "src": "/artwork/guides/eighty-one-dot-corner-squares/step-2.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 2: a square frame two dots out drawn in red, earlier lines in grey"
+        }
+      },
+      {
+        "title": "Square in each corner",
+        "body": "Join neighbouring dots to draw a square in each corner: 16 straight lines, shown in red, with earlier lines in grey.",
+        "image": {
+          "src": "/artwork/guides/eighty-one-dot-corner-squares/step-3.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 3: a square in each corner drawn in red, earlier lines in grey"
+        }
+      },
+      {
+        "title": "Diamond four dots out",
+        "body": "Join neighbouring dots to draw a diamond four dots out: 16 straight lines, shown in red, with earlier lines in grey.",
+        "image": {
+          "src": "/artwork/guides/eighty-one-dot-corner-squares/step-4.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 4: a diamond four dots out drawn in red, earlier lines in grey"
+        }
+      },
+      {
+        "title": "Four arms reaching outwards",
+        "body": "Join neighbouring dots to draw four arms reaching outwards: 8 straight lines, shown in red, with earlier lines in grey. That completes all 60 lines on the 81 dots.",
+        "image": {
+          "src": "/artwork/guides/eighty-one-dot-corner-squares/step-5.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 5: four arms reaching outwards drawn in red, earlier lines in grey"
+        }
+      }
+    ]
+  },
+  "twenty-five-dot-diamond-cross": {
+    "source": "generated",
+    "dotGrid": {
+      "src": "/artwork/guides/twenty-five-dot-diamond-cross/grid.svg",
+      "width": 600,
+      "height": 600,
+      "alt": "Dot grid of 25 dots in rows of 1, 3, 5, 7, 5, 3 and 1, with no lines drawn",
+      "caption": "Mark 25 dots in rows of 1, 3, 5, 7, 5, 3 and 1. Keep the spacing even: every line joins two neighbouring dots."
+    },
+    "steps": [
+      {
+        "title": "Small diamond around the centre dot",
+        "body": "Join neighbouring dots to draw a small diamond around the centre dot: 4 straight lines.",
+        "image": {
+          "src": "/artwork/guides/twenty-five-dot-diamond-cross/step-1.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 1: a small diamond around the centre dot drawn in red"
+        }
+      },
+      {
+        "title": "Four arms reaching outwards",
+        "body": "Join neighbouring dots to draw four arms reaching outwards: 8 straight lines, shown in red, with earlier lines in grey.",
+        "image": {
+          "src": "/artwork/guides/twenty-five-dot-diamond-cross/step-2.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 2: four arms reaching outwards drawn in red, earlier lines in grey"
+        }
+      },
+      {
+        "title": "Diamond three dots out",
+        "body": "Join neighbouring dots to draw a diamond three dots out: 12 straight lines, shown in red, with earlier lines in grey. That completes all 24 lines on the 25 dots.",
+        "image": {
+          "src": "/artwork/guides/twenty-five-dot-diamond-cross/step-3.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 3: a diamond three dots out drawn in red, earlier lines in grey"
+        }
+      }
+    ]
+  },
+  "forty-one-dot-nested-diamonds": {
+    "source": "generated",
+    "dotGrid": {
+      "src": "/artwork/guides/forty-one-dot-nested-diamonds/grid.svg",
+      "width": 600,
+      "height": 600,
+      "alt": "Dot grid of 41 dots in rows of 1, 3, 5, 7, 9, 7, 5, 3 and 1, with no lines drawn",
+      "caption": "Mark 41 dots in rows of 1, 3, 5, 7, 9, 7, 5, 3 and 1. Keep the spacing even: every line joins two neighbouring dots."
+    },
+    "steps": [
+      {
+        "title": "Small square around the centre dot",
+        "body": "Join neighbouring dots to draw a small square around the centre dot: 8 straight lines.",
+        "image": {
+          "src": "/artwork/guides/forty-one-dot-nested-diamonds/step-1.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 1: a small square around the centre dot drawn in red"
+        }
+      },
+      {
+        "title": "Diamond two dots out",
+        "body": "Join neighbouring dots to draw a diamond two dots out: 8 straight lines, shown in red, with earlier lines in grey.",
+        "image": {
+          "src": "/artwork/guides/forty-one-dot-nested-diamonds/step-2.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 2: a diamond two dots out drawn in red, earlier lines in grey"
+        }
+      },
+      {
+        "title": "Four diagonal rays towards the corners",
+        "body": "Join neighbouring dots to draw four diagonal rays towards the corners: 4 straight lines, shown in red, with earlier lines in grey.",
+        "image": {
+          "src": "/artwork/guides/forty-one-dot-nested-diamonds/step-3.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 3: four diagonal rays towards the corners drawn in red, earlier lines in grey"
+        }
+      },
+      {
+        "title": "Diamond four dots out",
+        "body": "Join neighbouring dots to draw a diamond four dots out: 16 straight lines, shown in red, with earlier lines in grey.",
+        "image": {
+          "src": "/artwork/guides/forty-one-dot-nested-diamonds/step-4.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 4: a diamond four dots out drawn in red, earlier lines in grey"
+        }
+      },
+      {
+        "title": "Four arms reaching outwards",
+        "body": "Join neighbouring dots to draw four arms reaching outwards: 8 straight lines, shown in red, with earlier lines in grey. That completes all 44 lines on the 41 dots.",
+        "image": {
+          "src": "/artwork/guides/forty-one-dot-nested-diamonds/step-5.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 5: four arms reaching outwards drawn in red, earlier lines in grey"
+        }
+      }
+    ]
+  },
+  "sixty-one-dot-diamond-star": {
+    "source": "generated",
+    "dotGrid": {
+      "src": "/artwork/guides/sixty-one-dot-diamond-star/grid.svg",
+      "width": 600,
+      "height": 600,
+      "alt": "Dot grid of 61 dots in rows of 1, 3, 5, 7, 9, 11, 9, 7, 5, 3 and 1, with no lines drawn",
+      "caption": "Mark 61 dots in rows of 1, 3, 5, 7, 9, 11, 9, 7, 5, 3 and 1. Keep the spacing even: every line joins two neighbouring dots."
+    },
+    "steps": [
+      {
+        "title": "Small diamond at each corner",
+        "body": "Join neighbouring dots to draw a small diamond at each corner: 16 straight lines.",
+        "image": {
+          "src": "/artwork/guides/sixty-one-dot-diamond-star/step-1.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 1: a small diamond at each corner drawn in red"
+        }
+      },
+      {
+        "title": "Square frame two dots out",
+        "body": "Join neighbouring dots to draw a square frame two dots out: 16 straight lines, shown in red, with earlier lines in grey.",
+        "image": {
+          "src": "/artwork/guides/sixty-one-dot-diamond-star/step-2.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 2: a square frame two dots out drawn in red, earlier lines in grey"
+        }
+      },
+      {
+        "title": "Four arms reaching outwards",
+        "body": "Join neighbouring dots to draw four arms reaching outwards: 12 straight lines, shown in red, with earlier lines in grey.",
+        "image": {
+          "src": "/artwork/guides/sixty-one-dot-diamond-star/step-3.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 3: four arms reaching outwards drawn in red, earlier lines in grey"
+        }
+      },
+      {
+        "title": "Small diamond on each side",
+        "body": "Join neighbouring dots to draw a small diamond on each side: 16 straight lines, shown in red, with earlier lines in grey.",
+        "image": {
+          "src": "/artwork/guides/sixty-one-dot-diamond-star/step-4.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 4: a small diamond on each side drawn in red, earlier lines in grey"
+        }
+      },
+      {
+        "title": "Diamond five dots out",
+        "body": "Join neighbouring dots to draw a diamond five dots out: 20 straight lines, shown in red, with earlier lines in grey. That completes all 80 lines on the 61 dots.",
+        "image": {
+          "src": "/artwork/guides/sixty-one-dot-diamond-star/step-5.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 5: a diamond five dots out drawn in red, earlier lines in grey"
+        }
+      }
+    ]
+  },
+  "nineteen-dot-hexagon-arms": {
+    "source": "generated",
+    "dotGrid": {
+      "src": "/artwork/guides/nineteen-dot-hexagon-arms/grid.svg",
+      "width": 600,
+      "height": 600,
+      "alt": "Dot grid of 19 dots in rows of 3, 4, 5, 4 and 3, every other row shifted by half a space, with no lines drawn",
+      "caption": "Mark 19 dots in rows of 3, 4, 5, 4 and 3, shifting every other row by half a space so each dot sits in a gap of the row above. Keep the spacing even: every line joins two neighbouring dots."
+    },
+    "steps": [
+      {
+        "title": "Small hexagon around the centre dot",
+        "body": "Join neighbouring dots to draw a small hexagon around the centre dot: 6 straight lines.",
+        "image": {
+          "src": "/artwork/guides/nineteen-dot-hexagon-arms/step-1.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 1: a small hexagon around the centre dot drawn in red"
+        }
+      },
+      {
+        "title": "Six arms reaching outwards",
+        "body": "Join neighbouring dots to draw six arms reaching outwards: 6 straight lines, shown in red, with earlier lines in grey.",
+        "image": {
+          "src": "/artwork/guides/nineteen-dot-hexagon-arms/step-2.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 2: six arms reaching outwards drawn in red, earlier lines in grey"
+        }
+      },
+      {
+        "title": "Pointed tips on the six arms",
+        "body": "Join neighbouring dots to draw pointed tips on the six arms: 12 straight lines, shown in red, with earlier lines in grey. That completes all 24 lines on the 19 dots.",
+        "image": {
+          "src": "/artwork/guides/nineteen-dot-hexagon-arms/step-3.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 3: pointed tips on the six arms drawn in red, earlier lines in grey"
+        }
+      }
+    ]
+  },
+  "nineteen-dot-six-pointed-star": {
+    "source": "generated",
+    "dotGrid": {
+      "src": "/artwork/guides/nineteen-dot-six-pointed-star/grid.svg",
+      "width": 600,
+      "height": 600,
+      "alt": "Dot grid of 19 dots in rows of 3, 4, 5, 4 and 3, every other row shifted by half a space, with no lines drawn",
+      "caption": "Mark 19 dots in rows of 3, 4, 5, 4 and 3, shifting every other row by half a space so each dot sits in a gap of the row above. Keep the spacing even: every line joins two neighbouring dots."
+    },
+    "steps": [
+      {
+        "title": "Six-pointed star of two interlaced triangles",
+        "body": "Join neighbouring dots to draw a six-pointed star of two interlaced triangles: 18 straight lines.",
+        "image": {
+          "src": "/artwork/guides/nineteen-dot-six-pointed-star/step-1.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 1: a six-pointed star of two interlaced triangles drawn in red"
+        }
+      },
+      {
+        "title": "Six spokes from the centre",
+        "body": "Join neighbouring dots to draw six spokes from the centre: 6 straight lines, shown in red, with earlier lines in grey. That completes all 24 lines on the 19 dots.",
+        "image": {
+          "src": "/artwork/guides/nineteen-dot-six-pointed-star/step-2.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 2: six spokes from the centre drawn in red, earlier lines in grey"
+        }
+      }
+    ]
+  },
+  "nineteen-dot-hexagon-flower": {
+    "source": "generated",
+    "dotGrid": {
+      "src": "/artwork/guides/nineteen-dot-hexagon-flower/grid.svg",
+      "width": 600,
+      "height": 600,
+      "alt": "Dot grid of 19 dots in rows of 3, 4, 5, 4 and 3, every other row shifted by half a space, with no lines drawn",
+      "caption": "Mark 19 dots in rows of 3, 4, 5, 4 and 3, shifting every other row by half a space so each dot sits in a gap of the row above. Keep the spacing even: every line joins two neighbouring dots."
+    },
+    "steps": [
+      {
+        "title": "Six small hexagons, like petals",
+        "body": "Join neighbouring dots to draw a ring of six small hexagons, like petals: 30 straight lines.",
+        "image": {
+          "src": "/artwork/guides/nineteen-dot-hexagon-flower/step-1.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 1: a ring of six small hexagons, like petals drawn in red"
+        }
+      },
+      {
+        "title": "Small hexagon around the centre dot",
+        "body": "Join neighbouring dots to draw a small hexagon around the centre dot: 6 straight lines, shown in red, with earlier lines in grey. That completes all 36 lines on the 19 dots.",
+        "image": {
+          "src": "/artwork/guides/nineteen-dot-hexagon-flower/step-2.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 2: a small hexagon around the centre dot drawn in red, earlier lines in grey"
+        }
+      }
+    ]
+  },
+  "thirty-seven-dot-star-and-petals": {
+    "source": "generated",
+    "dotGrid": {
+      "src": "/artwork/guides/thirty-seven-dot-star-and-petals/grid.svg",
+      "width": 600,
+      "height": 600,
+      "alt": "Dot grid of 37 dots in rows of 4, 5, 6, 7, 6, 5 and 4, every other row shifted by half a space, with no lines drawn",
+      "caption": "Mark 37 dots in rows of 4, 5, 6, 7, 6, 5 and 4, shifting every other row by half a space so each dot sits in a gap of the row above. Keep the spacing even: every line joins two neighbouring dots."
+    },
+    "steps": [
+      {
+        "title": "Six-pointed star of two interlaced triangles",
+        "body": "Join neighbouring dots to draw a six-pointed star of two interlaced triangles: 18 straight lines.",
+        "image": {
+          "src": "/artwork/guides/thirty-seven-dot-star-and-petals/step-1.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 1: a six-pointed star of two interlaced triangles drawn in red"
+        }
+      },
+      {
+        "title": "Six small hexagons, like petals",
+        "body": "Join neighbouring dots to draw a ring of six small hexagons, like petals: 18 straight lines, shown in red, with earlier lines in grey.",
+        "image": {
+          "src": "/artwork/guides/thirty-seven-dot-star-and-petals/step-2.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 2: a ring of six small hexagons, like petals drawn in red, earlier lines in grey"
+        }
+      },
+      {
+        "title": "Hexagon three dots out",
+        "body": "Join neighbouring dots to draw a hexagon three dots out: 18 straight lines, shown in red, with earlier lines in grey. That completes all 54 lines on the 37 dots.",
+        "image": {
+          "src": "/artwork/guides/thirty-seven-dot-star-and-petals/step-3.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 3: a hexagon three dots out drawn in red, earlier lines in grey"
+        }
+      }
+    ]
+  },
+  "thirty-seven-dot-rhombus-ring": {
+    "source": "generated",
+    "dotGrid": {
+      "src": "/artwork/guides/thirty-seven-dot-rhombus-ring/grid.svg",
+      "width": 600,
+      "height": 600,
+      "alt": "Dot grid of 37 dots in rows of 4, 5, 6, 7, 6, 5 and 4, every other row shifted by half a space, with no lines drawn",
+      "caption": "Mark 37 dots in rows of 4, 5, 6, 7, 6, 5 and 4, shifting every other row by half a space so each dot sits in a gap of the row above. Keep the spacing even: every line joins two neighbouring dots."
+    },
+    "steps": [
+      {
+        "title": "Small hexagon around the centre dot",
+        "body": "Join neighbouring dots to draw a small hexagon around the centre dot: 6 straight lines.",
+        "image": {
+          "src": "/artwork/guides/thirty-seven-dot-rhombus-ring/step-1.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 1: a small hexagon around the centre dot drawn in red"
+        }
+      },
+      {
+        "title": "Six diamond-shaped petals",
+        "body": "Join neighbouring dots to draw six diamond-shaped petals: 42 straight lines, shown in red, with earlier lines in grey.",
+        "image": {
+          "src": "/artwork/guides/thirty-seven-dot-rhombus-ring/step-2.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 2: six diamond-shaped petals drawn in red, earlier lines in grey"
+        }
+      },
+      {
+        "title": "Hexagon three dots out",
+        "body": "Join neighbouring dots to draw a hexagon three dots out: 18 straight lines, shown in red, with earlier lines in grey. That completes all 66 lines on the 37 dots.",
+        "image": {
+          "src": "/artwork/guides/thirty-seven-dot-rhombus-ring/step-3.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 3: a hexagon three dots out drawn in red, earlier lines in grey"
+        }
+      }
+    ]
+  },
+  "thirty-seven-dot-six-spokes": {
+    "source": "generated",
+    "dotGrid": {
+      "src": "/artwork/guides/thirty-seven-dot-six-spokes/grid.svg",
+      "width": 600,
+      "height": 600,
+      "alt": "Dot grid of 37 dots in rows of 4, 5, 6, 7, 6, 5 and 4, every other row shifted by half a space, with no lines drawn",
+      "caption": "Mark 37 dots in rows of 4, 5, 6, 7, 6, 5 and 4, shifting every other row by half a space so each dot sits in a gap of the row above. Keep the spacing even: every line joins two neighbouring dots."
+    },
+    "steps": [
+      {
+        "title": "Six spokes from the centre",
+        "body": "Join neighbouring dots to draw six spokes from the centre: 18 straight lines.",
+        "image": {
+          "src": "/artwork/guides/thirty-seven-dot-six-spokes/step-1.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 1: six spokes from the centre drawn in red"
+        }
+      },
+      {
+        "title": "Hexagon two dots out",
+        "body": "Join neighbouring dots to draw a hexagon two dots out: 12 straight lines, shown in red, with earlier lines in grey.",
+        "image": {
+          "src": "/artwork/guides/thirty-seven-dot-six-spokes/step-2.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 2: a hexagon two dots out drawn in red, earlier lines in grey"
+        }
+      },
+      {
+        "title": "Pointed tips on the six arms",
+        "body": "Join neighbouring dots to draw pointed tips on the six arms: 12 straight lines, shown in red, with earlier lines in grey. That completes all 42 lines on the 37 dots.",
+        "image": {
+          "src": "/artwork/guides/thirty-seven-dot-six-spokes/step-3.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 3: pointed tips on the six arms drawn in red, earlier lines in grey"
+        }
+      }
+    ]
+  },
+  "thirty-seven-dot-outer-petals": {
+    "source": "generated",
+    "dotGrid": {
+      "src": "/artwork/guides/thirty-seven-dot-outer-petals/grid.svg",
+      "width": 600,
+      "height": 600,
+      "alt": "Dot grid of 37 dots in rows of 4, 5, 6, 7, 6, 5 and 4, every other row shifted by half a space, with no lines drawn",
+      "caption": "Mark 37 dots in rows of 4, 5, 6, 7, 6, 5 and 4, shifting every other row by half a space so each dot sits in a gap of the row above. Keep the spacing even: every line joins two neighbouring dots."
+    },
+    "steps": [
+      {
+        "title": "Small hexagon around the centre dot",
+        "body": "Join neighbouring dots to draw a small hexagon around the centre dot: 6 straight lines.",
+        "image": {
+          "src": "/artwork/guides/thirty-seven-dot-outer-petals/step-1.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 1: a small hexagon around the centre dot drawn in red"
+        }
+      },
+      {
+        "title": "Six spokes from the centre",
+        "body": "Join neighbouring dots to draw six spokes from the centre: 6 straight lines, shown in red, with earlier lines in grey.",
+        "image": {
+          "src": "/artwork/guides/thirty-seven-dot-outer-petals/step-2.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 2: six spokes from the centre drawn in red, earlier lines in grey"
+        }
+      },
+      {
+        "title": "Six small hexagons, like petals",
+        "body": "Join neighbouring dots to draw a ring of six small hexagons, like petals: 36 straight lines, shown in red, with earlier lines in grey. That completes all 48 lines on the 37 dots.",
+        "image": {
+          "src": "/artwork/guides/thirty-seven-dot-outer-petals/step-3.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 3: a ring of six small hexagons, like petals drawn in red, earlier lines in grey"
+        }
+      }
+    ]
+  },
+  "sixty-one-dot-great-star": {
+    "source": "generated",
+    "dotGrid": {
+      "src": "/artwork/guides/sixty-one-dot-great-star/grid.svg",
+      "width": 600,
+      "height": 600,
+      "alt": "Dot grid of 61 dots in rows of 5, 6, 7, 8, 9, 8, 7, 6 and 5, every other row shifted by half a space, with no lines drawn",
+      "caption": "Mark 61 dots in rows of 5, 6, 7, 8, 9, 8, 7, 6 and 5, shifting every other row by half a space so each dot sits in a gap of the row above. Keep the spacing even: every line joins two neighbouring dots."
+    },
+    "steps": [
+      {
+        "title": "Small hexagon around the centre dot",
+        "body": "Join neighbouring dots to draw a small hexagon around the centre dot: 6 straight lines.",
+        "image": {
+          "src": "/artwork/guides/sixty-one-dot-great-star/step-1.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 1: a small hexagon around the centre dot drawn in red"
+        }
+      },
+      {
+        "title": "Six-pointed star of two interlaced triangles",
+        "body": "Join neighbouring dots to draw a six-pointed star of two interlaced triangles: 36 straight lines, shown in red, with earlier lines in grey.",
+        "image": {
+          "src": "/artwork/guides/sixty-one-dot-great-star/step-2.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 2: a six-pointed star of two interlaced triangles drawn in red, earlier lines in grey"
+        }
+      },
+      {
+        "title": "Hexagon four dots out",
+        "body": "Join neighbouring dots to draw a hexagon four dots out: 24 straight lines, shown in red, with earlier lines in grey. That completes all 66 lines on the 61 dots.",
+        "image": {
+          "src": "/artwork/guides/sixty-one-dot-great-star/step-3.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 3: a hexagon four dots out drawn in red, earlier lines in grey"
+        }
+      }
+    ]
+  },
+  "sixty-one-dot-petal-hexagon": {
+    "source": "generated",
+    "dotGrid": {
+      "src": "/artwork/guides/sixty-one-dot-petal-hexagon/grid.svg",
+      "width": 600,
+      "height": 600,
+      "alt": "Dot grid of 61 dots in rows of 5, 6, 7, 8, 9, 8, 7, 6 and 5, every other row shifted by half a space, with no lines drawn",
+      "caption": "Mark 61 dots in rows of 5, 6, 7, 8, 9, 8, 7, 6 and 5, shifting every other row by half a space so each dot sits in a gap of the row above. Keep the spacing even: every line joins two neighbouring dots."
+    },
+    "steps": [
+      {
+        "title": "Hexagon two dots out",
+        "body": "Join neighbouring dots to draw a hexagon two dots out: 12 straight lines.",
+        "image": {
+          "src": "/artwork/guides/sixty-one-dot-petal-hexagon/step-1.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 1: a hexagon two dots out drawn in red"
+        }
+      },
+      {
+        "title": "Six small hexagons, like petals",
+        "body": "Join neighbouring dots to draw a ring of six small hexagons, like petals: 36 straight lines, shown in red, with earlier lines in grey.",
+        "image": {
+          "src": "/artwork/guides/sixty-one-dot-petal-hexagon/step-2.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 2: a ring of six small hexagons, like petals drawn in red, earlier lines in grey"
+        }
+      },
+      {
+        "title": "Six arms reaching outwards",
+        "body": "Join neighbouring dots to draw six arms reaching outwards: 6 straight lines, shown in red, with earlier lines in grey.",
+        "image": {
+          "src": "/artwork/guides/sixty-one-dot-petal-hexagon/step-3.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 3: six arms reaching outwards drawn in red, earlier lines in grey"
+        }
+      },
+      {
+        "title": "Pointed tips on the six arms",
+        "body": "Join neighbouring dots to draw pointed tips on the six arms: 12 straight lines, shown in red, with earlier lines in grey. That completes all 66 lines on the 61 dots.",
+        "image": {
+          "src": "/artwork/guides/sixty-one-dot-petal-hexagon/step-4.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 4: pointed tips on the six arms drawn in red, earlier lines in grey"
+        }
+      }
+    ]
+  },
+  "sixty-one-dot-star-and-rhombi": {
+    "source": "generated",
+    "dotGrid": {
+      "src": "/artwork/guides/sixty-one-dot-star-and-rhombi/grid.svg",
+      "width": 600,
+      "height": 600,
+      "alt": "Dot grid of 61 dots in rows of 5, 6, 7, 8, 9, 8, 7, 6 and 5, every other row shifted by half a space, with no lines drawn",
+      "caption": "Mark 61 dots in rows of 5, 6, 7, 8, 9, 8, 7, 6 and 5, shifting every other row by half a space so each dot sits in a gap of the row above. Keep the spacing even: every line joins two neighbouring dots."
+    },
+    "steps": [
+      {
+        "title": "Six-pointed star of two interlaced triangles",
+        "body": "Join neighbouring dots to draw a six-pointed star of two interlaced triangles: 18 straight lines.",
+        "image": {
+          "src": "/artwork/guides/sixty-one-dot-star-and-rhombi/step-1.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 1: a six-pointed star of two interlaced triangles drawn in red"
+        }
+      },
+      {
+        "title": "Six diamond-shaped petals",
+        "body": "Join neighbouring dots to draw six diamond-shaped petals: 42 straight lines, shown in red, with earlier lines in grey.",
+        "image": {
+          "src": "/artwork/guides/sixty-one-dot-star-and-rhombi/step-2.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 2: six diamond-shaped petals drawn in red, earlier lines in grey"
+        }
+      },
+      {
+        "title": "Hexagon four dots out",
+        "body": "Join neighbouring dots to draw a hexagon four dots out: 24 straight lines, shown in red, with earlier lines in grey. That completes all 84 lines on the 61 dots.",
+        "image": {
+          "src": "/artwork/guides/sixty-one-dot-star-and-rhombi/step-3.svg",
+          "width": 600,
+          "height": 600,
+          "alt": "Step 3: a hexagon four dots out drawn in red, earlier lines in grey"
+        }
+      }
+    ]
   }
 }

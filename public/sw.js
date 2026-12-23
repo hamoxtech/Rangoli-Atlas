@@ -22,7 +22,7 @@
  * days are dropped, so they can't grow without limit or go stale forever. Bump VERSION to
  * drop every cache after a breaking change.
  */
-const VERSION = "v4";
+const VERSION = "v6";
 const PAGE_CACHE = `pages-${VERSION}`;
 const ASSET_CACHE = `assets-${VERSION}`;
 const OFFLINE_URL = "/offline";
@@ -38,6 +38,11 @@ function isAsset(url) {
   return (
     url.pathname.startsWith("/_next/static/") ||
     url.pathname.startsWith("/artwork/") ||
+    // Design images: the generated files, and their resized copies from the
+    // image optimiser. Served from cache, refreshed in the background, so a
+    // regenerated image appears on the next visit.
+    url.pathname.startsWith("/images/") ||
+    url.pathname === "/_next/image" ||
     url.pathname.startsWith("/icons/")
   );
 }
@@ -116,7 +121,7 @@ self.addEventListener("message", (event) => {
       await Promise.all(wanted.map((url) => assets.add(url.href).catch(() => {})));
       const pageUrl = new URL(page, self.location.origin);
       if (pageUrl.origin === self.location.origin) {
-        const response = await fetch(pageUrl.href).catch(() => null);
+        const response = await fetch(pageUrl.href, { cache: "no-cache" }).catch(() => null);
         if (response?.ok) await (await caches.open(PAGE_CACHE)).put(pageUrl.href, response);
       }
       await Promise.all([trim(PAGE_CACHE, MAX_PAGES), trim(ASSET_CACHE, MAX_ASSETS)]);
@@ -124,11 +129,24 @@ self.addEventListener("message", (event) => {
   );
 });
 
-/** Network first; offline, the cached copy, then (for pages only) /offline. */
+/**
+ * Network first; offline, the cached copy, then (for pages only) /offline.
+ *
+ * "no-cache" makes the browser check with the server every time (a small 304
+ * when nothing changed). Without it, the browser's own HTTP cache may answer:
+ * `next start` sends prerendered pages with stale-while-revalidate, which
+ * Chromium honours by showing the previous copy once after every update, so
+ * new designs would appear only on the second visit.
+ * Navigations keep redirect mode "manual", as the browser expects.
+ */
 async function networkFirst(event, { offlinePage }) {
   const { request } = event;
   try {
-    const response = await fetch(request);
+    const response = await fetch(request.url, {
+      cache: "no-cache",
+      credentials: "same-origin",
+      redirect: request.mode === "navigate" ? "manual" : "follow",
+    });
     // Only plain successful pages are stored: no redirects or errors.
     if (response.ok && response.type === "basic" && !response.redirected) {
       const copy = response.clone();

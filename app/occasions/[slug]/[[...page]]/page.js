@@ -18,7 +18,7 @@ import {
   toDesignSummary,
 } from "@/lib/data";
 import { formatDesignCount } from "@/lib/format";
-import { breadcrumbJsonLd, designShareImage, itemListJsonLd, pageMetadata } from "@/lib/metadata";
+import { breadcrumbJsonLd, designShareImage, itemListJsonLd, pageMetadata, firstThatFits } from "@/lib/metadata";
 import { designPath } from "@/lib/routes";
 
 /** Only occasions with designs get pages (lib/catalogue.js), split into /page/N when large. */
@@ -54,8 +54,11 @@ export async function generateMetadata({ params }) {
     // kolams exist, "Pongal Rangoli and Kolam designs" once both do.
     title: `${occasion.name} ${familyWording(designs)} designs${pageSuffix(page, pages)}`,
     description:
-      `${occasion.summary} ${formatDesignCount(designs.length)} in ${styleNames(designs)}, free to download and draw.` +
-      (page > 1 ? ` Page ${page} of ${pages}.` : ""),
+      firstThatFits([
+        `${occasion.summary} ${formatDesignCount(designs.length)} in ${styleNames(designs)}, free to download and draw.`,
+        `${occasion.summary} ${formatDesignCount(designs.length)} in ${familyWording(designs)}, free to download and draw.`,
+        `${occasion.summary} ${formatDesignCount(designs.length)}, free to download and draw.`,
+      ], page > 1 ? 145 : 160) + (page > 1 ? ` Page ${page} of ${pages}.` : ""),
     path: pagePath(basePath, page),
     image: designShareImage(designs[0]),
   });

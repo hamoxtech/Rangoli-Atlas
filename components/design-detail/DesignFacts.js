@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { MOTIFS, REGIONS, SHAPES } from "@/constants/designs";
+import { ARTWORK_TYPES, DOT_ARRANGEMENTS, MOTIFS, REGIONS, SHAPES } from "@/constants/designs";
 import { formatDifficulty, formatLoops } from "@/lib/format";
 
 const labels = (ids = [], list) => ids.map((id) => list.find((item) => item.id === id)?.label ?? id).join(", ");
@@ -21,7 +21,7 @@ const linkClass = "underline decoration-rule underline-offset-4 hover:text-terra
  * information a record doesn't have, and nothing is estimated: drawing time
  * appears only when someone has actually timed the design.
  */
-export default function DesignFacts({ design, category, occasions, collections = [], exploreLinks }) {
+export default function DesignFacts({ design, category, occasions, collections = [], exploreLinks, arrangementHref = null }) {
   const { grid, drawingTime } = design;
   return (
     <dl className="grid grid-cols-2 gap-x-6">
@@ -55,6 +55,16 @@ export default function DesignFacts({ design, category, occasions, collections =
         )}
       </Fact>
       {grid?.layout && <Fact label="Grid">{grid.layout}</Fact>}
+      {DOT_ARRANGEMENTS[grid?.type] && (
+        <Fact label="Dot arrangement">
+          {arrangementHref ? (
+            <Link href={arrangementHref} className={linkClass}>{DOT_ARRANGEMENTS[grid.type].label}</Link>
+          ) : (
+            DOT_ARRANGEMENTS[grid.type].label
+          )}
+          <span className="block text-sm text-ink-muted">{DOT_ARRANGEMENTS[grid.type].explanation}</span>
+        </Fact>
+      )}
       {design.loops && <Fact label="Line">{formatLoops(design.loops)}</Fact>}
       {design.shape && <Fact label="Shape">{labels([design.shape], SHAPES)}</Fact>}
       {design.motifs?.length > 0 && <Fact label={design.motifs.length > 1 ? "Motifs" : "Motif"}>{labels(design.motifs, MOTIFS)}</Fact>}
@@ -73,6 +83,7 @@ export default function DesignFacts({ design, category, occasions, collections =
           </Fact>
         </div>
       )}
+      {design.artworkType && <Fact label="Artwork">{labels([design.artworkType], ARTWORK_TYPES)}</Fact>}
       {drawingTime && (
         <Fact label="Drawing time">
           About {drawingTime.minutes} minutes

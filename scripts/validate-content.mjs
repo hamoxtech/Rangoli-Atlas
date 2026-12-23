@@ -2,21 +2,28 @@
  * Content check: everything lib/validate-data.js checks (shape and
  * cross-references), plus what only the file system can tell:
  *
+ * - every design's original exists in assets/source-images, and its public
+ *   images were generated from it by scripts/process-images.mjs, are
+ *   current and unedited (errors; run `npm run images:process`);
  * - every image a record points to exists in /public (errors);
  * - declared width/height match the file's shape, so pages don't shift or
  *   crop while loading (errors);
  * - share images exist for every design (errors; run `npm run images`);
- * - very large files and artwork no design uses (warnings).
+ * - very large files, generated images no design uses, files in
+ *   public/images the pipeline didn't make, and unused originals (warnings).
  *
  * Runs before every `npm run build` (prebuild) and as `npm run validate`.
  * Exits with code 1 on errors.
  */
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
+import { createHash } from "node:crypto";
 import { createRequire } from "node:module";
 import { fileURLToPath } from "node:url";
-import { imageFormat, ARTWORK_DIR } from "../lib/artwork.js";
+import { imageFormat, SOURCE_FOLDERS, SOURCE_ROOT } from "../lib/artwork.js";
 import { designShareImagePath } from "../lib/routes.js";
 import { validateContent } from "../lib/validate-data.js";
+import { findStrays, planDesign, readManifest } from "./images/pipeline.mjs";
+import { findNearDuplicates, fingerprint } from "./images/fingerprint.mjs";
 
 const ROOT = fileURLToPath(new URL("../", import.meta.url));
 const RASTER_WARN_BYTES = 1.5 * 1024 * 1024;
@@ -71,6 +78,7 @@ function referencedImages(content) {
     add(design.artwork, `${at}.artwork`);
     add(design.thumbnail, `${at}.thumbnail`);
     add(design.download, `${at}.download`, { size: false });
+    (design.variants ?? []).forEach((variant, index) => add(variant.image, `${at}.variants[${index}].image`));
     add({ src: designShareImagePath(design.slug), width: 1200, height: 630 }, `${at} share image (npm run images)`);
   }
   for (const category of content.categories) add(category.image, `categories["${category.slug}"].image`, { size: false });
@@ -117,11 +125,83 @@ export async function checkAssets(content, root = ROOT) {
     }
   }
 
-  // Artwork files no design uses: usually a rename that was half done.
-  const used = new Set(content.designs.flatMap((d) => [d.artwork?.src, d.thumbnail?.src, d.download?.src]).filter(Boolean));
-  const dir = `${root}public${ARTWORK_DIR}`;
-  for (const name of existsSync(dir) ? readdirSync(dir) : []) {
-    if (!used.has(`${ARTWORK_DIR}${name}`)) warnings.push(`public${ARTWORK_DIR}${name} is not used by any design`);
+  // Originals and their generated public images.
+  const manifest = await readManifest(root);
+  const plans = [];
+  for (const design of content.designs) {
+    const at = `designs["${design.slug}"]`;
+    const plan = await planDesign(root, design, manifest);
+    plans.push(plan);
+    if (plan.error) {
+      errors.push(`${at}: ${plan.error}`);
+      continue;
+    }
+    for (const output of plan.outputs) {
+      if (output.status === "create") errors.push(`${at}: ${output.src} has not been generated (run npm run images:process)`);
+      else if (output.status === "update") errors.push(`${at}: ${output.src} is out of date with its original or settings (run npm run images:process)`);
+      else if (output.status === "conflict") errors.push(`${at}: public${output.src} ${output.reason}; only generated images may be published (run npm run images:process -- --force)`);
+    }
+    const download = plan.outputs.find((output) => output.kind === "download");
+    if (download && design.download?.src !== download.src) errors.push(`${at}.download.src should be ${download.src} (run npm run images:process)`);
+  }
+  const { orphans, unknown } = await findStrays(root, manifest, plans);
+  for (const src of orphans) warnings.push(`public${src} was generated for a design that no longer uses it (npm run images:process -- --prune)`);
+  for (const src of unknown) warnings.push(`public${src} was not made by the image pipeline and is not used`);
+  // Duplicates: the same original used twice, or two designs whose pictures
+  // are the same (a re-encoded, resized or recoloured copy under a new name).
+  const bySource = new Map();
+  for (const plan of plans) {
+    if (!plan.sourceHash) continue;
+    if (bySource.has(plan.sourceHash)) errors.push(`designs["${plan.slug}"]: its original is the same file as designs["${bySource.get(plan.sourceHash)}"]`);
+    else bySource.set(plan.sourceHash, plan.slug);
+  }
+  if (sharp) {
+    const entries = [];
+    for (const design of content.designs) {
+      const file = `${root}public${design.thumbnail?.src ?? ""}`;
+      if (!design.thumbnail?.src || !existsSync(file)) continue;
+      try {
+        entries.push({ id: design.slug, vector: await fingerprint(sharp, file) });
+      } catch (error) {
+        errors.push(`designs["${design.slug}"].thumbnail: unreadable image (${error.message.split("\n")[0]})`);
+      }
+    }
+    const sameFile = new Set(plans.filter((plan) => plan.sourceHash && bySource.get(plan.sourceHash) !== plan.slug).map((plan) => plan.slug));
+    for (const { a, b, score } of findNearDuplicates(entries.filter((entry) => !sameFile.has(entry.id)))) {
+      errors.push(`designs["${b}"] looks like the same picture as designs["${a}"] (similarity ${score.toFixed(3)}); publish each pattern once, or add it as a colourway of the first`);
+    }
+  }
+
+  const sources = new Set(content.designs.flatMap((design) => [design.source?.file, ...(design.variants ?? []).map((variant) => variant.source?.file)]));
+  for (const folder of SOURCE_FOLDERS) {
+    const dir = `${root}${SOURCE_ROOT}${folder}`;
+    for (const name of existsSync(dir) ? readdirSync(dir) : []) {
+      if (!name.startsWith(".") && !sources.has(`${folder}/${name}`)) warnings.push(`${SOURCE_ROOT}${folder}/${name} is not used by any design`);
+    }
+  }
+  // Unverified artwork: kept out of the site until its rights are confirmed.
+  const unverifiedFile = `${root}data/unverified.json`;
+  if (existsSync(unverifiedFile)) {
+    let entries = [];
+    try {
+      entries = JSON.parse(readFileSync(unverifiedFile, "utf8"));
+      if (!Array.isArray(entries)) throw new Error("not a list");
+    } catch (error) {
+      errors.push(`data/unverified.json: ${error.message}`);
+      entries = [];
+    }
+    const sourceHashes = new Set(plans.map((plan) => plan.sourceHash).filter(Boolean));
+    entries.forEach((entry, index) => {
+      const at = `unverified[${index}]`;
+      if (!entry?.file || entry.file.includes("/") || entry.file.includes("\\")) return errors.push(`${at}.file must be a file name in assets/unverified/`);
+      if (entry.status !== "unverified") errors.push(`${at}.status must be "unverified" (delete the entry once the rights are confirmed)`);
+      if (!entry.foundAt?.trim()) errors.push(`${at}.foundAt: record where the artwork came from`);
+      const path = `${root}assets/unverified/${entry.file}`;
+      if (!existsSync(path)) return errors.push(`${at}: assets/unverified/${entry.file} not found`);
+      if (sourceHashes.has(createHash("sha256").update(readFileSync(path)).digest("hex"))) {
+        errors.push(`${at}: assets/unverified/${entry.file} is published as a design; confirm its rights before publishing`);
+      }
+    });
   }
   return { errors, warnings };
 }

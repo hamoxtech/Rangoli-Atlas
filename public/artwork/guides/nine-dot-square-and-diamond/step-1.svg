@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<title>Step 1</title>
+<rect width="600" height="600" fill="#fbf8f2"/>
+<g fill="none" stroke-width="15.12" stroke-linecap="round"><path stroke="#c9bba7" d=""/><path stroke="#a84a28" d="M300.00 84.00L516.00 300.00M516.00 300.00L300.00 516.00M300.00 516.00L84.00 300.00M84.00 300.00L300.00 84.00"/></g>
+<g fill="#2a1f1a"><circle cx="84.00" cy="84.00" r="18.14"/><circle cx="300.00" cy="84.00" r="18.14"/><circle cx="516.00" cy="84.00" r="18.14"/><circle cx="84.00" cy="300.00" r="18.14"/><circle cx="300.00" cy="300.00" r="18.14"/><circle cx="516.00" cy="300.00" r="18.14"/><circle cx="84.00" cy="516.00" r="18.14"/><circle cx="300.00" cy="516.00" r="18.14"/><circle cx="516.00" cy="516.00" r="18.14"/></g>
+</svg>

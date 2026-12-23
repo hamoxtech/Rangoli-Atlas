@@ -5,8 +5,8 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { describe, it } from "node:test";
-import { IMAGE_FORMATS } from "../lib/artwork.js";
-import { ALLOWED_LICENSES, DIFFICULTY_LEVELS, GRID_TYPES, MOTIFS, PALETTES, REGIONS, SHAPES } from "../constants/designs.js";
+import { SOURCE_FOLDERS, SOURCE_FORMATS } from "../lib/artwork.js";
+import { ALLOWED_LICENSES, ARTWORK_TYPES, DIFFICULTY_LEVELS, GRID_TYPES, MOTIFS, PALETTES, REGIONS, SHAPES } from "../constants/designs.js";
 import { DESIGN_FIELDS } from "../lib/validate-data.js";
 
 const schema = JSON.parse(readFileSync(new URL("../data/schema/design.schema.json", import.meta.url), "utf8"));
@@ -25,8 +25,11 @@ describe("design JSON schema", () => {
     same(design.shape.enum, ids(SHAPES), "shape");
     same(design.credit.properties.license.enum, ALLOWED_LICENSES, "license");
   });
-  it("allows the same image formats as lib/artwork.js", () => {
-    const formats = /\(([a-z|]+)\)\$$/.exec(schema.$defs.image.properties.src.pattern)[1].split("|");
-    same(formats, Object.keys(IMAGE_FORMATS), "formats");
+  it("allows the same source formats and folders as lib/artwork.js", () => {
+    const pattern = schema.$defs.design.properties.source.properties.file.pattern;
+    const formats = /\(([a-z|]+)\)\$/.exec(pattern)[1].split("|");
+    same(formats, SOURCE_FORMATS, "formats");
+    same(/^\^\(([a-z|]+)\)/.exec(pattern)[1].split("|"), SOURCE_FOLDERS, "folders");
+    same(schema.$defs.design.properties.artworkType.enum, ARTWORK_TYPES.map((type) => type.id), "artwork types");
   });
 });

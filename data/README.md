@@ -1,7 +1,7 @@
 # Content guide
 
-All content is static JSON in this folder plus image files in
-`public/artwork/`. Adding designs, styles, occasions or collections never
+All content is static JSON in this folder plus original images in
+`assets/source-images/`, from which `npm run images` makes the public files. Adding designs, styles, occasions or collections never
 requires changing a page or component: pages, filters, search, the sitemap
 and cross-links all follow from the data.
 
@@ -22,34 +22,31 @@ regions, licences) live in `constants/designs.js`.
 
 ## Adding designs: the process
 
-1. **Check the rights.** Only add artwork you may publish: your own, a
+1. **Check the rights.** Only publish artwork you may publish: your own, a
    contributor's with their agreement (`original`), or openly licensed
-   (`CC0-1.0`, `CC-BY-4.0`, `CC-BY-SA-4.0`). Never copy designs from books,
-   websites or social media without permission.
-2. **Name and add the files** (see *Image files* below) in
-   `public/artwork/designs/`.
-3. **Add the record** to `designs.json` (examples below). Only write what you
-   know: leave out a dot grid you haven't counted, a drawing time nobody
-   timed, colours you're guessing.
-4. **Run `npm run validate`.** It checks every record and every file, and
-   explains each problem. It also runs automatically before every build, so
-   bad data can't be deployed.
-5. **Run `npm run images`** to create the link-preview PNG
-   (`public/og/designs/<slug>.png`).
+   (`CC0-1.0`, `CC-BY-4.0`, `CC-BY-SA-4.0`), with the source recorded. Never
+   copy designs from Google Images, Pinterest, other websites or books and
+   assume they are free. If the rights are unknown, the file goes in
+   `assets/unverified/` and a line in `data/unverified.json` (see
+   *Unverified artwork* below): it is never published.
+2. **Put the clean original** in `assets/source-images/<folder>/<slug>.<ext>`
+   (folders: `kolams`, `rangolis`, `festivals`). This folder is never public.
+3. **Add the record** to `designs.json` (examples below) with `source.file`
+   and the artwork's `alt` text. Only write what you know: leave out a dot
+   grid you haven't counted, a drawing time nobody timed, colours you're
+   guessing.
+4. **Run `npm run images`.** It makes the public images (main, card
+   thumbnail, print download, any colourways, and the link preview), adds the
+   watermark where allowed, and fills in `src`, `width` and `height`.
+5. **Run `npm run validate`.** It checks every record and every file,
+   including broken images and duplicates, and explains each problem. It also
+   runs before every build, so bad data can't be deployed.
 6. Optional: a dot grid and step-by-step guide in `guides.json` (only for
    designs whose structure is known).
 
-What then happens automatically:
-
-- the design gets its page at `/kolam/<slug>`, an entry in the sitemap
-  (with its image) and in the search index;
-- it appears in its style, occasion and collection pages, paginated 48 per
-  page (`/categories/<style>/page/2`…);
-- a style, occasion or collection that gains its first designs gets its own
-  page, appears in navigation and Explore filters, and enters the sitemap.
-  Until then it has no page and its URL is a 404.
-
-Adding 100 designs is 100 records and their files; nothing else changes.
+Adding a hundred designs is a hundred originals and a hundred records:
+pages, filters, search, collections, related designs and the sitemap all
+follow from the data.
 
 ## Design records
 
@@ -61,57 +58,58 @@ checks references and files.
 | Field | Required | Rules |
 | --- | --- | --- |
 | `slug` | yes | Unique ID and URL. Lowercase words joined by hyphens. Never change it after publishing (saved designs and links use it). |
-| `title` | yes | Unique (becomes the page title). Use numerals: "25-dot single line". |
+| `title` | yes | Unique (becomes the page title). |
 | `category` | yes | A style slug from `categories.json`. |
 | `occasions` | yes | Occasion slugs from `occasions.json`; may be `[]`. |
 | `difficulty` | yes | `beginner`, `intermediate` or `advanced`. |
-| `grid` | yes | The dot grid, or `null` for freehand designs. `type`, `size` (dots in the widest row) and `dots` (total) are required; `rows`, `columns`, `layout` optional. |
+| `grid` | yes | The dot grid, or `null` for freehand designs. `type` (`square`, `diamond`: ner pulli; `staggered`: idukku pulli), `size` (dots in the widest row) and `dots` (total) are required; `rows`, `columns`, `layout` optional. |
 | `palette` | yes | `white` (white only, like rice flour) or `colour`. |
-| `artwork` | yes | `src`, `width`, `height` (pixels, matching the file) and `alt` (what the design looks like). |
+| `artworkType` | yes | How it was made: `generated` (by a script), `digital-illustration`, `photograph` or `scan`. Shown on the page. |
+| `source` | yes | `{ "file": "<folder>/<slug>.<ext>" }`, the original in `assets/source-images/`. Optional `watermark: { position, style }` (see below). |
+| `artwork` | yes | `alt` (what the design looks like) is yours to write; `src`, `width`, `height` are filled in by `npm run images`. |
+| `thumbnail`, `download` | yes | Filled in by `npm run images`. |
 | `description` | yes | One or two plain sentences. |
-| `credit` | yes | `author`, `license`; optional `sourceUrl` (https) and `note`. |
+| `credit` | yes | `author`, `license`; optional `sourceUrl` (https), `note` and `watermark` (`true`: the artist allows our mark; `false`: never add it). |
 | `addedOn` | yes | `YYYY-MM-DD`. Drives "Newest". |
 | `tags` | no | Up to 12 extra search words, lowercase-with-hyphens. |
-| `loops` | no | Closed lines in a dot-grid kolam (1 = one continuous line). Not for freehand. |
-| `colours` | no | `[{ "name": "Marigold", "hex": "#f2a516" }]`: shown as swatches, searchable. |
-| `shape` | no | `circular`, `square`, `diamond`, `star`, `border` or `freeform`. |
-| `motifs` | no | `geometric`, `floral`, `figurative`, `lamp`. Feeds collections such as Floral. |
-| `regions` | no | Traditions, e.g. `tamil-nadu`, `maharashtra`. Feeds regional collections. |
-| `thumbnail` | no | Smaller card image for big photos: `src`, `width`, `height`. |
-| `download` | no | `{ "src": … }` a separate file for the Download button (e.g. print-size PNG). |
-| `featured` | no | `true` lifts it in Explore's "Recommended" order. |
+| `loops` | no | Closed lines in a sikku kolam (1 = one continuous line). |
+| `colours` | no | Up to 12 `{ "name": "Marigold", "hex": "#f2a516" }`: shown as swatches, searchable. |
+| `shape` | no | `circular`, `square`, `diamond`, `hexagon`, `star`, `border` or `freeform`. |
+| `motifs` | no | `geometric`, `floral`, `figurative`, `lamp`, `mandala`, `peacock`, `paisley`, `bird`, `animal`. Feeds collections. |
+| `regions` | no | Traditions, e.g. `tamil-nadu`, `maharashtra`. Only when known. |
+| `variants` | no | Up to 6 alternate colourways: `{ "id", "label", "source": { "file": "<folder>/<slug>-<id>.<ext>" }, "colours" }`; `image` is filled in by `npm run images`. |
+| `featured` | no | `true` lifts it in Explore's "Recommended" order and the style page's Featured row. |
 | `drawingTime` | no | `{ "minutes": 15, "verifiedBy": "who timed it" }`: only if actually timed. |
 
 Missing optional information is simply not shown. Nothing is estimated or
-filled in.
+filled in: dot-based designs carry their dot grid; freehand and colour
+designs carry colours, shape and motifs instead, and are never forced into a
+grid.
 
 ### Example: dot-grid kolam
 
 ```json
 {
-  "slug": "five-dot-diamond-sikku",
-  "title": "5-dot diamond sikku",
-  "category": "sikku-kolam",
-  "occasions": ["everyday", "margazhi"],
-  "tags": ["diamond", "single-line"],
+  "slug": "nineteen-dot-hexagon-arms",
+  "title": "19-dot hexagon with arms",
+  "category": "pulli-kolam",
+  "occasions": ["everyday"],
+  "tags": ["idukku-pulli", "dot-joining"],
   "difficulty": "beginner",
-  "grid": { "type": "diamond", "size": 5, "rows": 5, "dots": 13, "layout": "1-3-5-3-1 diamond" },
-  "loops": 1,
+  "grid": { "type": "staggered", "size": 5, "rows": 5, "dots": 19, "layout": "3-4-5-4-3 staggered rows" },
   "palette": "white",
+  "shape": "hexagon",
   "motifs": ["geometric"],
-  "regions": ["tamil-nadu"],
-  "artwork": { "src": "/artwork/designs/five-dot-diamond-sikku.svg", "width": 800, "height": 800,
-               "alt": "A single white line looping around a 1-3-5-3-1 diamond of dots" },
-  "description": "One continuous line weaves around thirteen dots.",
-  "credit": { "author": "Contributor name", "license": "original", "sourceUrl": null },
-  "addedOn": "2026-12-22"
+  "artworkType": "generated",
+  "source": { "file": "kolams/nineteen-dot-hexagon-arms.svg" },
+  "artwork": { "alt": "White lines join neighbouring dots in a 3-4-5-4-3 grid of 19 dots…" },
+  "description": "…",
+  "credit": { "author": "Rangoli Atlas", "license": "original", "sourceUrl": null },
+  "addedOn": "2026-12-23"
 }
 ```
 
-### Example: freehand colour rangoli (a photograph)
-
-No dot grid, so `grid` is `null` and there are no `loops` or guide. Colour,
-shape and motif metadata are optional.
+### Example: colour rangoli photographed by an artist
 
 ```json
 {
@@ -126,45 +124,92 @@ shape and motif metadata are optional.
   "colours": [{ "name": "Lotus pink", "hex": "#d94f7c" }, { "name": "Marigold", "hex": "#f2a516" }],
   "shape": "circular",
   "motifs": ["floral", "lamp"],
-  "artwork": { "src": "/artwork/designs/lotus-diya-rangoli.jpg", "width": 2000, "height": 2000,
-               "alt": "A pink lotus at the centre ringed by yellow petals, with four lit lamps around it" },
-  "thumbnail": { "src": "/artwork/designs/lotus-diya-rangoli-thumb.webp", "width": 600, "height": 600 },
+  "artworkType": "photograph",
+  "source": { "file": "rangolis/lotus-diya-rangoli.jpg" },
+  "artwork": { "alt": "A pink lotus at the centre ringed by yellow petals, with four lit lamps around it" },
   "description": "A lotus in coloured powder with four lamps, for Diwali evenings.",
-  "credit": { "author": "Artist name", "license": "CC-BY-4.0", "sourceUrl": "https://example.org/artist" },
+  "credit": { "author": "Artist name", "license": "CC-BY-4.0", "sourceUrl": "https://example.org/artist", "watermark": true },
   "addedOn": "2026-12-22"
 }
 ```
 
-## Image files
+## Images and watermarks
 
-**Naming.** Every file for a design lives in `public/artwork/designs/` and
-starts with the design's slug. The validator enforces this.
+**Originals** live in `assets/source-images/{kolams,rangolis,festivals}/`,
+named `<slug>.<ext>` (colourways `<slug>-<id>.<ext>`). Accepted: SVG, PNG,
+JPEG, WebP, AVIF, TIFF, GIF. They are never modified and never public. Note
+that if this repository is public, so are the originals in it.
 
-| File | Name |
+**`npm run images`** (`scripts/process-images.mjs`, then the link previews)
+makes, from each original:
+
+| Output | Path | Size |
+| --- | --- | --- |
+| Main image | `public/images/<folder>/<slug>.webp` | 1600 px long side |
+| Card thumbnail | `public/images/thumbnails/<slug>.webp` | 600 px |
+| Print download | `public/images/<folder>/<slug>-print.png` (`.jpg` for opaque photos) | 2400 px |
+| Colourway | `public/images/<folder>/<slug>-<id>.webp` | 1600 px |
+| Link preview | `public/og/designs/<slug>.png` | 1200 × 630 |
+
+Rasters are never enlarged; aspect ratio and transparency are kept. Only
+these generated files may be referenced by pages.
+
+**Watermark.** "RANGOLI ATLAS", small, bottom-right by default, at about
+50–60% opacity in white or dark ink, whichever contrasts with the corner,
+with a soft halo on busy backgrounds. It is drawn into the pixels. It is
+added only to designs Rangoli Atlas owns (`author` "Rangoli Atlas",
+`license` "original") or whose artist has said yes (`credit.watermark:
+true`), and never to work under a no-derivatives licence. Third-party
+designs keep their own credit and licence, unmarked. For detailed artwork,
+set `source.watermark`: `position` `bottom-right` | `bottom-centre` |
+`bottom-left`, `style` `text` | `outline` | `plate`. The mark deters casual
+copying; it can be removed by anyone determined.
+
+**Safety.** Outputs are recorded in `assets/image-manifest.json` with hashes
+of the original, the settings and the output, so reruns are idempotent:
+unchanged designs are skipped, and changed ones are rebuilt from the clean
+original (never from a watermarked file: the pipeline refuses its own
+outputs as sources). A public image edited by hand is reported, not
+overwritten, unless you pass `--force`.
+
+| Command | Does |
 | --- | --- |
-| Artwork (required) | `<slug>.svg`, or `.png`, `.jpg`, `.webp`, `.avif` for photos |
-| Card thumbnail (optional) | `<slug>-thumb.webp` |
-| Separate download (optional) | `<slug>-print.png` (or any supported format) |
-| Guide images | `public/artwork/guides/<slug>/grid.svg`, `step-1.svg`… |
-| Link preview (generated) | `public/og/designs/<slug>.png` via `npm run images` |
+| `npm run images:process -- --dry-run` | Shows what would be written |
+| `npm run images:process -- --only=slug-a,slug-b` | Just those designs |
+| `npm run images:process -- --force` | Overwrites hand-edited outputs |
+| `npm run images:process -- --prune` | Deletes outputs no design uses |
 
-**Guidelines.**
+Missing and unreadable originals are listed and the rest still process; the
+summary gives processed, skipped and failed counts and exits non-zero on any
+failure.
 
-- **Line art: SVG.** Clean vectors with a `viewBox`, no embedded raster
-  images and no scripts. A few KB, sharp at any size, served as-is.
-- **Photos of drawn rangoli: JPEG, WebP or AVIF, about 2000 px on the long
-  side.** The site creates AVIF/WebP at the sizes each screen needs. Crop
-  square where possible: cards are square and crop other shapes to the
-  centre (the design page always shows the whole image). Over 1.5 MB
-  triggers a warning.
-- **Thumbnails** are optional (the site resizes rasters itself). Add one when
-  the card should show a different crop, at about 600 px.
-- `width`/`height` must match the file's real proportions, or the build fails
-  (mismatches cause layout shift and cropping). The validator reads both SVG
-  and raster sizes.
-- Alt text describes what is drawn ("A single white line weaving around 9
-  dots…"), not "image of rangoli".
-- Files that no design uses are reported as warnings.
+**Checks** (`npm run validate`): every original exists; every public image
+was generated, is current and unedited, and matches its declared size;
+broken (unreadable) images; the same original used for two designs; and
+near-duplicate pictures (the same pattern re-encoded, resized or recoloured
+under a new name, found by comparing 96 × 96 greyscale fingerprints,
+`scripts/images/fingerprint.mjs`). Crops and mirror images still need a
+human eye. To show the same pattern in other colours, add a colourway.
+
+**Guide images** (dot grids and steps) are instructional, stay unmarked, and
+live in `public/artwork/guides/<slug>/`.
+
+**Alt text** describes what is drawn ("White lines join neighbouring dots…"),
+not "image of rangoli".
+
+## Unverified artwork
+
+Artwork whose rights are unknown is kept out of the site entirely: the file
+in `assets/unverified/`, and an entry in `data/unverified.json`:
+
+```json
+[{ "file": "peacock-photo.jpg", "foundAt": "where it came from", "status": "unverified", "notes": "asked the artist on 2026-12-20" }]
+```
+
+The validator checks that every listed file exists and that no design uses
+an unverified file. Once permission is confirmed, move the file to
+`assets/source-images/`, add the design record with its credit and licence,
+and delete the entry.
 
 ## Styles (`categories.json`)
 
@@ -199,8 +244,22 @@ styles: easy designs, festival designs, floral, geometric, regional.
 ```
 
 - `match` selects designs by exactly one of `difficulty`, `category`,
-  `palette`, `motif`, `region` or `occasionKind` (`festival`, `daily`…).
+  `palette`, `motif`, `region`, `occasionKind` (`festival`, `daily`…) or
+  `arrangement` (`ner-pulli` or `idukku-pulli`, from `grid.type`) or
+  `tag` (a design tag such as `urli`, `toran`, `flower-border`,
+  `floating-flowers` or `wedding-entrance`).
   Use `designs` (an ordered list of slugs) instead for a hand-picked set.
+- Optional `cover`: the slug of one of the collection's own designs, used as
+  its picture on /categories (the build fails if it isn't in the collection).
+- Optional `featured: true` shows the collection in "Across every style" on
+  /categories (Festival, Geometric and mandala, Floral designs and decorations).
+- Optional `subgroups`: a list of `{ "occasion": slug }`, `{ "category": slug }`
+  or `{ "collection": slug }`, shown as "Inside this collection" with the
+  number of this collection's designs in each. A part with no published
+  designs yet (e.g. Ganesh Chaturthi) is listed as "Not in the atlas yet",
+  without a link.
+- Families: `kolam`, `rangoli` and `decoration` (urlis, torans, floating
+  flowers). Pookalam is a rangoli style laid in petals.
 - `{kind}` in the title becomes "Kolam", "Rangoli" or "Rangoli and Kolam",
   depending on the designs it actually holds.
 - **Publishing rules** (`lib/catalogue.js`): a collection gets a page only
@@ -209,6 +268,16 @@ styles: easy designs, festival designs, floral, geometric, regional.
   empty or duplicate page. Until then it has no page, link or sitemap entry,
   and its URL is a 404. It appears automatically once enough distinct
   designs exist. Styles and occasions get a page once they have one design.
+
+## Style pages
+
+Each style page (`/categories/<slug>`) is built from the data: the style's
+introduction and how-to from `categories.json`; a Featured row of its designs
+marked `featured`; links to the collections that hold part of it (ner and
+idukku pulli, mandalas, peacocks, lamps…), to its designs in Explore by
+difficulty and by white or colour, and to its occasions; the full gallery;
+and related styles, the same family first. Every count is counted, and links
+with nothing behind them are left out.
 
 ## Images on categories and homepage tiles
 

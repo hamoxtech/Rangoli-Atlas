@@ -8,13 +8,13 @@ import Pagination from "@/components/ui/Pagination";
 import { pageSegments, paginate, pagePath, pageSuffix, parsePageSegment } from "@/lib/pagination";
 import {
   getCategory,
+  getCategoryOverview,
   getDesign,
   getDesignsByCategory,
   getFamilies,
   getPublishedCategories,
   isCategoryPublished,
   linksWithin,
-  otherListings,
   toDesignSummary,
 } from "@/lib/data";
 import { breadcrumbJsonLd, designShareImage, itemListJsonLd, pageMetadata, withCount } from "@/lib/metadata";
@@ -46,7 +46,7 @@ export async function generateMetadata({ params }) {
   const cover = category.image?.design ? getDesign(category.image.design) : designs[0];
   return pageMetadata({
     title: `${category.name} designs${pageSuffix(page, pages)}`,
-    description: withCount(category.summary, designs.length, `${category.name} designs`) + (page > 1 ? ` Page ${page} of ${pages}.` : ""),
+    description: withCount(category.summary, designs.length, `${category.name} designs`, page > 1 ? 145 : 160) + (page > 1 ? ` Page ${page} of ${pages}.` : ""),
     path: pagePath(basePath, page),
     ...(cover && { image: designShareImage(cover) }),
   });
@@ -63,6 +63,13 @@ export default async function CategoryPage({ params }) {
     { label: category.name, href: `/categories/${category.slug}` },
   ];
   const within = linksWithin(categoryDesigns);
+  const overview = getCategoryOverview(category.slug);
+  const featured = page === 1 ? overview.featured.map(toDesignSummary) : [];
+  const browse = [
+    { id: "group-links", title: `Kinds of ${category.name.toLowerCase()}`, links: overview.groups },
+    { id: "difficulty-links", title: "By difficulty", links: overview.refine.difficulty },
+    { id: "palette-links", title: "White or colour", links: overview.refine.palette },
+  ].filter((list) => list.links.length > 0);
 
   return (
     <>
@@ -77,12 +84,27 @@ export default async function CategoryPage({ params }) {
           <p className="mt-4 text-sm text-ink-muted">Also known as {category.aliases.join(", ")}</p>
         )}
       </PageHeader>
+      {page === 1 && (featured.length > 0 || browse.length > 0) && (
+        <Container className="border-b border-rule py-12 sm:py-14">
+          {browse.length > 0 && (
+            <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+              {browse.map((list) => <LinkList key={list.id} {...list} />)}
+            </div>
+          )}
+          {featured.length > 0 && (
+            <section aria-labelledby="featured-heading" className={browse.length > 0 ? "mt-12" : ""}>
+              <h2 id="featured-heading" className="mb-8 text-3xl">Featured {category.name.toLowerCase()}</h2>
+              <DesignGrid designs={featured} columns={3} eagerCount={3} />
+            </section>
+          )}
+        </Container>
+      )}
       <Container className="grid gap-12 py-12 sm:py-16 lg:grid-cols-12">
         <div className="lg:col-span-8">
           <h2 className="mb-8 text-3xl">
-            {category.name} designs{pageSuffix(page, current.pages)}
+            {page === 1 ? `All ${categoryDesigns.length} ${category.name.toLowerCase()} designs` : `${category.name} designs${pageSuffix(page, current.pages)}`}
           </h2>
-          <DesignGrid designs={designs} columns={3} eagerCount={2} />
+          <DesignGrid designs={designs} columns={3} eagerCount={featured.length > 0 ? 0 : 2} />
           <Pagination basePath={basePath} page={page} pages={current.pages} label={`${category.name} pages`} />
         </div>
         <aside className="space-y-10 lg:col-span-4">
@@ -95,7 +117,7 @@ export default async function CategoryPage({ params }) {
             </section>
           )}
           <LinkList id="occasion-links" title={`${category.name} by occasion`} links={within.occasions} />
-          <LinkList id="style-links" title="Other styles" links={otherListings("categories", category.slug)} />
+          <LinkList id="style-links" title="Related styles" links={overview.related} />
           <LinkList id="collection-links" title="Collections" links={within.collections} />
         </aside>
       </Container>

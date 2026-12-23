@@ -84,5 +84,39 @@
       "Finish by sharpening the edges with a thin line of white."
     ],
     "order": 5
+  },
+  {
+    "slug": "pookalam",
+    "name": "Pookalam",
+    "family": "rangoli",
+    "aliases": [
+      "Athapookalam",
+      "Flower rangoli"
+    ],
+    "summary": "Round designs laid in flower petals instead of powder, made for Onam in Kerala.",
+    "description": "A pookalam is laid on the floor in fresh flower petals, sorted by colour, usually as a circle of concentric rings and wedges. It is made for Onam in Kerala. The designs here are illustrations: each colour stands for one kind of petal.",
+    "howTo": [
+      "Sort the petals by colour into separate baskets before you start.",
+      "Mark the outer circle and the rings with chalk or a string tied to a centre peg.",
+      "Fill from the centre outwards, one ring or wedge at a time, pressing the petals flat and close."
+    ],
+    "order": 6
+  },
+  {
+    "slug": "flower-decoration",
+    "name": "Flower decorations",
+    "family": "decoration",
+    "aliases": [
+      "Urli",
+      "Toran"
+    ],
+    "summary": "Urlis of floating flowers and lamps, mango-leaf torans and kalash arrangements for entrances.",
+    "description": "Arrangements to go with a floor design: a brass urli of water with floating flowers or lamps, a toran over the door, a kalash at the threshold. The designs here are illustrations to plan an arrangement from.",
+    "howTo": [
+      "For an urli, fill the bowl almost to the rim so flowers float level and lamps sit steady.",
+      "Cut flower heads short; float the largest first and space the rest around them.",
+      "For a toran, tie leaves and flowers to the cord in a repeating order before hanging it."
+    ],
+    "order": 7
   }
 ]

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+<title>9-dot square and diamond, a Pulli Kolam by Rangoli Atlas</title>
+<desc>White lines join neighbouring dots in a 3 × 3 square grid of 9 dots, forming a small diamond around the centre dot and a small square around the centre dot</desc>
+<rect width="800" height="800" fill="#8e3b26"/>
+<g fill="none" stroke-width="24.48" stroke-linecap="round" stroke-linejoin="round"><path stroke="#f6efe2" d="M400.00 112.00L688.00 400.00M688.00 400.00L400.00 688.00M400.00 688.00L112.00 400.00M112.00 400.00L400.00 112.00"/><path stroke="#f6efe2" d="M112.00 112.00L400.00 112.00M400.00 112.00L688.00 112.00M688.00 112.00L688.00 400.00M688.00 400.00L688.00 688.00M688.00 688.00L400.00 688.00M400.00 688.00L112.00 688.00M112.00 688.00L112.00 400.00M112.00 400.00L112.00 112.00"/></g>
+<g fill="#f6efe2"><circle cx="112.00" cy="112.00" r="30.60"/><circle cx="400.00" cy="112.00" r="30.60"/><circle cx="688.00" cy="112.00" r="30.60"/><circle cx="112.00" cy="400.00" r="30.60"/><circle cx="400.00" cy="400.00" r="30.60"/><circle cx="688.00" cy="400.00" r="30.60"/><circle cx="112.00" cy="688.00" r="30.60"/><circle cx="400.00" cy="688.00" r="30.60"/><circle cx="688.00" cy="688.00" r="30.60"/></g>
+</svg>

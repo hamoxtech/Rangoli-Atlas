@@ -2,7 +2,9 @@
   {
     "slug": "kolam",
     "name": "Kolam",
-    "aliases": ["Kolangal"],
+    "aliases": [
+      "Kolangal"
+    ],
     "summary": "Line drawings in rice flour, made at the threshold each morning in Tamil Nadu and across South India.",
     "description": "Kolam is drawn in front of homes, traditionally with rice flour that also feeds ants and birds. Many kolams are built on a grid of dots. \"Kolangal\" is the Tamil plural of kolam.",
     "order": 1
@@ -10,9 +12,19 @@
   {
     "slug": "rangoli",
     "name": "Rangoli",
-    "aliases": ["Rangavalli"],
+    "aliases": [
+      "Rangavalli"
+    ],
     "summary": "Floor art from across India, made with coloured powders, rice flour, sand or flower petals.",
     "description": "Rangoli is drawn at entrances and in courtyards to welcome guests and mark festivals. Designs range from geometric patterns to flowers, lamps and birds, and are usually filled with colour.",
     "order": 2
+  },
+  {
+    "slug": "decoration",
+    "name": "Flower decorations",
+    "aliases": [],
+    "summary": "Arrangements of fresh flowers, leaves and lamps that go with floor designs: urlis, floating flowers, torans and kalash.",
+    "description": "Not drawn on the floor but arranged: a brass urli of water with floating flowers or lamps, a toran of mango leaves and marigolds over the door, a kalash at the entrance. They often sit beside a rangoli or kolam on festival and ceremony days.",
+    "order": 3
   }
 ]

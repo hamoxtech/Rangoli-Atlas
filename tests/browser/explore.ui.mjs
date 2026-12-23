@@ -75,7 +75,7 @@ await check("initial load: count, first page, Load more", async () => {
   await goto("/designs");
   eq(await countText(), countLabel(records.length, false), "count");
   eq(await cardSlugs(), expected("").visible.map((r) => r.slug), "first page order");
-  eq(await evaluate(`[...document.querySelectorAll('button')].some(b => b.textContent.trim() === 'Load 3 more')`), true, "load more button");
+  eq(await evaluate(`[...document.querySelectorAll('button')].some(b => b.textContent.trim() === ${JSON.stringify(`Load ${Math.min(config.pageSize, records.length - config.pageSize)} more`)})`), records.length > config.pageSize, "load more button");
 });
 
 await check("URL-driven: 60 random filter/sort/search combinations match the logic", async () => {
@@ -138,11 +138,11 @@ await check("search + filters, then Clear all resets everything", async () => {
   eq(await countText(), countLabel(records.length, false), "all designs");
 });
 
-await check("sorting: Most dots puts the 61-dot diamond first", async () => {
+await check("sorting: Most dots puts the design with the most dots first", async () => {
   await goto("/designs");
   await evaluate(`(() => { const s = document.querySelector('select'); const set = Object.getOwnPropertyDescriptor(HTMLSelectElement.prototype, 'value').set; set.call(s, 'dots-desc'); s.dispatchEvent(new Event('change', { bubbles: true })); })()`);
   await sleep(200);
-  eq((await cardSlugs())[0], "sixty-one-dot-diamond", "first");
+  eq((await cardSlugs())[0], expected("sort=dots-desc").visible[0].slug, "first");
   eq(await search(), "?sort=dots-desc", "url");
 });
 
@@ -150,10 +150,10 @@ await check("Load more shows the rest, moves focus to the first new design, keep
   await goto("/designs");
   await evaluate(`[...document.querySelectorAll('button')].find(b => b.textContent.startsWith('Load')).setAttribute('data-l','1')`);
   await clickAt('[data-l="1"]'); await sleep(300);
-  eq((await cardSlugs()).length, records.length, "all cards");
+  eq((await cardSlugs()).length, Math.min(records.length, config.pageSize * 2), "two pages of cards");
   eq(await evaluate(`document.activeElement.getAttribute('href')`), `/kolam/${expected("page=2").visible[config.pageSize].slug}`, "focus");
   eq(await search(), "?page=2", "url");
-  eq(await evaluate(`[...document.querySelectorAll('button')].some(b => b.textContent.startsWith('Load'))`), false, "button gone");
+  eq(await evaluate(`[...document.querySelectorAll('button')].some(b => b.textContent.startsWith('Load'))`), records.length > config.pageSize * 2, "button only while more remain");
 });
 
 await check("favourite button saves without navigating; card click navigates", async () => {
@@ -183,14 +183,20 @@ await check("returning to Explore keeps filters (URL restored)", async () => {
   eq(await countText(), countLabel(expected("palette=colour").total, true), "count");
 });
 
-await check("empty state explains unpublished styles and offers working fixes", async () => {
-  await goto("/designs?category=pulli-kolam&difficulty=beginner");
-  eq(await evaluate(`document.body.innerText.includes("We haven't published any Pulli Kolam designs yet")`), true, "unpublished note");
-  const label = `Remove “Pulli Kolam”`;
+await check("empty state offers a working fix (remove a filter)", async () => {
+  // Find a real combination with no results: a style with a dot-count filter it has no designs for.
+  const styles = config.filters.find((g) => g.id === "category").options.filter((o) => o.match.category);
+  const dots = config.filters.find((g) => g.id === "dots").options;
+  let combo = null;
+  for (const style of styles) for (const dot of dots) if (!combo && expected(`category=${style.id}&dots=${dot.id}`).total === 0 && expected(`dots=${dot.id}`).total > 0) combo = { style, dot };
+  if (!combo) throw new Error("no empty combination in this catalogue");
+  await goto(`/designs?category=${combo.style.id}&dots=${combo.dot.id}`);
+  eq(await countText(), countLabel(0, true), "nothing found");
+  const label = `Remove “${combo.style.label}”`;
   await evaluate(`[...document.querySelectorAll('button')].find(b => b.textContent.startsWith(${JSON.stringify(label)})).setAttribute('data-s','1')`);
   await clickAt('[data-s="1"]'); await sleep(200);
-  eq(await search(), "?difficulty=beginner", "suggestion applied");
-  eq(await countText(), countLabel(expected("difficulty=beginner").total, true), "results back");
+  eq(await search(), `?dots=${combo.dot.id}`, "suggestion applied");
+  eq(await countText(), countLabel(expected(`dots=${combo.dot.id}`).total, true), "results back");
 });
 
 await check("a link to Explore with new params updates the gallery (search box follows)", async () => {
@@ -270,14 +276,14 @@ await check("design page: View larger opens the full-size viewer; Escape closes 
   eq(await evaluate(`document.activeElement.dataset.v`), "1", "focus returns to the button");
 });
 
-await check("design page: save updates the header count; download points at a real SVG", async () => {
+await check("design page: save updates the header count; download serves the print PNG", async () => {
   await evaluate(`localStorage.clear()`); await openPage(`/kolam/${DETAIL}`);
   await evaluate(`document.querySelector('main button[aria-pressed]').setAttribute('data-s','1')`);
   await clickAt('[data-s="1"]'); await sleep(200);
   eq(await evaluate(`document.querySelector('[data-s="1"]').getAttribute('aria-pressed')`), "true", "pressed");
   eq(await evaluate(`JSON.parse(localStorage.getItem('rangoli-atlas:favourites:v1')).includes('${DETAIL}')`), true, "stored");
-  const dl = await evaluate(`(async () => { const a = [...document.querySelectorAll('a[download]')].find(a => a.textContent.includes('Download SVG')); const r = await fetch(a.href); return [a.getAttribute('download'), r.status, (await r.text()).startsWith('<svg')]; })()`);
-  eq(dl, [`${DETAIL}.svg`, 200, true], "download");
+  const dl = await evaluate(`(async () => { const a = [...document.querySelectorAll('a[download]')].find(a => a.textContent.includes('Download PNG')); const r = await fetch(a.href); return [a.getAttribute('download'), r.status, r.headers.get('content-type')]; })()`);
+  eq(dl, [`${DETAIL}.png`, 200, "image/png"], "download");
   await evaluate(`localStorage.clear()`);
 });
 

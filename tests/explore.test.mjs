@@ -218,9 +218,7 @@ describe("search", () => {
         category.name,
         ...design.tags,
         design.description.split(" ").slice(0, 3).join(" "),
-        String(design.grid.dots),
-        `${design.grid.dots} dots`,
-        `${design.grid.size}-dot`,
+        ...(design.grid ? [String(design.grid.dots), `${design.grid.dots} dots`, `${design.grid.size}-dot`] : []),
         ...design.occasions.map((slug) => lookups.occasions.find((o) => o.slug === slug).name),
       ];
       for (const probe of probes) assert.ok(matchesQuery(record, probe), `${design.slug} not found by "${probe}"`);
@@ -245,7 +243,9 @@ describe("search", () => {
   });
 
   it("finds kolams by the Tamil plural, Kolangal", () => {
-    assert.equal(find("kolangal").length, realRecords.length);
+    const kolams = designs.filter((d) => lookups.categories.find((c) => c.slug === d.category).family === "kolam");
+    assert.ok(kolams.length > 0);
+    assert.deepEqual(find("kolangal").sort(), kolams.map((d) => d.slug).sort());
   });
 });
 

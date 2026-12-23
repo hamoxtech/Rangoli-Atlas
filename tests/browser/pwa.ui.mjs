@@ -142,9 +142,10 @@ await check("app shell and the first page are cached after the first visit", asy
     "pages cached",
     15000,
   );
-  const assets = await evaluate(`caches.open('${ASSETS}').then(c => c.keys()).then(k => k.map(r => new URL(r.url).pathname))`);
+  const assets = await evaluate(`caches.open('${ASSETS}').then(c => c.keys()).then(k => k.map(r => { const u = new URL(r.url); return u.pathname === '/_next/image' ? u.searchParams.get('url') : u.pathname; }))`);
   if (!assets.some((p) => p.endsWith(".css"))) throw new Error("no CSS cached");
   if (!assets.some((p) => p.endsWith(".woff2"))) throw new Error("no fonts cached");
+  // Raster artwork is served through the image optimiser (/_next/image?url=…).
   if (!assets.includes(first.artwork.src)) throw new Error("first page's artwork not cached");
 });
 
@@ -195,7 +196,7 @@ await check("offline: a visited design page opens, styled, with its artwork", as
   await open(`/kolam/${second.slug}`);
   eq(await evaluate(`document.querySelector('h1').textContent`), second.title, "title");
   eq(await evaluate(styled), true, "styled");
-  await waitFor(`[...document.images].some(i => i.src.endsWith("${second.artwork.src}") && i.complete && i.naturalWidth > 0)`, "artwork");
+  await waitFor(`[...document.images].some(i => (i.src.endsWith("${second.artwork.src}") || decodeURIComponent(i.currentSrc || i.src).includes("url=${second.artwork.src}")) && i.complete && i.naturalWidth > 0)`, "artwork");
 });
 
 await check("offline: the very first page (loaded before the worker took over) opens", async () => {

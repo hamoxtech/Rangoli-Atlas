@@ -31,7 +31,8 @@ export default function OccasionCollections({ occasions }) {
                       data-decorative=""
                       width={occasion.image.width}
                       height={occasion.image.height}
-                      unoptimized
+                      sizes="(min-width: 1024px) 25vw, 112px"
+                      unoptimized={occasion.image.src.endsWith(".svg")}
                       className="size-full object-cover transition-opacity group-hover:opacity-90"
                     />
                   )}

@@ -5,12 +5,17 @@
  * don't show SVG previews, so design pages point og:image at these.
  *
  * Run after adding or changing artwork:  npm run images
+ * Artwork is rendered from the clean original in assets/source-images by the
+ * image pipeline, so previews carry the watermark under the same rules as
+ * the site's images (owned or permitted artwork only).
  * Uses sharp, which Next.js already installs for image optimisation.
  */
 import { mkdir, readFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import sharp from "sharp";
 import { SITE } from "../constants/site.js";
+import { SOURCE_ROOT } from "../lib/artwork.js";
+import { renderDerivative } from "./images/pipeline.mjs";
 
 const ROOT = fileURLToPath(new URL("../", import.meta.url));
 const OUT = `${ROOT}public/og/designs/`;
@@ -23,11 +28,15 @@ const PAPER = "#f7f2e8";
 const PNG_OPTIONS = { palette: true, quality: 90, compressionLevel: 9, effort: 10 };
 
 const designs = JSON.parse(await readFile(`${ROOT}data/designs.json`, "utf8"));
+/** The design's artwork at preview size, watermarked if permitted. */
+async function preview(design) {
+  const source = await readFile(`${ROOT}${SOURCE_ROOT}${design.source.file}`);
+  return (await renderDerivative(source, design, "share", { extension: "png" })).buffer;
+}
 await mkdir(OUT, { recursive: true });
 
 for (const design of designs) {
-  const svg = await readFile(`${ROOT}public${design.artwork.src}`);
-  const art = await sharp(svg, { density: 144 }).resize(ART, ART, { fit: "contain", background: PAPER }).png().toBuffer();
+  const art = await sharp(await preview(design)).resize(ART, ART, { fit: "contain", background: PAPER }).png().toBuffer();
   await sharp({ create: { width: WIDTH, height: HEIGHT, channels: 3, background: PAPER } })
     .composite([{ input: art, left: (WIDTH - ART) / 2, top: (HEIGHT - ART) / 2 }])
     .png(PNG_OPTIONS)
@@ -43,8 +52,7 @@ const TILE = 300;
 const tiles = await Promise.all(
   picks.map(async (slug) => {
     const design = designs.find((d) => d.slug === slug);
-    const svg = await readFile(`${ROOT}public${design.artwork.src}`);
-    return sharp(svg, { density: 96 }).resize(TILE, TILE).png().toBuffer();
+    return sharp(await preview(design)).resize(TILE, TILE, { fit: "contain", background: PAPER }).png().toBuffer();
   }),
 );
 const xml = (text) => text.replace(/&/g, "&amp;").replace(/</g, "&lt;");

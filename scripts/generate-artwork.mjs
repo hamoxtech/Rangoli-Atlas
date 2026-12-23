@@ -24,6 +24,9 @@ import {
 } from "./kolam/mirror-curves.mjs";
 
 const OUT = fileURLToPath(new URL("../public/artwork/", import.meta.url));
+// Clean originals (never served): scripts/process-images.mjs makes the
+// watermarked public images from these.
+const SOURCES = fileURLToPath(new URL("../assets/source-images/kolams/", import.meta.url));
 const GUIDES_JSON = fileURLToPath(new URL("../data/guides.json", import.meta.url));
 
 // Grounds: washed courtyard floors. Ink: rice flour, or turmeric for festivals.
@@ -154,7 +157,7 @@ const record = (slug) => {
   return found;
 };
 
-await mkdir(`${OUT}designs`, { recursive: true });
+await mkdir(SOURCES, { recursive: true });
 const guides = {};
 await mkdir(`${OUT}illustrations`, { recursive: true });
 
@@ -174,7 +177,7 @@ for (const design of DESIGNS) {
     title: `${record(design.slug).title}, a Sikku Kolam by Rangoli Atlas`,
     desc: record(design.slug).artwork.alt,
   });
-  await writeFile(`${OUT}designs/${design.slug}.svg`, svg);
+  await writeFile(`${SOURCES}${design.slug}.svg`, svg);
 
   const guide = buildGuide(design, curves);
   const dir = `${OUT}guides/${design.slug}/`;
@@ -187,7 +190,9 @@ for (const design of DESIGNS) {
   console.log(`${design.slug}: ${design.dots.length} dots, ${curves.length} loop(s)`);
 }
 
-await writeFile(GUIDES_JSON, `${JSON.stringify(guides, null, 2)}\n`);
+// Merge: other scripts (generate-library.mjs) own the rest of the guides.
+const allGuides = { ...JSON.parse(await readFile(GUIDES_JSON, "utf8")), ...guides };
+await writeFile(GUIDES_JSON, `${JSON.stringify(allGuides, null, 2)}\n`);
 console.log(`data/guides.json: ${Object.keys(guides).length} guides`);
 
 // Category illustration: the bare dot grid every pulli kolam starts from.

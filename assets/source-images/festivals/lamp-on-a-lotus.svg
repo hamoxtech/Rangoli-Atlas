@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-400 -400 800 800" width="800" height="800">
+<title>Lamp on a lotus, a freehand rangoli by Rangoli Atlas</title>
+<desc>A lit clay lamp resting on an open pink lotus with eight petals, on a deep blue floor</desc>
+<rect x="-400" y="-400" width="800" height="800" fill="#1f2540"/>
+<g transform="scale(1)" stroke="#fbf8f2" stroke-width="3" stroke-linejoin="round"><path fill="#f28cb1" d="M-8.73 -39.04C-70.80 -170.92 -18.65 -296.41 0.00 -330.00C18.65 -296.41 70.80 -170.92 8.73 -39.04Z"/><path fill="#d6246e" d="M21.43 -33.77C70.80 -170.92 196.41 -222.78 233.35 -233.35C222.78 -196.41 170.92 -70.80 33.77 -21.43Z"/><path fill="#f28cb1" d="M39.04 -8.73C170.92 -70.80 296.41 -18.65 330.00 0.00C296.41 18.65 170.92 70.80 39.04 8.73Z"/><path fill="#d6246e" d="M33.77 21.43C170.92 70.80 222.78 196.41 233.35 233.35C196.41 222.78 70.80 170.92 21.43 33.77Z"/><path fill="#f28cb1" d="M8.73 39.04C70.80 170.92 18.65 296.41 0.00 330.00C-18.65 296.41 -70.80 170.92 -8.73 39.04Z"/><path fill="#d6246e" d="M-21.43 33.77C-70.80 170.92 -196.41 222.78 -233.35 233.35C-222.78 196.41 -170.92 70.80 -33.77 21.43Z"/><path fill="#f28cb1" d="M-39.04 8.73C-170.92 70.80 -296.41 18.65 -330.00 0.00C-296.41 -18.65 -170.92 -70.80 -39.04 -8.73Z"/><path fill="#d6246e" d="M-33.77 -21.43C-170.92 -70.80 -222.78 -196.41 -233.35 -233.35C-196.41 -222.78 -70.80 -170.92 -21.43 -33.77Z"/><circle r="120.00" fill="#8cc63f"/></g><g transform="translate(0 30) scale(2.1)"><g stroke="#fbf8f2">
+<path fill="#f26b1d" d="M-50 0Q-46 34 0 38Q46 34 50 0Q25 8 0 8Q-25 8 -50 0Z"/>
+<path fill="#fbf8f2" d="M-50 0Q-25 -9 0 -9Q25 -9 50 0Q25 8 0 8Q-25 8 -50 0Z"/>
+<path fill="#f26b1d" d="M-16 37L-22 50H22L16 37Z"/>
+<circle cx="-24" cy="20" r="4" fill="#fbf8f2"/><circle cx="0" cy="25" r="4" fill="#fbf8f2"/><circle cx="24" cy="20" r="4" fill="#fbf8f2"/>
+<path fill="#f2a516" d="M0 -66C12 -48 20 -30 12 -16C7 -9 -7 -9 -12 -16C-20 -30 -12 -48 0 -66Z"/>
+<path fill="#f5c518" d="M0 -44C6 -34 9 -26 5 -19C3 -16 -3 -16 -5 -19C-9 -26 -6 -34 0 -44Z"/>
+</g></g>
+</svg>

@@ -49,12 +49,25 @@ for (const count of sizes) {
 
   const real = read(dir, "designs");
   const synthetic = syntheticDesigns(real, count, read(dir, "occasions"));
-  // Each design needs its own file named after its slug (the validator
-  // checks this), so copy the reused artwork under the synthetic names.
+  // Each design has its own generated images named after its slug, so copy
+  // the reused images (main, card thumbnail, download, colourways) under the
+  // synthetic names. The build doesn't run the validator, so the image
+  // manifest needn't know about them.
+  const rename = (src, from, to) => {
+    const next = src.replace(`/${from}`, `/${to}`);
+    cpSync(join(dir, "public", src), join(dir, "public", next));
+    return next;
+  };
   for (const design of synthetic) {
-    const src = `/artwork/designs/${design.slug}.svg`;
-    cpSync(join(dir, "public", design.artwork.src), join(dir, "public", src));
-    design.artwork = { ...design.artwork, src };
+    const from = real.find((item) => item.artwork.src === design.artwork.src)?.slug;
+    if (!from) throw new Error(`no real design behind ${design.slug}`);
+    design.artwork = { ...design.artwork, src: rename(design.artwork.src, from, design.slug) };
+    design.thumbnail = { ...design.thumbnail, src: rename(design.thumbnail.src, from, design.slug) };
+    design.download = { ...design.download, src: rename(design.download.src, from, design.slug) };
+    design.source = { ...design.source, file: design.source.file.replace(`/${from}`, `/${design.slug}`) };
+    if (design.variants) {
+      design.variants = design.variants.map((variant) => ({ ...variant, image: { ...variant.image, src: rename(variant.image.src, from, design.slug) } }));
+    }
   }
   const designs = [...real, ...synthetic];
   writeFileSync(join(dir, "data", "designs.json"), JSON.stringify(designs, null, 2));

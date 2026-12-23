@@ -24,6 +24,11 @@ export const MOTIFS = [
   { id: "floral", label: "Floral" },
   { id: "figurative", label: "Figurative" },
   { id: "lamp", label: "Lamps" },
+  { id: "mandala", label: "Mandala" },
+  { id: "peacock", label: "Peacocks" },
+  { id: "paisley", label: "Paisley" },
+  { id: "bird", label: "Birds" },
+  { id: "animal", label: "Animals" },
 ];
 
 /** Overall outline of a design. Optional; mainly useful for colour rangoli. */
@@ -31,10 +36,33 @@ export const SHAPES = [
   { id: "circular", label: "Circular" },
   { id: "square", label: "Square" },
   { id: "diamond", label: "Diamond" },
+  { id: "hexagon", label: "Hexagon" },
   { id: "star", label: "Star" },
   { id: "border", label: "Border" },
   { id: "freeform", label: "Freeform" },
 ];
+
+/**
+ * How the artwork was made. Required on every design, so the site never
+ * presents a generated or digital design as a photograph of a floor.
+ */
+export const ARTWORK_TYPES = [
+  { id: "generated", label: "Generated from a construction rule" },
+  { id: "digital-illustration", label: "Digital illustration" },
+  { id: "photograph", label: "Photograph of a drawn design" },
+  { id: "scan", label: "Scan of a drawing" },
+];
+
+/**
+ * Dot arrangements of dot-grid kolams, from grid.type. Ner pulli: dots in
+ * straight rows and columns. Idukku pulli: every other row shifted by half
+ * a space, so dots sit in the gaps of the row above.
+ */
+export const DOT_ARRANGEMENTS = {
+  square: { id: "ner-pulli", label: "Ner pulli", explanation: "dots in straight rows and columns" },
+  diamond: { id: "ner-pulli", label: "Ner pulli", explanation: "dots in straight rows and columns, set out as a diamond" },
+  staggered: { id: "idukku-pulli", label: "Idukku pulli", explanation: "every other row shifted by half a space" },
+};
 
 /** Regional traditions a design belongs to. Optional on a design. */
 export const REGIONS = [
