@@ -19,7 +19,13 @@ export const SITE = {
   contactEmail: process.env.NEXT_PUBLIC_CONTACT_EMAIL || null,
   // Set NEXT_PUBLIC_SITE_URL in Vercel once a domain is chosen. Used for
   // absolute URLs in metadata (Open Graph, canonical links).
-  url: process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
+  // Without it, Vercel builds fall back to the project's production domain
+  // (set automatically by Vercel), and local builds to localhost.
+  url:
+    process.env.NEXT_PUBLIC_SITE_URL ||
+    (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "http://localhost:3000"),
+  // Studio credit at the very bottom of the footer.
+  builtBy: { name: "HAMOX", url: "https://hamox.in/", tagline: "Simple. Lovable. Complete." },
 };
 
 export const THEME_COLOR = "#f7f2e8";

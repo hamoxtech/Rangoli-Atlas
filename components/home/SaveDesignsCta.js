@@ -16,7 +16,7 @@ export default function SaveDesignsCta() {
             Keep the designs you love. Draw them for the next celebration.
           </h2>
           <p className="mt-5 max-w-xl text-lg leading-relaxed text-paper/80">
-            Every design downloads as a free SVG you can print or zoom on your phone. Tap the heart to
+            Every design downloads free as an image you can print or zoom on your phone. Tap the heart to
             keep it in your saved list on this device.
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">

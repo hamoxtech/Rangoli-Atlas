@@ -247,7 +247,8 @@ styles: easy designs, festival designs, floral, geometric, regional.
   `palette`, `motif`, `region`, `occasionKind` (`festival`, `daily`…) or
   `arrangement` (`ner-pulli` or `idukku-pulli`, from `grid.type`) or
   `tag` (a design tag such as `urli`, `toran`, `flower-border`,
-  `floating-flowers` or `wedding-entrance`).
+  `floating-flowers` or `wedding-entrance`) or `guide: true` (designs with a
+  step-by-step guide in `guides.json`).
   Use `designs` (an ordered list of slugs) instead for a hand-picked set.
 - Optional `cover`: the slug of one of the collection's own designs, used as
   its picture on /categories (the build fails if it isn't in the collection).
@@ -338,3 +339,12 @@ Keyed by design slug. Only designs whose structure is known (they have a
 which rewrites this file) or `artist` (hand-made; add by hand). Images live in
 `public/artwork/guides/<slug>/`. Designs without a guide show the style's
 general tips, labelled as such.
+
+## Homepage (home.json)
+
+- `beginner.designs`: 1 to 6 hand-picked slugs for "New to Kolam?". The build
+  checks each is a **beginner kolam** (Pulli or Sikku), so the section never
+  shows a rangoli under a kolam lesson. Cards say "Step-by-step guide" only
+  when the design has one in `guides.json`, otherwise "Design inspiration".
+- `guide`: the slug shown in the step-by-step highlight; it must have a guide.
+- "Recently added" is computed from `addedOn`; nothing to edit.

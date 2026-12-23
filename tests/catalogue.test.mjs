@@ -26,6 +26,8 @@ describe("collection rules", () => {
     assert.ok(!matchesRule(d("y"), { motif: "floral" }, kinds), "missing motifs never match");
     assert.ok(matchesRule(d("t", { tags: ["urli", "floating-flowers"] }), { tag: "urli" }, kinds));
     assert.ok(!matchesRule(d("u"), { tag: "urli" }, kinds), "missing tags never match");
+    assert.ok(matchesRule(d("k"), { guide: true }, kinds, new Set(["k"])), "has a guide");
+    assert.ok(!matchesRule(d("k"), { guide: true }, kinds), "no guide without guides data");
     assert.ok(matchesRule(d("g", { grid: { type: "staggered" } }), { arrangement: "idukku-pulli" }, kinds));
     assert.ok(!matchesRule(d("h", { grid: null }), { arrangement: "ner-pulli" }, kinds));
   });

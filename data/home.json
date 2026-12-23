@@ -50,21 +50,31 @@
     "everyday"
   ],
   "beginner": {
-    "title": "Start with nine dots",
-    "intro": "Every kolam artist began with a small grid. You need a steady hand more than talent, and a few minutes each morning.",
+    "title": "New to Kolam?",
+    "intro": "Start small. Learn one pattern at a time.",
     "steps": [
       {
-        "title": "Practise the dots",
-        "body": "Place a 3 × 3 grid with even spacing. Chalk on paper works, or rice flour pinched between finger and thumb at the doorstep."
+        "icon": "dots",
+        "title": "Place the dots",
+        "body": "Start with a simple 3 × 3 grid."
       },
       {
-        "title": "Trace one line",
-        "body": "Choose a design drawn with one continuous line. Follow it with your finger first, keeping midway between the dots."
+        "icon": "line",
+        "title": "Trace the lines",
+        "body": "Follow an easy pattern."
       },
       {
-        "title": "Grow the grid",
-        "body": "Once nine dots feel easy, move to thirteen and twenty, then the larger diamonds."
+        "icon": "grow",
+        "title": "Grow your grid",
+        "body": "Progress to larger dot patterns."
       }
+    ],
+    "designs": [
+      "nine-dot-petals",
+      "nine-dot-square-and-diamond",
+      "thirteen-dot-diamond",
+      "nineteen-dot-six-pointed-star"
     ]
-  }
+  },
+  "guide": "nine-dot-knot"
 }

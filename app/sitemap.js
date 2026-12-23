@@ -7,6 +7,7 @@ import {
   getPublishedOccasions,
 } from "@/lib/data";
 import { absoluteUrl } from "@/lib/metadata";
+import { SITE } from "@/constants/site";
 import { pageCount, pagePath } from "@/lib/pagination";
 import { designPath } from "@/lib/routes";
 
@@ -34,6 +35,9 @@ export default function sitemap() {
     page("/occasions"),
     ...getPublishedOccasions().flatMap((occasion) => listing(`/occasions/${occasion.slug}`, getDesignsByOccasion(occasion.slug))),
     page("/about"),
+    page("/privacy"),
+    page("/terms"),
+    ...(SITE.contactEmail ? [page("/submit")] : []),
     ...designs.map((design) => ({
       ...page(designPath(design.slug), design.addedOn),
       images: [absoluteUrl(design.artwork.src)],

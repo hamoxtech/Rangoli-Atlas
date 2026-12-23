@@ -14,7 +14,7 @@ const load = (name) => JSON.parse(readFileSync(new URL(`../../data/${name}.json`
 const designs = load("designs");
 const guides = load("guides");
 const { planPages } = await import(new URL("../../lib/catalogue.js", import.meta.url));
-const plan = planPages({ designs, categories: load("categories"), occasions: load("occasions"), collections: load("collections") });
+const plan = planPages({ designs, categories: load("categories"), occasions: load("occasions"), collections: load("collections"), guides: load("guides") });
 const internalLinks = new Map(); // href -> first page linking to it
 
 let passed = 0;

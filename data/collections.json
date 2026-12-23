@@ -37,6 +37,18 @@
     }
   },
   {
+    "slug": "step-by-step",
+    "name": "Step-by-step guides",
+    "title": "{kind} designs with step-by-step guides",
+    "description": "Designs with a dot grid and drawing steps traced from the design itself.",
+    "intro": [
+      "Each of these designs comes with its dot grid and numbered steps, traced from the finished line, so you can learn it one stroke at a time. Start with the smallest grids and work up."
+    ],
+    "match": {
+      "guide": true
+    }
+  },
+  {
     "slug": "festival",
     "name": "Festival designs",
     "title": "Festival {kind} designs",

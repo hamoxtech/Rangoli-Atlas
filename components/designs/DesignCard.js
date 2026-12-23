@@ -18,8 +18,9 @@ export default function DesignCard({
   sizes = "(min-width: 1024px) 25vw, 50vw",
   eager = false,
   headingLevel = 3,
+  showGuide = false,
 }) {
-  const { slug, title, categoryName, difficulty, dots, gridSize, artwork } = design;
+  const { slug, title, categoryName, difficulty, dots, gridSize, artwork, hasGuide } = design;
   const Heading = `h${headingLevel}`;
 
   return (
@@ -48,6 +49,11 @@ export default function DesignCard({
           {formatDifficulty(difficulty)}
         </p>
         <p className="text-sm text-ink-muted">{formatGrid(gridSize, dots)}</p>
+        {showGuide && (
+          <p className={`mt-1 text-sm font-medium ${hasGuide ? "text-maroon" : "text-ink-muted"}`}>
+            {hasGuide ? "Step-by-step guide" : "Design inspiration"}
+          </p>
+        )}
         <span
           aria-hidden="true"
           className="mt-auto inline-flex items-center gap-1 pt-2 text-sm font-semibold text-terracotta"

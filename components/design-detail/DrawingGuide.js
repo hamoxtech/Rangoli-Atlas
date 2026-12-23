@@ -16,7 +16,7 @@ export default function DrawingGuide({ guide, title, dots }) {
     <section aria-labelledby="draw-heading" className="border-t border-rule bg-paper-raised py-12 sm:py-16">
       <Container>
         <p className="eyebrow">Draw it yourself</p>
-        <h2 id="draw-heading" className="mt-2 text-3xl sm:text-4xl">
+        <h2 id="draw-heading" className="scroll-mt-24 mt-2 text-3xl sm:text-4xl">
           {steps.length + (dotGrid ? 1 : 0)} steps to draw the {title.toLowerCase()}
         </h2>
 

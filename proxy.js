@@ -5,11 +5,12 @@ import { NextResponse } from "next/server";
 import categories from "@/data/categories.json";
 import collections from "@/data/collections.json";
 import designs from "@/data/designs.json";
+import guides from "@/data/guides.json";
 import occasions from "@/data/occasions.json";
 import { planPages } from "@/lib/catalogue";
 import { parsePageSegment } from "@/lib/pagination";
 
-const plan = planPages({ designs, categories, occasions, collections });
+const plan = planPages({ designs, categories, occasions, collections, guides });
 const sizes = (pages) => new Map(pages.filter((page) => page.published).map((page) => [page.slug, page.designs.length]));
 /** Published listing pages and how many designs each holds (for /page/N). */
 const LISTINGS = {
@@ -28,6 +29,10 @@ const DESIGNS = new Set(designs.map((design) => design.slug));
  * a 404. Uses the same rules as the pages (lib/catalogue.js, lib/pagination.js).
  */
 export function proxy(request) {
+  // Submissions go by email; without an address the page has nothing to offer.
+  if (request.nextUrl.pathname.replace(/\/$/, "") === "/submit") {
+    return process.env.NEXT_PUBLIC_CONTACT_EMAIL ? NextResponse.next() : NextResponse.rewrite(new URL("/__not-found", request.url));
+  }
   const [, section, slug, ...rest] = request.nextUrl.pathname.split("/").filter((part, index) => index === 0 || part !== "");
   if (section === "kolam") {
     if (rest.length === 0 && DESIGNS.has(slug)) return NextResponse.next();
@@ -39,5 +44,5 @@ export function proxy(request) {
 }
 
 export const config = {
-  matcher: ["/kolam/:slug", "/categories/:slug/:rest*", "/occasions/:slug/:rest*", "/collections/:slug/:rest*"],
+  matcher: ["/submit", "/kolam/:slug", "/categories/:slug/:rest*", "/occasions/:slug/:rest*", "/collections/:slug/:rest*"],
 };

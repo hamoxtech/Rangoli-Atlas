@@ -15,11 +15,45 @@ export const UTILITY_NAV = {
   favourites: { href: "/favourites", label: "Saved designs" },
 };
 
-export const FOOTER_NAV = [
-  { href: "/designs", label: "Explore designs" },
-  { href: "/occasions", label: "Occasions" },
-  { href: "/designs#search", label: "Search" },
-  { href: "/favourites", label: "Saved designs" },
+/**
+ * Footer columns. Links name a style, collection or occasion by slug (the
+ * footer leaves out any without a published page) or a fixed route.
+ * `requires: "contactEmail"` links appear only when NEXT_PUBLIC_CONTACT_EMAIL is set.
+ */
+export const FOOTER_GROUPS = [
+  {
+    title: "Explore",
+    links: [
+      { href: "/designs", label: "All designs" },
+      { category: "pulli-kolam" },
+      { category: "sikku-kolam" },
+      { category: "colour-rangoli" },
+    ],
+  },
+  {
+    title: "Collections",
+    links: [
+      { collection: "peacock", label: "Peacock" },
+      { occasion: "pongal", label: "Pongal" },
+      { collection: "floral", label: "Floral" },
+      { occasion: "wedding", label: "Wedding" },
+      { collection: "festival", label: "Festival" },
+    ],
+  },
+  {
+    title: "Learn & About",
+    links: [
+      { collection: "beginner", label: "Beginner designs" },
+      { collection: "step-by-step", label: "Step-by-step guides" },
+      { href: "/about", label: "About" },
+      { href: "/submit", label: "Submit a design", requires: "contactEmail" },
+      { href: "/about#contact", label: "Contact", requires: "contactEmail" },
+    ],
+  },
 ];
 
-export const FOOTER_ABOUT_NAV = [{ href: "/about", label: "About & credits" }];
+/** Small links in the footer's bottom row. */
+export const FOOTER_LEGAL = [
+  { href: "/privacy", label: "Privacy" },
+  { href: "/terms", label: "Terms" },
+];
