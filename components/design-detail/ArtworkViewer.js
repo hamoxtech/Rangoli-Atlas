@@ -50,9 +50,12 @@ export default function ArtworkViewer({ image, title, children }) {
         </div>
         {/* Clicks on the padding around the image close the viewer, like the backdrop. */}
         <div className="flex min-h-0 flex-1 items-center justify-center p-3 sm:p-6" onClick={close}>
-          {/* eslint-disable-next-line @next/next/no-img-element -- full-size SVG, nothing to optimise */}
+          {/* Full-size original, shown as-is. loading="lazy": inside the closed
+              dialog it isn't fetched until the viewer is opened. */}
+          {/* eslint-disable-next-line @next/next/no-img-element -- the original file, deliberately unresized */}
           <img
             src={image.src}
+            loading="lazy"
             alt={image.alt}
             width={image.width}
             height={image.height}
@@ -62,7 +65,7 @@ export default function ArtworkViewer({ image, title, children }) {
         </div>
         <p className="px-4 pb-4 text-center text-sm text-paper/70 sm:pb-6">
           <a href={image.src} target="_blank" rel="noopener" className="underline underline-offset-4 hover:text-mustard">
-            Open the SVG file in a new tab
+            Open the full-size image in a new tab
           </a>
         </p>
       </dialog>

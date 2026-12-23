@@ -12,7 +12,7 @@ function Tile({ tile, wideOnMobile }) {
     >
       <ArtworkImage
         image={tile.image}
-        sizes="(min-width: 1024px) 20vw, (min-width: 640px) 33vw, 50vw"
+        sizes="(min-width: 1024px) 25vw, (min-width: 640px) 33vw, 50vw"
         className="transition-opacity group-hover:opacity-90"
       />
       <div className={wideOnMobile ? "sm:pt-3" : "pt-3"}>
@@ -32,10 +32,11 @@ export default function BrowseCategories({ tiles }) {
         <SectionHeading
           id="browse-heading"
           eyebrow="Browse"
-          title="Choose a style to begin"
-          action={{ href: "/categories", label: "All categories" }}
+          title="Choose where to begin"
+          action={{ href: "/categories", label: "All styles and collections" }}
         />
-        <ul className="grid grid-cols-2 gap-x-4 gap-y-8 sm:grid-cols-3 sm:gap-x-6 lg:grid-cols-5">
+        {/* Columns follow the number of tiles, which changes as styles gain designs. */}
+        <ul className={`grid grid-cols-2 gap-x-4 gap-y-8 sm:gap-x-6 ${tiles.length <= 3 ? "sm:grid-cols-3" : tiles.length === 4 ? "sm:grid-cols-4" : "sm:grid-cols-3 lg:grid-cols-5"}`}>
           {tiles.map((tile, index) => {
             // An odd last tile spans the row on phones instead of sitting alone.
             const wideOnMobile = index === tiles.length - 1 && tiles.length % 2 === 1;

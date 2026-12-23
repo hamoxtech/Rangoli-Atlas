@@ -219,11 +219,13 @@ function dotsSvg(grid, px, r, fill) {
  * Finished artwork. `ink` is one colour, or a list used loop by loop (dots
  * take the first), for designs drawn in several coloured powders.
  */
-export function renderSvg(grid, curves, { size = 800, background, ink, title }) {
+const xmlText = (text) => String(text).replace(/&/g, "&amp;").replace(/</g, "&lt;");
+
+export function renderSvg(grid, curves, { size = 800, background, ink, title, desc }) {
   const inks = Array.isArray(ink) ? ink : [ink];
   const { px, stroke } = frame(grid, size);
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${size} ${size}" width="${size}" height="${size}">
-<title>${title}</title>
+<title>${xmlText(title)}</title>${desc ? `\n<desc>${xmlText(desc)}</desc>` : ""}
 <rect width="${size}" height="${size}" fill="${background}"/>
 <g fill="none" stroke-width="${stroke.toFixed(2)}" stroke-linecap="round" stroke-linejoin="round">${curves.map((c, i) => `<path stroke="${inks[i % inks.length]}" d="${pathData(c, px)}"/>`).join("")}</g>
 ${dotsSvg(grid, px, stroke * 0.9, inks[0])}
@@ -262,7 +264,7 @@ export function renderGuideSvg(grid, curves, { size = 600, title, done = [], cur
     markerSvg = `<circle cx="${start[0].toFixed(2)}" cy="${start[1].toFixed(2)}" r="${(stroke * 2).toFixed(2)}" fill="none" stroke="${GUIDE.current}" stroke-width="${(stroke * 0.8).toFixed(2)}"/><path fill="${GUIDE.current}" d="M${fmt(tip)}L${fmt(left)}L${fmt(right)}Z"/>`;
   }
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${size} ${size}" width="${size}" height="${size}">
-<title>${title}</title>
+<title>${xmlText(title)}</title>
 <rect width="${size}" height="${size}" fill="${GUIDE.paper}"/>
 <g fill="none" stroke-width="${stroke.toFixed(2)}" stroke-linecap="round" stroke-linejoin="round">${draw(done, GUIDE.done)}${draw(current, GUIDE.current)}</g>
 ${dotsSvg(grid, px, stroke * 1.05, GUIDE.dot)}${markerSvg}

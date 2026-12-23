@@ -10,7 +10,7 @@
  * to the construction code can't silently alter a published design.
  * Metadata (dots, loops) must match data/designs.json.
  */
-import { mkdir, writeFile } from "node:fs/promises";
+import { mkdir, writeFile, readFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import {
   createGrid,
@@ -147,6 +147,13 @@ function buildGuide(design, curves) {
   };
 }
 
+const RECORDS = JSON.parse(await readFile(fileURLToPath(new URL("../data/designs.json", import.meta.url)), "utf8"));
+const record = (slug) => {
+  const found = RECORDS.find((item) => item.slug === slug);
+  if (!found) throw new Error(`${slug}: add it to data/designs.json first`);
+  return found;
+};
+
 await mkdir(`${OUT}designs`, { recursive: true });
 const guides = {};
 await mkdir(`${OUT}illustrations`, { recursive: true });
@@ -161,7 +168,11 @@ for (const design of DESIGNS) {
   const svg = renderSvg(grid, curves, {
     background: GROUND[design.ground],
     ink: design.ink ?? RICE,
-    title: design.slug.replaceAll("-", " "),
+    // Title and description come from data/designs.json, so the file
+    // carries the same name and alt text as the page (useful when the SVG is
+    // opened or shared on its own).
+    title: `${record(design.slug).title}, a Sikku Kolam by Rangoli Atlas`,
+    desc: record(design.slug).artwork.alt,
   });
   await writeFile(`${OUT}designs/${design.slug}.svg`, svg);
 

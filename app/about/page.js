@@ -1,5 +1,6 @@
 import Container from "@/components/ui/Container";
 import PageHeader from "@/components/ui/PageHeader";
+import { ANALYTICS } from "@/constants/analytics";
 import { SITE } from "@/constants/site";
 import { pageMetadata } from "@/lib/metadata";
 
@@ -42,6 +43,9 @@ const SECTIONS = [
     heading: "What we store",
     body: [
       "There are no accounts. Designs you save are kept in your browser's local storage on this device, and are never sent to a server. Clearing your browser data removes them.",
+      ...(ANALYTICS
+        ? [`We use ${ANALYTICS.provider === "plausible" ? "Plausible" : "Google Analytics"} to count visits and which designs are downloaded, saved or shared, and to measure page speed. Saved designs are never sent.`]
+        : ["We do not use analytics or tracking scripts."]),
     ],
   },
 ];

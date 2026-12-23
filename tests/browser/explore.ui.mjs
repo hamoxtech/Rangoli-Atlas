@@ -32,13 +32,34 @@ const send = (method, params = {}) => new Promise((res, rej) => { const i = ++id
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const evaluate = async (expr) => { const r = await send("Runtime.evaluate", { expression: expr, awaitPromise: true, returnByValue: true }); if (r.exceptionDetails) throw new Error(r.exceptionDetails.exception?.description ?? expr); return r.result.value; };
 const waitFor = async (expr, label, timeout = 5000) => { const end = Date.now() + timeout; while (Date.now() < end) { if (await evaluate(expr).catch(() => false)) return; await sleep(50); } throw new Error("Timed out: " + label); };
-const goto = async (path) => { await send("Page.navigate", { url: BASE + path }); await sleep(300); await waitFor(`document.readyState === "complete" && !!document.querySelector('[role=status]')`, "page " + path, 10000); await sleep(150); };
+// The gallery's own result count (cards have their own sr-only live regions).
+const COUNT = "p[role=status][aria-live]";
+// Ready once the interactive gallery has replaced the static first page,
+// which has no live count. Waiting for any [role=status] was a race: the
+// static cards' save buttons match it before the gallery takes over.
+const goto = async (path) => { await send("Page.navigate", { url: BASE + path }); await sleep(300); await waitFor(`document.readyState === "complete" && !!document.querySelector('${COUNT}')?.textContent`, "page " + path, 10000); await sleep(150); };
+// Scrolls the element into view, then waits until its position is the same
+// on two consecutive frames before clicking. The filter panel is sticky with
+// its own scroll area, and clicking on a still-settling position sometimes
+// hit the neighbouring option.
 const clickAt = async (selector) => {
-  const box = await evaluate(`(() => { const el = document.querySelector(${JSON.stringify(selector)}); el.scrollIntoView({block:"center"}); const r = el.getBoundingClientRect(); return { x: r.x + r.width / 2, y: r.y + r.height / 2 }; })()`);
-  await sleep(50);
+  const box = await evaluate(`(async () => {
+    const el = document.querySelector(${JSON.stringify(selector)});
+    el.scrollIntoView({ block: "center" });
+    const frame = () => new Promise((resolve) => requestAnimationFrame(resolve));
+    const centre = () => { const r = el.getBoundingClientRect(); return { x: r.x + r.width / 2, y: r.y + r.height / 2 }; };
+    let previous = centre();
+    for (let i = 0; i < 20; i++) {
+      await frame();
+      const now = centre();
+      if (now.x === previous.x && now.y === previous.y) return now;
+      previous = now;
+    }
+    return previous;
+  })()`);
   for (const type of ["mousePressed", "mouseReleased"]) await send("Input.dispatchMouseEvent", { type, x: box.x, y: box.y, button: "left", clickCount: 1 });
 };
-const countText = () => evaluate(`document.querySelector('[role=status][aria-live]').textContent`);
+const countText = () => evaluate(`document.querySelector('${COUNT}').textContent`);
 const cardSlugs = () => evaluate(`[...document.querySelectorAll('main ul a[href^="/kolam/"]')].map(a => a.getAttribute('href').split('/').pop())`);
 const search = () => evaluate(`location.search`);
 let passed = 0; const failures = [];
@@ -176,14 +197,18 @@ await check("a link to Explore with new params updates the gallery (search box f
   await goto("/designs");
   await clickAt('input[type=search]');
   await send("Input.insertText", { text: "pongal" }); await sleep(500);
-  await clickAt('header a[aria-label="Rangoli Atlas, home"]');
-  await waitFor(`location.pathname === '/'`, "home");
+  // Leave for a design page (client-side), then follow its "more designs at
+  // this level" link back into Explore with different params.
+  await clickAt('main ul li a[href^="/kolam/"]');
+  await waitFor(`location.pathname.startsWith('/kolam/')`, "design page");
   await sleep(300);
-  await clickAt('a[href="/designs?difficulty=beginner"]');
+  const href = await evaluate(`document.querySelector('main a[href^="/designs?difficulty="]').getAttribute('href')`);
+  const params = href.split("?")[1];
+  await clickAt(`main a[href="${href}"]`);
   await waitFor(`location.pathname === '/designs'`, "explore"); await sleep(400);
-  eq(await search(), "?difficulty=beginner", "url");
+  eq(await search(), `?${params}`, "url");
   eq(await evaluate(`document.querySelector('input[type=search]').value`), "", "search box follows URL");
-  eq(await countText(), countLabel(expected("difficulty=beginner").total, true), "count");
+  eq(await countText(), countLabel(expected(params).total, true), "count");
 });
 
 await check("#search focuses the search box", async () => {

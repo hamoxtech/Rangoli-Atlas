@@ -35,7 +35,13 @@
     },
     "addedOn": "2026-12-22",
     "featured": false,
-    "palette": "white"
+    "palette": "white",
+    "motifs": [
+      "geometric"
+    ],
+    "regions": [
+      "tamil-nadu"
+    ]
   },
   {
     "slug": "thirteen-dot-diamond",
@@ -73,7 +79,13 @@
     },
     "addedOn": "2026-12-22",
     "featured": false,
-    "palette": "white"
+    "palette": "white",
+    "motifs": [
+      "geometric"
+    ],
+    "regions": [
+      "tamil-nadu"
+    ]
   },
   {
     "slug": "woven-twenty",
@@ -111,7 +123,13 @@
     },
     "addedOn": "2026-12-22",
     "featured": false,
-    "palette": "white"
+    "palette": "white",
+    "motifs": [
+      "geometric"
+    ],
+    "regions": [
+      "tamil-nadu"
+    ]
   },
   {
     "slug": "twenty-five-dot-single-line",
@@ -150,7 +168,13 @@
     },
     "addedOn": "2026-12-22",
     "featured": true,
-    "palette": "white"
+    "palette": "white",
+    "motifs": [
+      "geometric"
+    ],
+    "regions": [
+      "tamil-nadu"
+    ]
   },
   {
     "slug": "diamond-of-twenty-five",
@@ -188,7 +212,13 @@
     },
     "addedOn": "2026-12-22",
     "featured": true,
-    "palette": "white"
+    "palette": "white",
+    "motifs": [
+      "geometric"
+    ],
+    "regions": [
+      "tamil-nadu"
+    ]
   },
   {
     "slug": "five-loop-square",
@@ -227,7 +257,13 @@
     },
     "addedOn": "2026-12-22",
     "featured": true,
-    "palette": "white"
+    "palette": "white",
+    "motifs": [
+      "geometric"
+    ],
+    "regions": [
+      "tamil-nadu"
+    ]
   },
   {
     "slug": "three-loop-diamond",
@@ -266,7 +302,13 @@
     },
     "addedOn": "2026-12-22",
     "featured": true,
-    "palette": "colour"
+    "palette": "colour",
+    "motifs": [
+      "geometric"
+    ],
+    "regions": [
+      "tamil-nadu"
+    ]
   },
   {
     "slug": "forty-one-dot-diamond",
@@ -305,7 +347,13 @@
     },
     "addedOn": "2026-12-22",
     "featured": false,
-    "palette": "white"
+    "palette": "white",
+    "motifs": [
+      "geometric"
+    ],
+    "regions": [
+      "tamil-nadu"
+    ]
   },
   {
     "slug": "forty-nine-dot-lattice",
@@ -345,7 +393,13 @@
     },
     "addedOn": "2026-12-22",
     "featured": true,
-    "palette": "white"
+    "palette": "white",
+    "motifs": [
+      "geometric"
+    ],
+    "regions": [
+      "tamil-nadu"
+    ]
   },
   {
     "slug": "nine-dot-petals",
@@ -371,6 +425,12 @@
     },
     "loops": 1,
     "palette": "colour",
+    "motifs": [
+      "geometric"
+    ],
+    "regions": [
+      "tamil-nadu"
+    ],
     "artwork": {
       "src": "/artwork/designs/nine-dot-petals.svg",
       "width": 800,
@@ -410,6 +470,12 @@
     },
     "loops": 3,
     "palette": "colour",
+    "motifs": [
+      "geometric"
+    ],
+    "regions": [
+      "tamil-nadu"
+    ],
     "artwork": {
       "src": "/artwork/designs/thirteen-dot-three-loops.svg",
       "width": 800,
@@ -449,6 +515,12 @@
     },
     "loops": 2,
     "palette": "white",
+    "motifs": [
+      "geometric"
+    ],
+    "regions": [
+      "tamil-nadu"
+    ],
     "artwork": {
       "src": "/artwork/designs/sixteen-dot-twin-loops.svg",
       "width": 800,
@@ -490,6 +562,12 @@
     },
     "loops": 5,
     "palette": "colour",
+    "motifs": [
+      "geometric"
+    ],
+    "regions": [
+      "tamil-nadu"
+    ],
     "artwork": {
       "src": "/artwork/designs/five-colour-square.svg",
       "width": 800,
@@ -529,6 +607,12 @@
     },
     "loops": 2,
     "palette": "white",
+    "motifs": [
+      "geometric"
+    ],
+    "regions": [
+      "tamil-nadu"
+    ],
     "artwork": {
       "src": "/artwork/designs/thirty-six-dot-twin-loops.svg",
       "width": 800,
@@ -568,6 +652,12 @@
     },
     "loops": 1,
     "palette": "white",
+    "motifs": [
+      "geometric"
+    ],
+    "regions": [
+      "tamil-nadu"
+    ],
     "artwork": {
       "src": "/artwork/designs/sixty-one-dot-diamond.svg",
       "width": 800,

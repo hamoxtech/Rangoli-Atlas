@@ -2,17 +2,15 @@
 
 What is real, what is generated, and what still needs an artist.
 
-## Placeholders to replace before launch
+## Placeholders
 
-| File | Used for | What is needed |
-| --- | --- | --- |
-| `public/artwork/placeholders/freehand-rangoli.svg` | Freehand Rangoli category tile and page | A freehand rangoli (flowers, vines, lamps or birds) |
-| `public/artwork/placeholders/colour-rangoli.svg` | Colour Rangoli category tile and page | A colour-filled rangoli |
+None are shown on the site. Styles without designs have no page or homepage
+tile (they are listed as "not in the atlas yet"), and a style's picture
+defaults to its first design's artwork, so adding the first Freehand or
+Colour Rangoli design is all a style needs.
 
-Both are labelled "Placeholder" in the file itself and with a badge in the UI.
-To replace one, add the artwork as a design in `data/designs.json` (see
-`data/README.md`) and point the category's `image` at it in
-`data/categories.json`, e.g. `"image": { "design": "<slug>" }`.
+`public/artwork/placeholders/freehand-rangoli.svg` and
+`colour-rangoli.svg` are no longer referenced and can be deleted.
 
 ## Gaps in the catalogue
 
@@ -20,9 +18,14 @@ To replace one, add the artwork as a design in `data/designs.json` (see
   shows the bare dot grid (`public/artwork/illustrations/pulli-dot-grid.svg`),
   which is an honest illustration of the starting grid, not a design.
 - **Freehand Rangoli** and **Colour Rangoli**: no designs yet.
+- **Freehand Kolam**: defined as a style, no designs yet.
 - All fifteen current designs are Sikku Kolam, so the homepage repeats some
   artwork across sections, and the Pulli Kolam, Freehand Rangoli and Colour
   Rangoli filters on Explore return nothing yet (the page explains this).
+- Collections waiting for distinct designs: Floral (none yet), Geometric and
+  Tamil Nadu (same designs as the Sikku Kolam page), Advanced (same as
+  Weddings), Seasonal (same as Margazhi). Each appears by itself once it has
+  designs of its own.
 
 ## Generated designs
 

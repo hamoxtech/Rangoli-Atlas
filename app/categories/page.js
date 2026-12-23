@@ -3,7 +3,15 @@ import ArtworkImage from "@/components/ui/ArtworkImage";
 import Container from "@/components/ui/Container";
 import PageHeader from "@/components/ui/PageHeader";
 import SectionHeading from "@/components/ui/SectionHeading";
-import { getCategoriesByFamily, getDesignsByCategory, getFamilies, resolveImage } from "@/lib/data";
+import TaxonomyCard from "@/components/ui/TaxonomyCard";
+import {
+  categoryImage,
+  getCollections,
+  getDesignsByCategory,
+  getFamilies,
+  getPublishedCategories,
+  getUpcomingCategories,
+} from "@/lib/data";
 import { formatDesignCount } from "@/lib/format";
 import { pageMetadata } from "@/lib/metadata";
 
@@ -15,6 +23,9 @@ export const metadata = pageMetadata({
 
 export default function CategoriesPage() {
   const families = getFamilies();
+  const publishedStyles = getPublishedCategories();
+  const upcoming = getUpcomingCategories();
+  const collections = getCollections();
 
   return (
     <>
@@ -32,11 +43,12 @@ export default function CategoriesPage() {
               title={family.name}
               description={family.description}
             />
+            {publishedStyles.some((category) => category.family === family.slug) && (
             <ul className="grid gap-10 sm:grid-cols-2">
-              {getCategoriesByFamily(family.slug).map((category) => (
+              {publishedStyles.filter((category) => category.family === family.slug).map((category) => (
                 <li key={category.slug}>
                   <Link href={`/categories/${category.slug}`} className="group grid grid-cols-[7rem_1fr] gap-5 sm:grid-cols-[9rem_1fr]">
-                    <ArtworkImage image={resolveImage(category.image)} sizes="9rem" />
+                    <ArtworkImage image={categoryImage(category)} sizes="9rem" />
                     <div>
                       <h3 className="text-2xl leading-tight group-hover:text-terracotta">{category.name}</h3>
                       <p className="mt-2 leading-relaxed text-ink-muted">{category.summary}</p>
@@ -46,8 +58,46 @@ export default function CategoriesPage() {
                 </li>
               ))}
             </ul>
+            )}
+            {upcoming.some((category) => category.family === family.slug) && (
+              <div className="mt-8 border-t border-rule pt-6">
+                <h3 className="eyebrow">Not in the atlas yet</h3>
+                <ul className="mt-3 space-y-3">
+                  {upcoming
+                    .filter((category) => category.family === family.slug)
+                    .map((category) => (
+                      <li key={category.slug} className="leading-relaxed text-ink-muted">
+                        <span className="font-medium text-ink">{category.name}</span>: {category.summary} Designs
+                        will be added as artists share them.
+                      </li>
+                    ))}
+                </ul>
+              </div>
+            )}
           </section>
         ))}
+        {collections.length > 0 && (
+          <section id="collections" aria-labelledby="collections-heading" className="scroll-mt-24">
+            <SectionHeading
+              id="collections-heading"
+              eyebrow="Collections"
+              title="Designs grouped for you"
+              action={{ href: "/collections", label: "All collections" }}
+            />
+            <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+              {collections.map((collection) => (
+                <li key={collection.slug}>
+                  <TaxonomyCard
+                    href={`/collections/${collection.slug}`}
+                    title={collection.name}
+                    summary={collection.description}
+                    meta={formatDesignCount(collection.count)}
+                  />
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
       </Container>
     </>
   );

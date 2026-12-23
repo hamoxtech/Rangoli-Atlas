@@ -41,6 +41,7 @@ export default function DrawingGuide({ guide, title, dots }) {
               <a
                 href={dotGrid.src}
                 download={dotGrid.src.split("/").slice(-2).join("-")}
+                data-track="download_dot_grid"
                 className="mt-4 inline-flex min-h-11 items-center gap-2 font-medium text-terracotta underline-offset-4 hover:underline"
               >
                 <Icon name="download" className="size-4" />

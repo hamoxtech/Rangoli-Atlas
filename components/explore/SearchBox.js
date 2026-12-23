@@ -21,7 +21,7 @@ export default function SearchBox({ value, onChange, suggestions }) {
         <label htmlFor={inputId} className="sr-only">
           Search designs
         </label>
-        <div className="flex items-center gap-3 border border-ink/20 bg-paper-raised px-4 focus-within:border-terracotta">
+        <div className="flex items-center gap-3 border border-ink/20 bg-paper-raised px-4 focus-within:border-terracotta focus-within:outline-2 focus-within:outline-offset-2 focus-within:outline-terracotta">
           <Icon name="search" className="size-5 shrink-0 text-ink-muted" />
           <input
             ref={inputRef}
@@ -33,7 +33,7 @@ export default function SearchBox({ value, onChange, suggestions }) {
             placeholder="Search by name, dots, style or occasion"
             autoComplete="off"
             enterKeyHint="search"
-            className="h-13 w-full min-w-0 bg-transparent text-base placeholder:text-ink-muted/80 focus:outline-none [&::-webkit-search-cancel-button]:appearance-none"
+            className="h-13 w-full min-w-0 bg-transparent text-base placeholder:text-ink-muted focus:outline-none [&::-webkit-search-cancel-button]:appearance-none"
           />
           {value && (
             <button

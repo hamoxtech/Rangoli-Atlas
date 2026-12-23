@@ -1,23 +1,41 @@
 import { notFound } from "next/navigation";
 import DesignGrid from "@/components/designs/DesignGrid";
-import ButtonLink from "@/components/ui/ButtonLink";
 import Container from "@/components/ui/Container";
-import EmptyState from "@/components/ui/EmptyState";
 import JsonLd from "@/components/ui/JsonLd";
 import LinkList from "@/components/ui/LinkList";
 import PageHeader from "@/components/ui/PageHeader";
-import { getCategories, getDesignsByOccasion, getOccasion, getOccasions, toDesignSummary } from "@/lib/data";
+import Pagination from "@/components/ui/Pagination";
+import { pageSegments, paginate, pagePath, pageSuffix, parsePageSegment } from "@/lib/pagination";
+import {
+  familyWording,
+  getCategories,
+  getDesignsByOccasion,
+  getOccasion,
+  getPublishedOccasions,
+  isOccasionPublished,
+  linksWithin,
+  otherListings,
+  toDesignSummary,
+} from "@/lib/data";
 import { formatDesignCount } from "@/lib/format";
-import { breadcrumbJsonLd, designShareImage, pageMetadata } from "@/lib/metadata";
+import { breadcrumbJsonLd, designShareImage, itemListJsonLd, pageMetadata } from "@/lib/metadata";
+import { designPath } from "@/lib/routes";
 
+/** Only occasions with designs get pages (lib/catalogue.js), split into /page/N when large. */
 export function generateStaticParams() {
-  return getOccasions().map((occasion) => ({ slug: occasion.slug }));
+  return getPublishedOccasions().flatMap((occasion) =>
+    pageSegments(getDesignsByOccasion(occasion.slug).length).map((page) => ({ slug: occasion.slug, page })),
+  );
 }
 
-function load(slug) {
+async function load(params) {
+  const { slug, page } = await params;
   const occasion = getOccasion(slug);
-  if (!occasion) notFound();
-  return { occasion, designs: getDesignsByOccasion(occasion.slug) };
+  if (!occasion || !isOccasionPublished(slug)) notFound();
+  const designs = getDesignsByOccasion(occasion.slug);
+  const number = parsePageSegment(page, designs.length);
+  if (!number) notFound();
+  return { occasion, designs, page: number, basePath: `/occasions/${occasion.slug}` };
 }
 
 /** "Sikku Kolam" or "Sikku Kolam and Colour Rangoli": the styles actually present. */
@@ -29,57 +47,56 @@ function styleNames(designs) {
 }
 
 export async function generateMetadata({ params }) {
-  const { occasion, designs } = load((await params).slug);
+  const { occasion, designs, page, basePath } = await load(params);
+  const { pages } = paginate(designs, page);
   return pageMetadata({
-    title: `${occasion.name} Kolam and Rangoli designs`,
+    // Named after what is actually here: "Pongal Kolam designs" while only
+    // kolams exist, "Pongal Rangoli and Kolam designs" once both do.
+    title: `${occasion.name} ${familyWording(designs)} designs${pageSuffix(page, pages)}`,
     description:
-      designs.length > 0
-        ? `${occasion.summary} ${formatDesignCount(designs.length)} in ${styleNames(designs)}, free to download and draw.`
-        : occasion.summary,
-    path: `/occasions/${occasion.slug}`,
-    ...(designs[0] && { image: designShareImage(designs[0]) }),
-    // Thin until designs exist: usable, but kept out of search results.
-    index: designs.length > 0,
+      `${occasion.summary} ${formatDesignCount(designs.length)} in ${styleNames(designs)}, free to download and draw.` +
+      (page > 1 ? ` Page ${page} of ${pages}.` : ""),
+    path: pagePath(basePath, page),
+    image: designShareImage(designs[0]),
   });
 }
 
 export default async function OccasionPage({ params }) {
-  const { occasion, designs: occasionDesigns } = load((await params).slug);
-  const designs = occasionDesigns.map(toDesignSummary);
+  const { occasion, designs: occasionDesigns, page, basePath } = await load(params);
+  const current = paginate(occasionDesigns, page);
+  const designs = current.items.map(toDesignSummary);
   const crumbs = [
     { label: "Home", href: "/" },
     { label: "Occasions", href: "/occasions" },
     { label: occasion.name, href: `/occasions/${occasion.slug}` },
   ];
-  const otherOccasions = getOccasions()
-    .filter((item) => item.slug !== occasion.slug)
-    .map((item) => ({ label: item.name, href: `/occasions/${item.slug}`, count: getDesignsByOccasion(item.slug).length }));
-  const styles = getCategories()
-    .map((category) => ({
-      label: category.name,
-      href: `/categories/${category.slug}`,
-      count: occasionDesigns.filter((design) => design.category === category.slug).length,
-    }))
-    .filter((link) => link.count > 0);
+  const within = linksWithin(occasionDesigns);
 
   return (
     <>
-      <JsonLd data={{ "@context": "https://schema.org", ...breadcrumbJsonLd(crumbs) }} />
-      <PageHeader breadcrumbs={crumbs} eyebrow="Occasion" title={occasion.name} description={occasion.summary} />
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@graph": [breadcrumbJsonLd(crumbs), itemListJsonLd(`${occasion.name} designs`, current.items, designPath, current.start)],
+        }}
+      />
+      <PageHeader
+        breadcrumbs={crumbs}
+        eyebrow="Occasion"
+        title={`${occasion.name} ${familyWording(occasionDesigns)} designs`}
+        description={occasion.summary}
+      />
       <Container className="py-10 sm:py-14">
-        {designs.length > 0 ? (
-          <DesignGrid designs={designs} />
-        ) : (
-          <EmptyState
-            title={`No ${occasion.name} designs yet`}
-            action={<ButtonLink href="/occasions" variant="secondary">See other occasions</ButtonLink>}
-          >
-            Designs for this occasion will appear here once they are drawn and credited.
-          </EmptyState>
-        )}
-        <div className="mt-14 grid gap-10 border-t border-rule pt-10 md:grid-cols-2">
-          <LinkList id="style-links" title={`Styles for ${occasion.name}`} links={styles} />
-          <LinkList id="occasion-links" title="Other occasions" links={otherOccasions} />
+        <h2 className="mb-8 text-3xl">
+          {formatDesignCount(occasionDesigns.length)}
+          {pageSuffix(page, current.pages)}
+        </h2>
+        <DesignGrid designs={designs} eagerCount={2} />
+        <Pagination basePath={basePath} page={page} pages={current.pages} label={`${occasion.name} pages`} />
+        <div className="mt-14 grid gap-10 border-t border-rule pt-10 md:grid-cols-3">
+          <LinkList id="style-links" title={`Styles for ${occasion.name}`} links={within.styles} />
+          <LinkList id="occasion-links" title="Other occasions" links={otherListings("occasions", occasion.slug)} />
+          <LinkList id="collection-links" title="Collections" links={within.collections} />
         </div>
       </Container>
     </>

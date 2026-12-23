@@ -1,8 +1,8 @@
 import Image from "next/image";
 
 /**
- * Square artwork frame. Artwork is SVG (a few KB, sharp at any size), so it
- * is served as-is rather than resized; width/height reserve space to avoid
+ * Square artwork frame. SVG artwork (a few KB, sharp at any size) is served
+ * as-is; raster artwork is optimised to AVIF/WebP at responsive sizes; width/height reserve space to avoid
  * layout shift, and off-screen images load lazily unless `eager`.
  * Use fit="contain" where nothing may be cropped. Placeholder images get a visible label so they are
  * never mistaken for real designs.
@@ -19,7 +19,10 @@ export default function ArtworkImage({ image, sizes, preload = false, eager = fa
         preload={preload}
         loading={preload || eager ? "eager" : "lazy"}
         decoding="async"
-        unoptimized
+        // SVG is vector and already tiny; resizing would only add bytes.
+        // Raster artwork (e.g. photos of hand-drawn rangoli) goes through the
+        // image optimiser for AVIF/WebP and responsive sizes.
+        unoptimized={image.src.endsWith(".svg")}
         className={`size-full ${fit === "contain" ? "object-contain" : "object-cover"}`}
       />
       {image.placeholder && (

@@ -13,6 +13,9 @@ const BASE = process.env.APP_URL ?? "http://localhost:3000";
 const load = (name) => JSON.parse(readFileSync(new URL(`../../data/${name}.json`, import.meta.url), "utf8"));
 const designs = load("designs");
 const guides = load("guides");
+const { planPages } = await import(new URL("../../lib/catalogue.js", import.meta.url));
+const plan = planPages({ designs, categories: load("categories"), occasions: load("occasions"), collections: load("collections") });
+const internalLinks = new Map(); // href -> first page linking to it
 
 let passed = 0;
 const failures = [];
@@ -65,6 +68,15 @@ for (const path of urls) {
   check(at("twitter:card"), meta(html, "twitter:card") === "summary_large_image");
   check(at("indexable"), !/<meta name="robots" content="[^"]*noindex/.test(html));
   check(at("one h1"), (html.match(/<h1[\s>]/g) ?? []).length === 1);
+  check(at("one main landmark"), (html.match(/<main[\s>]/g) ?? []).length === 1);
+  // Heading levels never skip (h2 → h4) and the first heading in main is the h1.
+  const main = html.slice(html.indexOf("<main"), html.indexOf("</main>"));
+  const levels = [...main.matchAll(/<h([1-6])[\s>]/g)].map((m) => Number(m[1]));
+  const skip = levels.findIndex((level, i) => i > 0 && level > levels[i - 1] + 1);
+  check(at("heading order"), levels[0] === 1 && skip === -1, `levels ${levels.join(",")}`);
+  for (const m of html.matchAll(/<a\b[^>]*\bhref="(\/[^"#?]*)(?:[?#][^"]*)?"/g)) {
+    if (!internalLinks.has(m[1])) internalLinks.set(m[1], path);
+  }
   const imgs = [...html.matchAll(/<img\b[^>]*>/g)].map((m) => m[0]);
   // Empty alt is allowed only on images explicitly marked decorative.
   const noAlt = imgs.filter((img) => !/\balt="[^"]+"/.test(img) && !/\bdata-decorative=""/.test(img));
@@ -98,35 +110,78 @@ for (const path of urls) {
       (m) => JSON.parse(m[1])["@graph"] ?? [],
     );
     check(at("BreadcrumbList + ImageObject"), ld.some((n) => n["@type"] === "BreadcrumbList") && ld.some((n) => n["@type"] === "ImageObject"));
+    const imageObject = ld.find((n) => n["@type"] === "ImageObject");
+    // Google image metadata: contentUrl plus creator / creditText / licence.
+    check(at("ImageObject has real image metadata"), Boolean(
+      imageObject && pathOf(imageObject.contentUrl) === design.artwork.src && imageObject.creator?.name === design.credit.author &&
+      imageObject.creditText && imageObject.name === design.title && !("aggregateRating" in imageObject) && !("review" in imageObject),
+    ));
     check(at("artwork with its alt text"), html.includes(`alt="${design.artwork.alt.replace(/&/g, "&amp;").replace(/"/g, "&quot;")}"`));
     check(at("description in HTML"), html.includes(design.description.slice(0, 40).replace(/&/g, "&amp;").replace(/'/g, "&#x27;")));
     check(at("link to its category"), html.includes(`href="/categories/${design.category}"`));
     check(at("related design links"), (html.match(/href="\/kolam\/[^"]+"/g) ?? []).filter((h) => !h.includes(`/${slug}"`)).length >= 4);
     if (guides[slug]) check(at("guide steps in HTML"), guides[slug].steps.every((s) => html.includes(s.image.src)));
   }
+  // Listing pages: ItemList matches the designs linked on the page.
+  if (/^\/(categories|occasions|collections)\/[^/]+$/.test(path)) {
+    const graph = [...html.matchAll(/<script type="application\/ld\+json">([^<]*)<\/script>/g)].flatMap((m) => JSON.parse(m[1])["@graph"] ?? []);
+    const list = graph.find((n) => n["@type"] === "ItemList");
+    const linked = new Set([...html.matchAll(/href="\/kolam\/([^"]+)"/g)].map((m) => m[1]));
+    check(at("ItemList lists the designs on the page"), list && list.itemListElement.length > 0 && list.itemListElement.every((item) => linked.has(pathOf(item.url).split("/")[2])));
+    check(at("intro text"), (html.match(/<header[\s\S]*?<\/header>/g) ?? []).some((h) => /<p[^>]*>[^<]{40,}/.test(h)));
+  }
   if (path === "/designs") {
     check("/designs lists designs in static HTML", (html.match(/href="\/kolam\//g) ?? []).length >= 12);
   }
 }
 
-// Pages that must stay out of search and out of the sitemap.
-const categories = load("categories");
-const occasions = load("occasions");
-const empty = [
-  ...categories.filter((c) => !designs.some((d) => d.category === c.slug)).map((c) => `/categories/${c.slug}`),
-  ...occasions.filter((o) => !designs.some((d) => d.occasions.includes(o.slug))).map((o) => `/occasions/${o.slug}`),
+// Crawl: every internal link on every page leads to a live page.
+const dead = [];
+for (const [href, from] of internalLinks) {
+  if (href.startsWith("/_next/") || href.startsWith("/artwork/") || href.startsWith("/og/")) continue;
+  const response = await fetch(new URL(href, BASE), { redirect: "manual" });
+  if (response.status !== 200) dead.push(`${href} (${response.status}, linked from ${from})`);
+}
+check(`all ${internalLinks.size} internal links resolve`, dead.length === 0, dead.join("; "));
+
+// Unpublished listing pages (no designs, or duplicates) are real 404s and never linked or listed.
+const unpublished = [
+  ...plan.categories.filter((p) => !p.published).map((p) => `/categories/${p.slug}`),
+  ...plan.occasions.filter((p) => !p.published).map((p) => `/occasions/${p.slug}`),
+  ...plan.collections.filter((p) => !p.published).map((p) => `/collections/${p.slug}`),
 ];
-for (const path of [...empty, "/favourites", "/offline"]) {
+for (const path of unpublished) {
+  check(`${path} is a real 404`, (await get(path)).status === 404);
+  check(`${path} not linked`, !internalLinks.has(path), internalLinks.get(path));
+  check(`${path} not in sitemap`, !urls.includes(path));
+}
+for (const path of ["/favourites", "/offline"]) {
   const page = await get(path);
   check(`${path} is noindex`, /<meta name="robots" content="noindex, ?follow"/.test(page.body));
   check(`${path} not in sitemap`, !urls.includes(path));
-  check(`${path} has a canonical`, pathOf(attr(page.body, /<link rel="canonical" href="([^"]+)"/)) === path);
 }
+// Pagination: /page/1 would duplicate the listing URL; pages past the end don't exist.
+const firstStyle = plan.categories.find((p) => p.published).slug;
+for (const path of [`/categories/${firstStyle}/page/1`, `/categories/${firstStyle}/page/999`, `/categories/${firstStyle}/page/x`, `/categories/${firstStyle}/extra`]) {
+  check(`${path} is a real 404`, (await get(path)).status === 404);
+}
+
+// The search index used by Explore and Saved designs: every design, and not a page.
+const index = await get("/search-index.json");
+const records = JSON.parse(index.body).records;
+check("search index lists every design once", records.length === designs.length && new Set(records.map((r) => r.slug)).size === designs.length);
+check("search index is not in the sitemap", !urls.includes("/search-index.json"));
+check("search index is not preloaded by pages that don't use it", !(await get("/")).body.includes("search-index.json"));
+
+for (const path of ["/kolam/not-a-design", "/categories/not-a-style", "/occasions/not-an-occasion", "/collections/not-a-collection", "/no-such-page"]) {
+  check(`${path} is a real 404`, (await get(path)).status === 404);
+}
+const empty = unpublished;
 
 const missing = await get("/kolam/not-a-design");
 check("unknown design is a real 404", missing.status === 404, String(missing.status));
 
-console.log(`Checked ${urls.length} sitemap pages and ${empty.length + 2} noindex pages.`);
+console.log(`Checked ${urls.length} sitemap pages, ${internalLinks.size} internal links, ${empty.length} unpublished pages and 2 noindex pages.`);
 console.log(failures.length ? `\n✖ ${failures.join("\n✖ ")}\n` : "");
 console.log(`${passed} passed, ${failures.length} failed`);
 process.exit(failures.length ? 1 : 0);

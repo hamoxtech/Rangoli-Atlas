@@ -1,7 +1,7 @@
 import Container from "@/components/ui/Container";
 import PageHeader from "@/components/ui/PageHeader";
 import TaxonomyCard from "@/components/ui/TaxonomyCard";
-import { getDesignsByOccasion, getOccasions } from "@/lib/data";
+import { getDesignsByOccasion, getPublishedOccasions } from "@/lib/data";
 import { formatDesignCount } from "@/lib/format";
 import { pageMetadata } from "@/lib/metadata";
 
@@ -12,7 +12,7 @@ export const metadata = pageMetadata({
 });
 
 export default function OccasionsPage() {
-  const occasions = getOccasions();
+  const occasions = getPublishedOccasions();
 
   return (
     <>
@@ -26,6 +26,7 @@ export default function OccasionsPage() {
           {occasions.map((occasion) => (
             <li key={occasion.slug}>
               <TaxonomyCard
+                headingLevel={2}
                 href={`/occasions/${occasion.slug}`}
                 title={occasion.name}
                 summary={occasion.summary}

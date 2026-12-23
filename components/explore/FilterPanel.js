@@ -32,7 +32,7 @@ export default function FilterPanel({ config, state, facets, onToggle }) {
                     <label
                       htmlFor={id}
                       className={`flex min-h-10 cursor-pointer items-center gap-3 text-[0.95rem] ${
-                        count === 0 && !checked ? "text-ink-muted/70" : "text-ink"
+                        count === 0 && !checked ? "text-ink-muted" : "text-ink"
                       }`}
                     >
                       <input

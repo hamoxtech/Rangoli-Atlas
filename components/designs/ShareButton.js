@@ -26,7 +26,13 @@ export default function ShareButton({ title, path }) {
 
   return (
     <>
-      <button type="button" onClick={handleClick} className={`${BUTTON_BASE} ${BUTTON_VARIANTS.secondary}`}>
+      <button
+        type="button"
+        onClick={handleClick}
+        data-track="share_design"
+        data-track-design={path.split("/").pop()}
+        className={`${BUTTON_BASE} ${BUTTON_VARIANTS.secondary}`}
+      >
         <Icon name="share" />
         {status === "Link copied" ? "Link copied" : "Share"}
       </button>

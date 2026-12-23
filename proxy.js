@@ -1,22 +1,43 @@
 import { NextResponse } from "next/server";
-// Only slugs are needed here, so this reads the JSON directly instead of
-// going through lib/data.js (which validates and indexes everything).
+// Reads the JSON directly instead of going through lib/data.js (which
+// validates and indexes everything); lib/catalogue.js and lib/pagination.js
+// are pure.
+import categories from "@/data/categories.json";
+import collections from "@/data/collections.json";
 import designs from "@/data/designs.json";
+import occasions from "@/data/occasions.json";
+import { planPages } from "@/lib/catalogue";
+import { parsePageSegment } from "@/lib/pagination";
 
-const SLUGS = new Set(designs.map((design) => design.slug));
+const plan = planPages({ designs, categories, occasions, collections });
+const sizes = (pages) => new Map(pages.filter((page) => page.published).map((page) => [page.slug, page.designs.length]));
+/** Published listing pages and how many designs each holds (for /page/N). */
+const LISTINGS = {
+  categories: sizes(plan.categories),
+  occasions: sizes(plan.occasions),
+  collections: sizes(plan.collections),
+};
+const DESIGNS = new Set(designs.map((design) => design.slug));
 
 /**
- * Real 404s for design URLs that don't exist. With Cache Components, unknown
- * /kolam/<slug> paths are rendered at request time and the not-found page
- * streams with a 200 status (plus noindex). Rewriting them to a path no
- * route matches makes Next.js serve its static not-found page with a 404.
+ * Real 404s for detail and listing URLs that don't exist: unknown slugs,
+ * unpublished listings, and page numbers out of range. With Cache
+ * Components, unknown dynamic params are rendered at request time and the
+ * not-found page streams with a 200 status (plus noindex). Rewriting them to
+ * a path no route matches makes Next.js serve its static not-found page with
+ * a 404. Uses the same rules as the pages (lib/catalogue.js, lib/pagination.js).
  */
 export function proxy(request) {
-  const slug = request.nextUrl.pathname.split("/")[2];
-  if (SLUGS.has(slug)) return NextResponse.next();
+  const [, section, slug, ...rest] = request.nextUrl.pathname.split("/").filter((part, index) => index === 0 || part !== "");
+  if (section === "kolam") {
+    if (rest.length === 0 && DESIGNS.has(slug)) return NextResponse.next();
+  } else {
+    const total = LISTINGS[section]?.get(slug);
+    if (total !== undefined && parsePageSegment(rest.length > 0 ? rest : undefined, total) !== null) return NextResponse.next();
+  }
   return NextResponse.rewrite(new URL("/__not-found", request.url));
 }
 
 export const config = {
-  matcher: "/kolam/:slug",
+  matcher: ["/kolam/:slug", "/categories/:slug/:rest*", "/occasions/:slug/:rest*", "/collections/:slug/:rest*"],
 };

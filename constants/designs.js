@@ -16,6 +16,39 @@ export const PALETTES = ["white", "colour"];
 export const GRID_TYPES = ["square", "staggered", "diamond", "none"];
 
 /**
+ * What a design depicts, independent of how it is drawn. Optional on a
+ * design; powers collections such as Floral or Geometric designs.
+ */
+export const MOTIFS = [
+  { id: "geometric", label: "Geometric" },
+  { id: "floral", label: "Floral" },
+  { id: "figurative", label: "Figurative" },
+  { id: "lamp", label: "Lamps" },
+];
+
+/** Overall outline of a design. Optional; mainly useful for colour rangoli. */
+export const SHAPES = [
+  { id: "circular", label: "Circular" },
+  { id: "square", label: "Square" },
+  { id: "diamond", label: "Diamond" },
+  { id: "star", label: "Star" },
+  { id: "border", label: "Border" },
+  { id: "freeform", label: "Freeform" },
+];
+
+/** Regional traditions a design belongs to. Optional on a design. */
+export const REGIONS = [
+  { id: "tamil-nadu", label: "Tamil Nadu" },
+  { id: "kerala", label: "Kerala" },
+  { id: "karnataka", label: "Karnataka" },
+  { id: "andhra-telangana", label: "Andhra Pradesh and Telangana" },
+  { id: "maharashtra", label: "Maharashtra" },
+  { id: "gujarat", label: "Gujarat" },
+  { id: "bengal", label: "Bengal" },
+  { id: "odisha", label: "Odisha" },
+];
+
+/**
  * Licences we accept for artwork. Anything else must not be published.
  * "original" = drawn for this project by a contributor who has agreed to it.
  */

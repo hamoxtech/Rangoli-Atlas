@@ -18,6 +18,9 @@ const WIDTH = 1200;
 const HEIGHT = 630;
 const ART = 550;
 const PAPER = "#f7f2e8";
+// Flat artwork compresses well to a 256-colour palette: about a third of the
+// size with no visible difference.
+const PNG_OPTIONS = { palette: true, quality: 90, compressionLevel: 9, effort: 10 };
 
 const designs = JSON.parse(await readFile(`${ROOT}data/designs.json`, "utf8"));
 await mkdir(OUT, { recursive: true });
@@ -27,7 +30,7 @@ for (const design of designs) {
   const art = await sharp(svg, { density: 144 }).resize(ART, ART, { fit: "contain", background: PAPER }).png().toBuffer();
   await sharp({ create: { width: WIDTH, height: HEIGHT, channels: 3, background: PAPER } })
     .composite([{ input: art, left: (WIDTH - ART) / 2, top: (HEIGHT - ART) / 2 }])
-    .png({ compressionLevel: 9 })
+    .png(PNG_OPTIONS)
     .toFile(`${OUT}${design.slug}.png`);
 }
 console.log(`public/og/designs: ${designs.length} share images`);
@@ -57,6 +60,6 @@ await sharp({ create: { width: WIDTH, height: HEIGHT, channels: 3, background: P
     { input: text, left: 0, top: 0 },
     ...tiles.map((input, i) => ({ input, left: left + i * (TILE + gap), top: 270 })),
   ])
-  .png({ compressionLevel: 9 })
+  .png(PNG_OPTIONS)
   .toFile(`${ROOT}public/og/site.png`);
 console.log("public/og/site.png");

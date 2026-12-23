@@ -1,26 +1,25 @@
 "use client";
 
+import { Suspense, use } from "react";
 import DesignGrid from "@/components/designs/DesignGrid";
 import ButtonLink from "@/components/ui/ButtonLink";
 import EmptyState from "@/components/ui/EmptyState";
 import { useFavourites } from "@/hooks/useFavourites";
+import { loadSearchIndex } from "@/lib/search-index";
+
+const LOADING = <p className="text-ink-muted">Loading your saved designs…</p>;
 
 /**
- * Resolves saved slugs (from localStorage) against the catalogue passed in
- * by the server page. Slugs for designs that no longer exist are ignored.
+ * Saved designs: slugs from localStorage, resolved against the static design
+ * index (fetched only when something is saved). Slugs for designs that no
+ * longer exist are ignored.
  */
-export default function SavedDesigns({ catalogue }) {
+export default function SavedDesigns() {
   const { favourites, isReady } = useFavourites();
 
-  if (!isReady) {
-    return <p className="text-ink-muted">Loading your saved designs…</p>;
-  }
+  if (!isReady) return LOADING;
 
-  const saved = favourites
-    .map((slug) => catalogue.find((design) => design.slug === slug))
-    .filter(Boolean);
-
-  if (saved.length === 0) {
+  if (favourites.length === 0) {
     return (
       <EmptyState
         title="Nothing saved yet"
@@ -32,6 +31,31 @@ export default function SavedDesigns({ catalogue }) {
     );
   }
 
+  return (
+    <Suspense fallback={LOADING}>
+      <SavedList slugs={favourites} />
+    </Suspense>
+  );
+}
+
+function SavedList({ slugs }) {
+  const records = use(loadSearchIndex());
+  if (!records) {
+    return (
+      <EmptyState title="Saved designs couldn’t be loaded" action={<ButtonLink href="/favourites">Try again</ButtonLink>}>
+        Your list is safe in this browser. Loading the designs needs a connection the first time.
+      </EmptyState>
+    );
+  }
+  const bySlug = new Map(records.map((record) => [record.slug, record]));
+  const saved = slugs.map((slug) => bySlug.get(slug)).filter(Boolean);
+  if (saved.length === 0) {
+    return (
+      <EmptyState title="Your saved designs are no longer in the atlas" action={<ButtonLink href="/designs">Browse designs</ButtonLink>}>
+        They may have been renamed or removed.
+      </EmptyState>
+    );
+  }
   return (
     <>
       <p className="mb-6 text-ink-muted">

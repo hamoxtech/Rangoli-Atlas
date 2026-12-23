@@ -16,9 +16,13 @@
       "category": "colour-rangoli"
     },
     {
-      "title": "Festival Designs",
-      "summary": "Designs for Pongal, Diwali, Tamil New Year and more.",
-      "href": "/occasions",
+      "collection": "beginner",
+      "image": {
+        "design": "nine-dot-petals"
+      }
+    },
+    {
+      "collection": "festival",
       "image": {
         "design": "three-loop-diamond"
       }

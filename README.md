@@ -20,25 +20,43 @@ designs for inspiration and practice. Frontend only: static JSON data, SVG artwo
 
 ```bash
 npm run dev     # development server on http://localhost:3000
-npm run build   # production build (also validates /data)
+npm run validate # check all content and image files (runs before every build)
+npm run build   # production build (validates /data first)
 npm run start   # serve the production build
 npm run lint
-npm test        # Explore logic: every filter combination, search, sort, URLs
+npm test        # unit tests: Explore logic (every filter combination), content validation,
+                #   publishing rules, pagination, schema
 npm run test:ui # Explore and design pages in a real browser (see tests/browser/explore.ui.mjs)
 npm run test:seo # metadata, sitemap, structured data in the served HTML (needs npm start)
 npm run test:pwa # manifest, install, service worker, real offline (starts its own server)
+npm run test:a11y     # 360–1440 px: overflow, tap targets, contrast, alt, keyboard, reduced motion
+npm run test:journeys # navigation, share, download, Saved designs, listings (SCALE_URL: pagination)
+npm run test:speed    # Explore search/filter speed at 30–5000 designs (Node)
+npm run test:scale    # builds copies with 30/100/500 synthetic designs; reports sizes
 npm run artwork # regenerate generated designs, dot grids, guides and share images
 npm run images  # regenerate share images only (after adding any artwork)
 npm run brand   # regenerate the logo mark geometry and all app icons
 ```
+
+Browser tests (`test:ui`, `test:seo`, `test:a11y`, `test:journeys`) need
+`npm run start` and a Chromium browser started with
+`--remote-debugging-port`; set `APP_URL` and `CDP_URL` (see the top of each
+file).
+
+Content (designs, styles, collections, images) is documented in
+[`data/README.md`](data/README.md).
 
 ## Structure
 
 ```
 app/                  Routes, layouts, metadata files (manifest, icons)
   designs/            Explore: search, filters, sort, Load more (state in the URL)
-  categories/[slug]/  Styles (Pulli Kolam, Sikku Kolam, …), statically generated
-  occasions/[slug]/   Occasions (Pongal, Diwali, …), statically generated
+  categories/[slug]/[[...page]]/   Styles (Pulli Kolam, Sikku Kolam, …), 48 designs
+                                   per page: /categories/<slug>/page/2 …
+  occasions/[slug]/[[...page]]/    Occasions (Pongal, Diwali, …), paginated the same way
+  collections/[slug]/[[...page]]/  Cross-style collections (beginner, festival, …)
+  search-index.json/  Static JSON of every design's search record, built at build
+                      time; loaded by Explore and Saved designs in the browser
   kolam/[slug]/       Design page: artwork viewer, facts, dot grid, steps, download,
                       save, share, related (old /designs/<slug> URLs redirect)
   sitemap.js, robots.js  Sitemap with image entries; robots.txt
@@ -54,38 +72,78 @@ components/
   ui/                 Generic building blocks (Container, PageHeader, …)
   pwa/                Service worker registration
 constants/            Site identity, navigation, vocabularies, storage keys
-data/                 Static JSON content — see data/README.md for the schema
+data/                 Static JSON content: see data/README.md (content guide) and
+                      data/schema/design.schema.json
 hooks/                Client hooks (useFavourites, useExploreState)
-lib/                  Data access + validation, explore logic, page metadata (metadata.js),
-                      favourites store, formatters
-tests/                Node test runner tests; tests/browser for browser checks
+lib/                  Data access (data.js) + validation (validate-data.js), publishing
+                      rules (catalogue.js), pagination, artwork helpers, explore logic,
+                      page metadata, favourites store, formatters
+tests/                Node test runner tests; tests/browser for browser checks;
+                      tests/scale for size and speed tests with synthetic catalogues
 public/artwork/       designs/ (design SVGs), guides/ (dot grids + steps), illustrations/,
                       placeholders/ — see ARTWORK.md
 public/og/designs/    1200×630 PNG link previews (npm run images)
-proxy.js              Real 404 status for unknown /kolam/<slug> URLs
+proxy.js              Real 404 status for unknown designs, unpublished listings and
+                      out-of-range /page/N URLs
 public/icons/         PWA icons (npm run brand)
 public/sw.js          Service worker (hand-written, see "Offline and install")
 public/og/site.png    Site-wide link preview
 assets/brand/         Icon SVGs written by scripts/generate-brand.mjs
 constants/brand-mark.js  Logo mark geometry (generated; used by LogoMark and the icons)
-scripts/              Artwork + guide generator (mirror-curve sikku kolam), share images,
-                      brand mark and icons
+scripts/              Content + file validation (validate-content.mjs), artwork + guide
+                      generator (mirror-curve sikku kolam), share images, brand and icons
 ```
+
+## Growing the library
+
+The site is built to grow to thousands of designs without code changes
+(measured with `npm run test:scale` and `npm run test:speed`):
+
+- **Page weight stays flat.** Design pages are about 13 KB of HTML (gzip)
+  at any library size. Listing pages show 48 designs per page on static,
+  crawlable `/page/N` URLs. Explore and Saved designs don't embed the
+  catalogue: they fetch `/search-index.json` once, only when used (about
+  0.7 KB per design before compression).
+- **Filtering stays fast.** Search, filters and sorting run in the browser;
+  at 5,000 designs a full search, filter and re-sort takes about 13 ms in
+  Node (roughly 55 ms on a mid-range phone).
+- **Only visible images load.** Cards load lazily; the first row loads
+  immediately to avoid a late largest paint. The full-size viewer image
+  loads only when opened.
+- **Build time grows with the library** (one static page per design): 500
+  designs built in 25–120 s on the development machine, depending on the
+  build cache and other load.
 
 ## SEO
 
 - Every page builds its metadata with `pageMetadata()` in `lib/metadata.js`:
   its own title, description, canonical URL, Open Graph and Twitter/X tags
   and a 1200×630 PNG preview (`npm run images`).
-- Structured data: `WebSite` on the home page, `BreadcrumbList` on design,
-  category and occasion pages, `ImageObject` (with licence and credit) on
-  design pages.
-- `/sitemap.xml` (with artwork images) and `/robots.txt` are generated from
-  the data. Styles and occasions with no designs yet are `noindex, follow`
-  and left out of the sitemap until designs are added, so they never show in
-  search as empty pages. Saved designs and the offline page are `noindex`.
+- Structured data: `WebSite` on the home page; `BreadcrumbList` on every
+  page below it; `ImageObject` (name, caption, creator, credit, licence) on
+  design pages; `ItemList` of the designs shown on style, occasion and
+  collection pages. Only facts from the data: no ratings, reviews or
+  invented authorship.
+- **Which listing pages exist** is decided in one place, `lib/catalogue.js`:
+  styles and occasions need at least one design; collections need three, and
+  must not repeat another page's designs. Pages that don't qualify are not
+  generated, linked or listed in the sitemap, and their URLs return a real
+  404 (`proxy.js`). They appear by themselves when designs are added.
+- `/sitemap.xml` (with each design's artwork for Google Images) and
+  `/robots.txt` are generated from the data. Saved designs and the offline
+  page are `noindex`.
+- **Images:** artwork is SVG: vector, 2–10 KB, sharp at any size, with a
+  descriptive slug filename and a `<title>`/`<desc>` taken from the design's
+  data. Converting it to WebP/AVIF would make it 4–7× larger (measured), so
+  SVG is served as-is with fixed dimensions (no layout shift) and lazy
+  loading below the first row. Raster artwork, if added, goes through the
+  Next.js image optimiser as AVIF/WebP at responsive sizes. Link previews are
+  palette-compressed 1200×630 PNGs (10–20 KB), since social sites don't show
+  SVG.
 - All content is server-rendered: design pages, guides and related links are
-  in the static HTML. `npm run test:seo` checks this on every sitemap page.
+  in the static HTML. `npm run test:seo` checks every sitemap page (metadata,
+  one h1, heading order, alt text, structured data), follows every internal
+  link, and checks that unpublished pages are real 404s.
 
 ## Offline and install
 
@@ -100,8 +158,9 @@ dependencies, as in the Next.js PWA guide:
   artwork and icons are served from cache and refreshed in the background.
 - **Shell:** the home and offline pages and the files they need are cached on
   install, and the first page a visitor lands on is cached too.
-- Caches are capped (60 pages, 300 files). Change `VERSION` in `sw.js` to
-  clear them after a breaking change.
+- Caches are capped (60 pages, 300 files) and offline copies older than 30
+  days are dropped. Change `VERSION` in `sw.js` to clear them after a
+  breaking change.
 - The worker registers only in production builds. `npm run test:pwa` checks
   installability and real offline behaviour with the server stopped.
 
@@ -117,6 +176,20 @@ is wrong. See [`data/README.md`](data/README.md).
 | --------------------------- | ----------------------------------------------- |
 | `NEXT_PUBLIC_SITE_URL`      | Absolute site URL for metadata and Open Graph   |
 | `NEXT_PUBLIC_CONTACT_EMAIL` | Shows a takedown contact on the About page      |
+| `NEXT_PUBLIC_ANALYTICS_PROVIDER` | `plausible` or `ga4`; analytics is off unless set |
+| `NEXT_PUBLIC_ANALYTICS_ID`  | Plausible site domain or GA4 measurement ID     |
+| `NEXT_PUBLIC_ANALYTICS_SRC` | Optional script URL (e.g. self-hosted Plausible) |
+
+### Analytics (off by default)
+
+No tracking script is included unless both analytics variables are set at
+build time. When they are, `components/analytics/Analytics.js` loads the
+provider after the page is interactive and reports Save, Share and Download
+clicks (any element with `data-track="event_name"`) plus real-visitor Core
+Web Vitals (LCP, CLS, INP). That code is a separate chunk that is never
+downloaded while analytics is off. The About page's privacy section states
+which, if any, analytics is used. If you enable GA4, you may need a cookie
+consent banner, depending on where your visitors are.
 
 ## Deploy
 

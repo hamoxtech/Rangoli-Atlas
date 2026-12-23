@@ -33,6 +33,8 @@ export default function FavouriteButton({ slug, title, variant = "icon" }) {
           onClick={handleClick}
           disabled={!isReady}
           aria-pressed={saved}
+          data-track={saved ? "unsave_design" : "save_design"}
+          data-track-design={slug}
           className={`inline-flex min-h-12 items-center justify-center gap-2 border px-5 whitespace-nowrap text-[0.95rem] font-semibold transition-colors disabled:opacity-50 ${
             saved
               ? "border-terracotta bg-terracotta/10 text-terracotta-strong"
@@ -54,6 +56,8 @@ export default function FavouriteButton({ slug, title, variant = "icon" }) {
         onClick={handleClick}
         disabled={!isReady}
         aria-pressed={saved}
+          data-track={saved ? "unsave_design" : "save_design"}
+          data-track-design={slug}
         aria-label={saved ? `Remove ${title} from saved` : `Save ${title}`}
         className={`inline-flex size-11 items-center justify-center rounded-full shadow-sm transition-[color,background-color,transform] active:scale-90 disabled:opacity-60 ${
           saved ? "bg-terracotta text-white" : "bg-paper/90 text-ink hover:text-terracotta"

@@ -164,6 +164,29 @@ await check("online, pages come from the network, never a stale cached copy", as
   );
 });
 
+await check("offline copies older than 30 days are dropped", async () => {
+  const old = new Date(Date.now() - 40 * 24 * 60 * 60 * 1000).toUTCString();
+  const recent = new Date().toUTCString();
+  await evaluate(
+    `caches.open('${PAGES}').then(c => Promise.all([
+      c.put('/__expired-test', new Response('old', { headers: { 'content-type': 'text/html', date: '${old}' } })),
+      c.put('/__recent-test', new Response('new', { headers: { 'content-type': 'text/html', date: '${recent}' } })),
+    ])).then(() => true)`,
+  );
+  await open("/about"); // caching a page prunes the page cache
+  await waitFor(`caches.open('${PAGES}').then(c => c.match('/__expired-test')).then(r => !r)`, "expired copy removed");
+  eq(await evaluate(`caches.open('${PAGES}').then(c => c.match('/__recent-test')).then(r => !!r)`), true, "recent copy kept");
+  await evaluate(`caches.open('${PAGES}').then(c => c.delete('/__recent-test'))`);
+});
+
+await check("the design index is cached for offline use once Explore has loaded it", async () => {
+  await waitFor(`caches.open('${PAGES}').then(c => c.match('/search-index.json')).then(r => !!r)`, "index cached");
+  // Save a design and visit Saved designs online, so the page is cached too.
+  await evaluate(`localStorage.setItem('rangoli-atlas:favourites:v1', JSON.stringify(['${second.slug}'])); true`);
+  await open("/favourites");
+  await waitFor(`document.querySelector('main a[href="/kolam/${second.slug}"]') !== null`, "saved design shown online");
+});
+
 stopServer();
 await sleep(1000);
 
@@ -184,10 +207,15 @@ await check("offline: the very first page (loaded before the worker took over) o
 await check("offline: Explore search still works on the cached page", async () => {
   await open("/designs?q=diamond");
   const expected = designs.filter((d) => /diamond/i.test(`${d.title} ${d.slug} ${d.description} ${(d.tags ?? []).join(" ")}`)).length;
-  await waitFor(`/designs found/.test(document.querySelector('[role=status]')?.textContent ?? "")`, "search ran", 10000);
+  await waitFor(`/designs found/.test(document.querySelector('p[role=status]')?.textContent ?? "")`, "search ran", 10000);
   eq(await evaluate(`document.querySelector('input[type=search]').value`), "diamond", "query");
-  const shown = await evaluate(`parseInt(document.querySelector('[role=status]').textContent, 10)`);
+  const shown = await evaluate(`parseInt(document.querySelector('p[role=status]').textContent, 10)`);
   if (!(shown > 0 && shown <= expected + 2)) throw new Error(`count ${shown}, roughly ${expected} expected`);
+});
+
+await check("offline: Saved designs still lists saved designs", async () => {
+  await open("/favourites");
+  await waitFor(`document.querySelector('main a[href="/kolam/${second.slug}"]') !== null`, "saved design shown offline");
 });
 
 await check("offline: an unvisited page shows the styled offline page", async () => {

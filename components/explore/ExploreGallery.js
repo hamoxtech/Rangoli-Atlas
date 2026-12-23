@@ -1,12 +1,13 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import { use, useEffect, useMemo, useRef, useState } from "react";
 import DesignGrid from "@/components/designs/DesignGrid";
 import ActiveFilters from "@/components/explore/ActiveFilters";
 import EmptyResults from "@/components/explore/EmptyResults";
 import FilterDialog from "@/components/explore/FilterDialog";
 import FilterPanel from "@/components/explore/FilterPanel";
 import SearchBox from "@/components/explore/SearchBox";
+import EmptyState from "@/components/ui/EmptyState";
 import { useExploreState } from "@/hooks/useExploreState";
 import {
   activeFilters,
@@ -17,15 +18,41 @@ import {
   runExplore,
   toggleOption,
 } from "@/lib/explore";
+import { loadSearchIndex } from "@/lib/search-index";
 
 const plural = (count) => `${count} ${count === 1 ? "design" : "designs"}`;
 
 /**
  * The Explore gallery: search, combinable filters, sorting and "Load more".
- * `records` and `config` come from data/*.json via the server page.
+ * `config` comes from data/explore.json via the server page; the design
+ * records are loaded from the static search index. Until they arrive this
+ * suspends, so the server-rendered first page stays on screen.
  */
-export default function ExploreGallery({ records, config }) {
-  const { state, update, updateQuery } = useExploreState(config);
+export default function ExploreGallery({ config }) {
+  const explore = useExploreState(config);
+  const records = use(loadSearchIndex());
+  if (!records) {
+    return (
+      <EmptyState
+        title="Designs couldn’t be loaded"
+        action={
+          <button
+            type="button"
+            onClick={() => window.location.reload()}
+            className="min-h-12 border border-ink/25 px-6 font-semibold hover:border-ink"
+          >
+            Try again
+          </button>
+        }
+      >
+        Search and filters need a connection the first time you use them. Check your connection and try again.
+      </EmptyState>
+    );
+  }
+  return <Gallery records={records} config={config} {...explore} />;
+}
+
+function Gallery({ records, config, state, update, updateQuery }) {
   const [filtersOpen, setFiltersOpen] = useState(false);
 
   const { total, visible, hasMore, facets } = useMemo(

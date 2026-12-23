@@ -1,5 +1,8 @@
 import Link from "next/link";
+import { MOTIFS, REGIONS, SHAPES } from "@/constants/designs";
 import { formatDifficulty, formatLoops } from "@/lib/format";
+
+const labels = (ids = [], list) => ids.map((id) => list.find((item) => item.id === id)?.label ?? id).join(", ");
 
 function Fact({ label, children }) {
   return (
@@ -13,11 +16,12 @@ function Fact({ label, children }) {
 const linkClass = "underline decoration-rule underline-offset-4 hover:text-terracotta hover:decoration-terracotta";
 
 /**
- * Category, difficulty, dots, grid, line and occasions. Drawing time is
- * shown only when someone has actually timed the design (drawingTime in
- * data/designs.json); it is never estimated.
+ * Category, difficulty, dots, grid, line and occasions, plus colours, shape,
+ * motifs and region when the record has them. Nothing is shown for
+ * information a record doesn't have, and nothing is estimated: drawing time
+ * appears only when someone has actually timed the design.
  */
-export default function DesignFacts({ design, category, occasions, exploreLinks }) {
+export default function DesignFacts({ design, category, occasions, collections = [], exploreLinks }) {
   const { grid, drawingTime } = design;
   return (
     <dl className="grid grid-cols-2 gap-x-6">
@@ -52,11 +56,40 @@ export default function DesignFacts({ design, category, occasions, exploreLinks 
       </Fact>
       {grid?.layout && <Fact label="Grid">{grid.layout}</Fact>}
       {design.loops && <Fact label="Line">{formatLoops(design.loops)}</Fact>}
+      {design.shape && <Fact label="Shape">{labels([design.shape], SHAPES)}</Fact>}
+      {design.motifs?.length > 0 && <Fact label={design.motifs.length > 1 ? "Motifs" : "Motif"}>{labels(design.motifs, MOTIFS)}</Fact>}
+      {design.regions?.length > 0 && <Fact label="Tradition">{labels(design.regions, REGIONS)}</Fact>}
+      {design.colours?.length > 0 && (
+        <div className="col-span-2">
+          <Fact label="Colours">
+            <ul className="mt-1 flex flex-wrap gap-x-4 gap-y-2">
+              {design.colours.map((colour) => (
+                <li key={colour.hex + colour.name} className="inline-flex items-center gap-2">
+                  <span aria-hidden="true" className="size-4 border border-ink/20" style={{ backgroundColor: colour.hex }} />
+                  {colour.name}
+                </li>
+              ))}
+            </ul>
+          </Fact>
+        </div>
+      )}
       {drawingTime && (
         <Fact label="Drawing time">
           About {drawingTime.minutes} minutes
           <span className="block text-sm text-ink-muted">Timed by {drawingTime.verifiedBy}</span>
         </Fact>
+      )}
+      {collections.length > 0 && (
+        <div className="col-span-2">
+          <Fact label="In collections">
+            {collections.map((collection, index) => (
+              <span key={collection.slug}>
+                {index > 0 && ", "}
+                <Link href={`/collections/${collection.slug}`} className={linkClass}>{collection.name}</Link>
+              </span>
+            ))}
+          </Fact>
+        </div>
       )}
       {occasions.length > 0 && (
         <div className="col-span-2">

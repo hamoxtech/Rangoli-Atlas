@@ -7,6 +7,8 @@ const nextConfig = {
   // request-time data. Everything in this app is built from static JSON, so
   // pages are fully static.
   cacheComponents: true,
+  // Raster artwork, if added, is served as AVIF where supported, else WebP.
+  images: { formats: ["image/avif", "image/webp"] },
   partialPrefetching: true,
   turbopack: {
     rules: {

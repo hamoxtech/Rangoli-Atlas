@@ -9,21 +9,30 @@
  * from cache once stored. Artwork and icons are served from cache and
  * refreshed in the background, so a corrected file shows on the next visit.
  *
+ * The design index (/search-index.json), which powers Explore search and
+ * Saved designs, is network first like pages: always current online, and
+ * kept for offline use once Explore or Saved has loaded it. It is not
+ * precached, since it grows with the library and most visits never need it.
+ *
  * Everything else, including Next.js client-navigation data (RSC requests),
  * goes straight to the network. If that fails offline, Next.js falls back to
  * a full page load, which this worker answers from the page cache.
  *
- * Both caches are capped so they can't grow without limit. Bump VERSION to
+ * Both caches are capped (60 pages, 300 files) and entries older than 30
+ * days are dropped, so they can't grow without limit or go stale forever. Bump VERSION to
  * drop every cache after a breaking change.
  */
-const VERSION = "v3";
+const VERSION = "v4";
 const PAGE_CACHE = `pages-${VERSION}`;
 const ASSET_CACHE = `assets-${VERSION}`;
 const OFFLINE_URL = "/offline";
 const SHELL_PAGES = ["/", OFFLINE_URL];
+const SEARCH_INDEX = "/search-index.json";
 const SHELL_FILES = ["/manifest.webmanifest", "/icon.svg", "/icons/icon-192.png", "/icons/icon-512.png"];
 const MAX_PAGES = 60;
 const MAX_ASSETS = 300;
+// Offline copies older than this are dropped rather than shown indefinitely.
+const MAX_AGE_MS = 30 * 24 * 60 * 60 * 1000;
 
 function isAsset(url) {
   return (
@@ -33,11 +42,22 @@ function isAsset(url) {
   );
 }
 
-/** Drops the oldest entries (cache keys keep insertion order). */
+/**
+ * Drops entries older than MAX_AGE_MS (by their Date header), then the
+ * oldest entries beyond `max` (cache keys keep insertion order).
+ */
 async function trim(cacheName, max) {
   const cache = await caches.open(cacheName);
+  const now = Date.now();
   const keys = await cache.keys();
-  await Promise.all(keys.slice(0, Math.max(0, keys.length - max)).map((key) => cache.delete(key)));
+  const fresh = [];
+  for (const key of keys) {
+    const response = await cache.match(key);
+    const date = Date.parse(response?.headers.get("date") ?? "");
+    if (!Number.isNaN(date) && now - date > MAX_AGE_MS) await cache.delete(key);
+    else fresh.push(key);
+  }
+  await Promise.all(fresh.slice(0, Math.max(0, fresh.length - max)).map((key) => cache.delete(key)));
 }
 
 /** Same-origin /_next/static URLs a page's HTML loads (CSS, JS, fonts). */
@@ -75,6 +95,7 @@ self.addEventListener("activate", (event) => {
       .then((keys) =>
         Promise.all(keys.filter((key) => key !== PAGE_CACHE && key !== ASSET_CACHE).map((key) => caches.delete(key))),
       )
+      .then(() => Promise.all([trim(PAGE_CACHE, MAX_PAGES), trim(ASSET_CACHE, MAX_ASSETS)]))
       .then(() => self.clients.claim()),
   );
 });
@@ -103,7 +124,8 @@ self.addEventListener("message", (event) => {
   );
 });
 
-async function networkFirstPage(event) {
+/** Network first; offline, the cached copy, then (for pages only) /offline. */
+async function networkFirst(event, { offlinePage }) {
   const { request } = event;
   try {
     const response = await fetch(request);
@@ -123,7 +145,7 @@ async function networkFirstPage(event) {
     return (
       (await cache.match(request)) ||
       (await cache.match(request, { ignoreSearch: true })) ||
-      (await cache.match(OFFLINE_URL)) ||
+      (offlinePage && (await cache.match(OFFLINE_URL))) ||
       Response.error()
     );
   }
@@ -158,7 +180,9 @@ self.addEventListener("fetch", (event) => {
   if (url.origin !== self.location.origin) return;
 
   if (request.mode === "navigate") {
-    event.respondWith(networkFirstPage(event));
+    event.respondWith(networkFirst(event, { offlinePage: true }));
+  } else if (url.pathname === SEARCH_INDEX) {
+    event.respondWith(networkFirst(event, { offlinePage: false }));
   } else if (isAsset(url)) {
     event.respondWith(cacheFirstAsset(event));
   }

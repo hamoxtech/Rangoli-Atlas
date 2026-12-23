@@ -4,7 +4,7 @@ import CopyrightYear from "@/components/layout/CopyrightYear";
 import Container from "@/components/ui/Container";
 import { FOOTER_ABOUT_NAV, FOOTER_NAV } from "@/constants/navigation";
 import { SITE } from "@/constants/site";
-import { getCategories } from "@/lib/data";
+import { getCollections, getPublishedCategories } from "@/lib/data";
 
 function FooterColumn({ title, items }) {
   return (
@@ -24,7 +24,11 @@ function FooterColumn({ title, items }) {
 }
 
 export default function SiteFooter() {
-  const categoryLinks = getCategories().map((category) => ({
+  const collectionLinks = getCollections().map((collection) => ({
+    href: `/collections/${collection.slug}`,
+    label: collection.name,
+  }));
+  const categoryLinks = getPublishedCategories().map((category) => ({
     href: `/categories/${category.slug}`,
     label: category.name,
   }));
@@ -44,7 +48,7 @@ export default function SiteFooter() {
           </p>
         </div>
         <FooterColumn title="Navigate" items={FOOTER_NAV} />
-        <FooterColumn title="Categories" items={categoryLinks} />
+        <FooterColumn title="Categories" items={[...categoryLinks, ...collectionLinks]} />
         <FooterColumn title="About" items={FOOTER_ABOUT_NAV} />
       </Container>
       <div className="border-t border-rule">

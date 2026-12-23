@@ -16,6 +16,7 @@ import { LICENSES } from "@/constants/designs";
 import {
   getCategory,
   getDesign,
+  getCollectionsForDesign,
   getDesignGuide,
   getDesigns,
   getExploreLinks,
@@ -26,6 +27,7 @@ import {
 import { formatDifficulty } from "@/lib/format";
 import { absoluteUrl, breadcrumbJsonLd, designShareImage, pageMetadata } from "@/lib/metadata";
 import { designPath } from "@/lib/routes";
+import { downloadFor, imageFormat } from "@/lib/artwork";
 import { designDescription, designTitle } from "@/lib/seo";
 
 /** Every design in data/designs.json is prerendered; other slugs 404. */
@@ -67,7 +69,7 @@ function structuredData({ design, category, crumbs, description }) {
         caption: design.artwork.alt,
         contentUrl: absolute(design.artwork.src),
         thumbnailUrl: absolute(designShareImage(design).url),
-        encodingFormat: "image/svg+xml",
+        encodingFormat: imageFormat(design.artwork.src).mime,
         width: design.artwork.width,
         height: design.artwork.height,
         genre: category.name,
@@ -94,6 +96,7 @@ export default async function DesignPage({ params }) {
     { label: design.title, href: path },
   ];
   const license = LICENSES[design.credit.license];
+  const download = downloadFor(design);
 
   return (
     <>
@@ -126,20 +129,28 @@ export default async function DesignPage({ params }) {
         <div className="mt-6 lg:col-span-5 lg:col-start-8 lg:row-start-2 lg:mt-8">
           <div className="grid grid-cols-2 gap-3">
             <a
-              href={design.artwork.src}
-              download={`${design.slug}.svg`}
+              href={download.src}
+              download={download.filename}
+              data-track="download_artwork"
+              data-track-design={design.slug}
               className={`${BUTTON_BASE} ${BUTTON_VARIANTS.primary} col-span-2`}
             >
               <Icon name="download" />
-              Download SVG
+              {download.label}
             </a>
             <FavouriteButton slug={design.slug} title={design.title} variant="labelled" />
             <ShareButton title={design.title} path={path} />
           </div>
-          <p className="mt-3 text-sm text-ink-muted">Free to download. SVG files print sharp at any size.</p>
+          <p className="mt-3 text-sm text-ink-muted">{download.note}</p>
 
           <div className="mt-8">
-            <DesignFacts design={design} category={category} occasions={occasions} exploreLinks={getExploreLinks(design)} />
+            <DesignFacts
+              design={design}
+              category={category}
+              occasions={occasions}
+              collections={getCollectionsForDesign(design.slug)}
+              exploreLinks={getExploreLinks(design)}
+            />
           </div>
 
           {guide && (

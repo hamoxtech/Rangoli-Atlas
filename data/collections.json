@@ -1,1 +1,106 @@
-[]
+[
+  {
+    "slug": "beginner",
+    "name": "Easy designs for beginners",
+    "title": "Easy {kind} designs for beginners",
+    "description": "Small grids and short lines you can finish in one sitting, picked for anyone drawing their first designs.",
+    "intro": [
+      "Every design here is rated Beginner: a small dot grid, a line you can follow without losing your place, and no more than a few loops. They are the designs to learn the rhythm of the hand on, before moving to larger grids.",
+      "Each one has its dot grid and a step-by-step guide, so you can see how the line is built before you start."
+    ],
+    "tips": [
+      "Practise on paper first. Mark the dots in pencil, then trace the line with a pen.",
+      "Keep the dots evenly spaced. Uneven spacing is the most common reason a curve will not close.",
+      "Draw slowly around each dot and keep the same distance from it all the way round.",
+      "When a design feels easy, move to the next grid size up in the same style."
+    ],
+    "match": {
+      "difficulty": "beginner"
+    }
+  },
+  {
+    "slug": "advanced",
+    "name": "Advanced designs",
+    "title": "Advanced {kind} designs",
+    "description": "Large grids and long, unbroken lines for when the beginner designs feel easy: patience and a steady hand required.",
+    "intro": [
+      "Every design here is rated Advanced. The grids are large, the lines are long, and most are drawn as a single continuous line that must close exactly where it began.",
+      "Each has its dot grid and a step-by-step guide. Study the guide before you start, and expect to practise on paper more than once."
+    ],
+    "tips": [
+      "Place every dot before drawing any line, and count each row against the dot grid.",
+      "Work outwards from one corner or the centre, and do not lift your hand mid-curve.",
+      "If a line will not close, the dot spacing has usually drifted: recheck the rows nearest the gap."
+    ],
+    "match": {
+      "difficulty": "advanced"
+    }
+  },
+  {
+    "slug": "festival",
+    "name": "Festival designs",
+    "title": "Festival {kind} designs",
+    "description": "Designs suited to festival mornings: Pongal, Diwali, Tamil New Year, Navaratri and Karthigai Deepam.",
+    "intro": [
+      "Festivals are when the threshold gets its largest and most careful designs. These are the designs in the atlas suited to festival days, from harvest mornings at Pongal to the lamps of Diwali and Karthigai Deepam.",
+      "Larger grids take longer, so many families set out the dots the evening before and draw the line at dawn."
+    ],
+    "tips": [
+      "Choose the grid size by the space you have: count how many dots fit across the doorway at your usual spacing.",
+      "Coloured designs work well for festivals. Draw the white line first, then add colour loop by loop.",
+      "Leave room around the design for lamps or flowers if you plan to add them."
+    ],
+    "match": {
+      "occasionKind": "festival"
+    }
+  },
+  {
+    "slug": "seasonal",
+    "name": "Seasonal designs",
+    "title": "Seasonal {kind} designs",
+    "description": "Designs drawn through a season rather than on a single day, such as the daily kolams of the month of Margazhi.",
+    "intro": [
+      "Some traditions belong to a season rather than one festival day. In the Tamil month of Margazhi, for example, a new kolam is drawn at the doorstep every morning.",
+      "This collection gathers designs tagged for those seasons, so you can plan a design for each day."
+    ],
+    "match": {
+      "occasionKind": "season"
+    }
+  },
+  {
+    "slug": "geometric",
+    "name": "Geometric designs",
+    "title": "Geometric {kind} designs",
+    "description": "Designs built from lines, grids and symmetry rather than pictures.",
+    "intro": [
+      "Geometric designs are built from the grid itself: lines, loops and symmetry, with no flowers or figures."
+    ],
+    "match": {
+      "motif": "geometric"
+    }
+  },
+  {
+    "slug": "floral",
+    "name": "Floral designs",
+    "title": "Floral {kind} designs",
+    "description": "Designs built around flowers, petals and vines.",
+    "intro": [
+      "Floral designs take their shapes from flowers, petals and vines, freehand or on a dot grid."
+    ],
+    "match": {
+      "motif": "floral"
+    }
+  },
+  {
+    "slug": "tamil-nadu",
+    "name": "Traditional designs from Tamil Nadu",
+    "title": "Traditional {kind} designs from Tamil Nadu",
+    "description": "Kolam traditions of Tamil Nadu, drawn at the threshold every morning.",
+    "intro": [
+      "In Tamil Nadu the kolam is drawn at the threshold every morning in rice flour."
+    ],
+    "match": {
+      "region": "tamil-nadu"
+    }
+  }
+]

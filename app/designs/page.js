@@ -23,10 +23,12 @@ export const metadata = pageMetadata({
 function StaticFirstPage({ records, config }) {
   const { visible } = findDesigns(records, emptyState(config), config);
   return (
-    <div className="lg:pl-[calc(15rem+3rem)]">
+    <div className="lg:pl-72">
       <div className="h-13 border border-ink/20 bg-paper-raised" aria-hidden="true" />
       <p className="mt-6 border-b border-rule pb-4 font-semibold">{formatDesignCount(records.length)}</p>
       <div className="mt-6">
+        {/* Same heading structure as the interactive gallery. */}
+        <h2 className="sr-only">Results</h2>
         <DesignGrid designs={visible} columns={3} eagerCount={3} />
       </div>
     </div>
@@ -34,8 +36,11 @@ function StaticFirstPage({ records, config }) {
 }
 
 export default function ExplorePage() {
-  // All filtering happens in the browser over this small static catalogue:
-  // instant results, no server or API needed.
+  // Filtering happens in the browser over the static search index: instant
+  // results, no server or API. The records are only used here to render the
+  // first page into the HTML; the gallery fetches the index when it mounts.
+  // (No preload hint: Next.js prefetches /designs from every page that links
+  // to it, and the hint would make all those pages download the index.)
   const records = getExploreRecords();
   const config = getExploreConfig();
 
@@ -49,7 +54,7 @@ export default function ExplorePage() {
       <Container className="py-8 sm:py-12">
         {/* useSearchParams needs a Suspense boundary to keep this page static. */}
         <Suspense fallback={<StaticFirstPage records={records} config={config} />}>
-          <ExploreGallery records={records} config={config} />
+          <ExploreGallery config={config} />
         </Suspense>
       </Container>
     </>
