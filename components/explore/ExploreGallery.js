@@ -1,6 +1,6 @@
 "use client";
 
-import { use, useEffect, useMemo, useRef, useState } from "react";
+import { use, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import DesignGrid from "@/components/designs/DesignGrid";
 import ActiveFilters from "@/components/explore/ActiveFilters";
 import EmptyResults from "@/components/explore/EmptyResults";
@@ -27,8 +27,20 @@ const plural = (count) => `${count} ${count === 1 ? "design" : "designs"}`;
  * `config` comes from data/explore.json via the server page; the design
  * records are loaded from the static search index. Until they arrive this
  * suspends, so the server-rendered first page stays on screen.
+ *
+ * The index can only be fetched in the browser, so the server (and the
+ * hydrating client, which must match it) render `fallback`, the static first
+ * page; the gallery takes over right after hydration.
  */
-export default function ExploreGallery({ config }) {
+const noSubscribe = () => () => {};
+
+export default function ExploreGallery({ config, fallback }) {
+  const inBrowser = useSyncExternalStore(noSubscribe, () => true, () => false);
+  if (!inBrowser) return fallback;
+  return <LoadedGallery config={config} />;
+}
+
+function LoadedGallery({ config }) {
   const explore = useExploreState(config);
   const records = use(loadSearchIndex());
   if (!records) {
@@ -118,7 +130,7 @@ function Gallery({ records, config, state, update, updateQuery }) {
   return (
     <div className="grid gap-8 lg:grid-cols-[15rem_1fr] lg:gap-12">
       <aside aria-labelledby="filters-heading" className="hidden lg:block">
-        <div className="sticky top-24 max-h-[calc(100dvh-7rem)] overflow-y-auto pr-3 pb-6 [scrollbar-color:var(--rule)_transparent] [scrollbar-width:thin]">
+        <div className="sticky top-24 max-h-[calc(100dvh-7rem)] overflow-y-auto pr-3 pb-6 [scrollbar-color:var(--rule)_transparent] scrollbar-thin">
           <div className="mb-6 flex items-baseline justify-between">
             <h2 id="filters-heading" className="text-2xl">
               Filters

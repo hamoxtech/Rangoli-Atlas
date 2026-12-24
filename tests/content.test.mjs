@@ -68,6 +68,13 @@ describe("design records", () => {
     ["home beginner pick that is a rangoli", (c) => (c.home.beginner.designs = [c.designs.find((x) => x.category === "colour-rangoli" && x.difficulty === "beginner").slug]), /is not a kolam/],
     ["home beginner pick that is advanced", (c) => (c.home.beginner.designs = [c.designs.find((x) => x.difficulty === "advanced").slug]), /not beginner/],
     ["home guide without a guide", (c) => (c.home.guide = c.designs.find((x) => !x.grid).slug), /has no step-by-step guide/],
+    ["series day listed twice", (c) => { const s = c.collections.find((x) => x.series); s.designs[1] = s.designs[0]; }, /listed for two days/],
+    ["series day with an unknown design", (c) => { c.collections.find((x) => x.series).designs[4] = "no-such-kolam"; }, /day 5 is an unknown design "no-such-kolam"/],
+    ["series with more designs than days", (c) => { c.collections.find((x) => x.series).series.length = 10; }, /30 designs for 10 days/],
+    ["series chapters with a gap", (c) => { c.collections.find((x) => x.series).series.chapters[1].from = 7; }, /should start at day 6/],
+    ["series season with a bad date", (c) => { c.collections.find((x) => x.series).series.seasons = [{ name: "Margazhi", start: "16 Dec", end: "2027-01-13" }]; }, /YYYY-MM-DD/],
+    ["series cover outside the series", (c) => { c.collections.find((x) => x.series).cover = c.designs.find((x) => !c.collections.find((x) => x.series).designs.includes(x.slug)).slug; }, /is not in this collection/],
+    ["home seasonal pointing at a non-series", (c) => (c.home.seasonal.collection = "beginner"), /is not a series/],
     ["collection tag badly written", (c) => (c.collections[0].match = { tag: "Floating Flowers" }), /tag must be lowercase/],
     ["missing title", (c) => (c.designs[0].title = ""), /title is required/],
     ["missing description", (c) => delete c.designs[0].description, /description is required/],
@@ -251,5 +258,36 @@ describe("artwork helpers", () => {
     assert.equal(cardImage(noThumb).src, photo.artwork.src);
     assert.equal(imageFormat("/a/b.AVIF").mime, "image/avif");
     assert.equal(imageFormat("/a/b.gif"), null);
+  });
+});
+
+describe("30 Days of Margazhi", () => {
+  const data = structuredClone(real);
+  const series = data.collections.find((item) => item.slug === "30-days-of-margazhi-kolam");
+  const bySlug = new Map(data.designs.map((design) => [design.slug, design]));
+
+  it("has 30 distinct days, each a published kolam with artwork and a guide", () => {
+    assert.equal(series.designs.length, 30);
+    assert.equal(new Set(series.designs).size, 30);
+    for (const slug of series.designs) {
+      const design = bySlug.get(slug);
+      assert.ok(design, slug);
+      assert.ok(["pulli-kolam", "sikku-kolam"].includes(design.category), `${slug} is a kolam`);
+      assert.ok(design.artwork?.src && design.thumbnail?.src, `${slug} has artwork`);
+      assert.ok(data.guides[slug], `${slug} has a step-by-step guide`);
+    }
+  });
+
+  it("keeps style and collection membership separate", () => {
+    // Joining the series changes no design's category, occasions or tags.
+    for (const slug of series.designs) assert.ok(!("collectionSlug" in bySlug.get(slug)));
+  });
+
+  it("gets harder through the month", () => {
+    const rank = { beginner: 0, intermediate: 1, advanced: 2 };
+    const firstWeek = series.designs.slice(0, 5).map((slug) => rank[bySlug.get(slug).difficulty]);
+    const lastWeek = series.designs.slice(25).map((slug) => rank[bySlug.get(slug).difficulty]);
+    assert.ok(firstWeek.every((r) => r === 0), "days 1-5 are beginner");
+    assert.ok(lastWeek.every((r) => r === 2), "days 26-30 are advanced");
   });
 });

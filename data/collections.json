@@ -1,5 +1,103 @@
 [
   {
+    "slug": "30-days-of-margazhi-kolam",
+    "name": "30 Days of Margazhi",
+    "title": "30 Days of Margazhi Kolam",
+    "tagline": "One month. Thirty designs. A beautiful tradition.",
+    "description": "One kolam for each day of Margazhi, from small pulli kolams to large sikku kolams, each with its dot grid and step-by-step guide.",
+    "intro": [
+      "In the Tamil month of Margazhi, from mid-December to mid-January, many homes draw a fresh kolam at the doorstep every morning, often larger and more careful than on ordinary days.",
+      "This collection gives you one design for each of thirty days. It starts with small pulli kolams and simple single-line sikku kolams, and builds towards large grids for the last week. Every design has its dot grid and numbered drawing steps."
+    ],
+    "tips": [
+      "Set out the dots the night before, so the morning is only for the lines.",
+      "Repeat a day if it didn't come out as you hoped. The order is a suggestion, not a rule.",
+      "Mark a day as completed to keep track of your month. It is saved only on this device."
+    ],
+    "cover": "forty-nine-dot-lattice",
+    "series": {
+      "unit": "Day",
+      "length": 30,
+      "chapters": [
+        {
+          "from": 1,
+          "to": 5,
+          "title": "Simple pulli kolams",
+          "description": "Small grids where every line joins two dots."
+        },
+        {
+          "from": 6,
+          "to": 10,
+          "title": "Sikku kolams",
+          "description": "One line weaving around the dots without touching them."
+        },
+        {
+          "from": 11,
+          "to": 15,
+          "title": "Petals and flowers",
+          "description": "Kolams whose lines form petals and flower shapes."
+        },
+        {
+          "from": 16,
+          "to": 20,
+          "title": "Colour and geometry",
+          "description": "Loops traced in colour, stars and nested diamonds."
+        },
+        {
+          "from": 21,
+          "to": 25,
+          "title": "Larger kolams",
+          "description": "Twenty-five to forty-nine dots, for the bigger mornings of the month."
+        },
+        {
+          "from": 26,
+          "to": 30,
+          "title": "Elaborate designs",
+          "description": "The largest grids in the atlas, for the last days of the month."
+        }
+      ],
+      "seasons": [
+        {
+          "name": "Margazhi",
+          "start": "2026-12-16",
+          "end": "2027-01-13"
+        }
+      ]
+    },
+    "designs": [
+      "nine-dot-square-and-diamond",
+      "nineteen-dot-hexagon-arms",
+      "nineteen-dot-six-pointed-star",
+      "twenty-five-dot-diamond-cross",
+      "twenty-five-dot-framed-diamond",
+      "nine-dot-knot",
+      "thirteen-dot-diamond",
+      "woven-twenty",
+      "sixteen-dot-twin-loops",
+      "twenty-five-dot-single-line",
+      "nine-dot-petals",
+      "nineteen-dot-hexagon-flower",
+      "twenty-five-dot-cross-and-petals",
+      "thirty-seven-dot-star-and-petals",
+      "thirty-seven-dot-outer-petals",
+      "thirteen-dot-three-loops",
+      "three-loop-diamond",
+      "five-colour-square",
+      "thirty-seven-dot-six-spokes",
+      "forty-one-dot-nested-diamonds",
+      "diamond-of-twenty-five",
+      "five-loop-square",
+      "forty-one-dot-diamond",
+      "forty-nine-dot-crown",
+      "forty-nine-dot-side-diamonds",
+      "thirty-six-dot-twin-loops",
+      "forty-nine-dot-lattice",
+      "sixty-one-dot-diamond",
+      "eighty-one-dot-star-lattice",
+      "sixty-one-dot-great-star"
+    ]
+  },
+  {
     "slug": "beginner",
     "name": "Easy designs for beginners",
     "title": "Easy {kind} designs for beginners",

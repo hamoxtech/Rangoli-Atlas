@@ -15,14 +15,25 @@ export default function ServiceWorkerRegister() {
     navigator.serviceWorker
       .register("/sw.js", { scope: "/", updateViaCache: "none" })
       .then(() => navigator.serviceWorker.ready)
-      .then((registration) => {
+      .then(async (registration) => {
         if (alreadyControlled) return;
+        // Resource timing only lists files that have finished loading, so
+        // wait for the page's load event (artwork can still be arriving when
+        // the worker is ready, e.g. while the image optimiser warms up).
+        if (document.readyState !== "complete") {
+          await new Promise((resolve) => window.addEventListener("load", resolve, { once: true }));
+        }
         // This page loaded before the worker was in control; hand it the
-        // page and its files so it opens offline as well.
+        // page and its files so it opens offline as well. Images are listed
+        // directly too, in case one was still loading.
+        const resources = new Set([
+          ...performance.getEntriesByType("resource").map((entry) => entry.name),
+          ...[...document.images].map((image) => image.currentSrc).filter(Boolean),
+        ]);
         registration.active?.postMessage({
           type: "CACHE_CURRENT_PAGE",
           page: window.location.pathname + window.location.search,
-          resources: performance.getEntriesByType("resource").map((entry) => entry.name),
+          resources: [...resources],
         });
       })
       .catch((error) => console.error("Service worker registration failed:", error));

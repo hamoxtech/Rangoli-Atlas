@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import SubgroupLinks from "@/components/ui/SubgroupLinks";
+import SeriesLanding from "@/components/series/SeriesLanding";
 import DesignGrid from "@/components/designs/DesignGrid";
 import Container from "@/components/ui/Container";
 import JsonLd from "@/components/ui/JsonLd";
@@ -55,15 +56,28 @@ export default async function CollectionPage({ params }) {
   ];
   const within = linksWithin(collection.designs);
   const [lead, ...more] = collection.intro;
+  const jsonLd = (
+    <JsonLd
+      data={{
+        "@context": "https://schema.org",
+        "@graph": [breadcrumbJsonLd(crumbs), itemListJsonLd(collection.title, current.items, designPath, current.start)],
+      }}
+    />
+  );
+
+  // Day-by-day series (e.g. 30 Days of Margazhi) have their own layout.
+  if (collection.series) {
+    return (
+      <>
+        {jsonLd}
+        <SeriesLanding collection={collection} crumbs={crumbs} />
+      </>
+    );
+  }
 
   return (
     <>
-      <JsonLd
-        data={{
-          "@context": "https://schema.org",
-          "@graph": [breadcrumbJsonLd(crumbs), itemListJsonLd(collection.title, current.items, designPath, current.start)],
-        }}
-      />
+      {jsonLd}
       <PageHeader breadcrumbs={crumbs} eyebrow="Collection" title={collection.title} description={lead}>
         {more.map((paragraph) => (
           <p key={paragraph.slice(0, 32)} className="mt-3 max-w-2xl leading-relaxed text-ink-muted">{paragraph}</p>

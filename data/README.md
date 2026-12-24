@@ -348,3 +348,44 @@ general tips, labelled as such.
   when the design has one in `guides.json`, otherwise "Design inspiration".
 - `guide`: the slug shown in the step-by-step highlight; it must have a guide.
 - "Recently added" is computed from `addedOn`; nothing to edit.
+
+## Day-by-day series (e.g. 30 Days of Margazhi)
+
+A series is an ordinary collection in `collections.json` with a hand-picked
+`designs` list **in day order** (day 1 first) and a `series` block. Designs
+keep their own style, occasions and tags; nothing on the design records
+changes. A design can be in any number of series and collections.
+
+```json
+{
+  "slug": "30-days-of-margazhi-kolam",
+  "name": "30 Days of Margazhi",
+  "title": "30 Days of Margazhi Kolam",
+  "tagline": "One month. Thirty designs. A beautiful tradition.",
+  "description": "…", "intro": ["…"], "tips": ["…"],
+  "cover": "forty-nine-dot-lattice",
+  "series": {
+    "unit": "Day",
+    "length": 30,
+    "chapters": [{ "from": 1, "to": 5, "title": "Simple pulli kolams", "description": "…" }],
+    "seasons": [{ "name": "Margazhi", "start": "2026-12-16", "end": "2027-01-13" }]
+  },
+  "designs": ["day-1-slug", "day-2-slug", "…"]
+}
+```
+
+- **Days** are positions in `designs`. If there are fewer designs than
+  `length`, the missing days show as "Coming soon" (never as available).
+- **Chapters** must cover days 1 to `length` without gaps or overlaps.
+- **Seasons** are optional. While today's date (in the visitor's browser) is
+  inside one, the landing page and homepage say "It's Margazhi. Today is day
+  N: …". Outside them, nothing date-related is shown. **Add next year's
+  dates each year**, from a Tamil calendar; nothing is guessed.
+- The build fails on: a design listed twice, an unknown slug, more designs
+  than days, chapter gaps, bad dates, or a cover outside the series.
+- Design pages in a series show their day, a "Mark as completed" button, and
+  previous/next links in series order (the last day links back to the
+  series). Completion is stored in the visitor's browser only
+  (`localStorage` key `rangoli-atlas:progress:v1`); viewing never marks a day.
+- Homepage feature: `home.json` → `seasonal` (`collection`, `title`,
+  `description`, `cta`).

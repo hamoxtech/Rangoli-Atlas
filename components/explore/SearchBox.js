@@ -1,15 +1,24 @@
 "use client";
 
 import { useEffect, useId, useRef } from "react";
+import { useSearchSuggestions } from "@/components/search/useSearchSuggestions";
 import Icon from "@/components/ui/Icon";
 
 /**
- * Instant search: results update as you type, no submit needed.
+ * Instant search: results update as you type, no submit needed, with
+ * suggestions of matching styles, collections, occasions and designs.
  * Focuses itself when the page is opened at #search (the header search icon).
  */
 export default function SearchBox({ value, onChange, suggestions }) {
   const inputId = useId();
   const inputRef = useRef(null);
+  const { inputProps, list } = useSearchSuggestions({
+    value,
+    onValueChange: onChange,
+    // Results are already on the page: Enter just puts the keyboard away.
+    onSubmit: () => inputRef.current?.blur(),
+    onClear: () => onChange(""),
+  });
 
   useEffect(() => {
     if (window.location.hash === "#search") inputRef.current?.focus();
@@ -21,17 +30,15 @@ export default function SearchBox({ value, onChange, suggestions }) {
         <label htmlFor={inputId} className="sr-only">
           Search designs
         </label>
-        <div className="flex items-center gap-3 border border-ink/20 bg-paper-raised px-4 focus-within:border-terracotta focus-within:outline-2 focus-within:outline-offset-2 focus-within:outline-terracotta">
+        <div className="relative flex items-center gap-3 border border-ink/20 bg-paper-raised px-4 focus-within:border-terracotta focus-within:outline-2 focus-within:outline-offset-2 focus-within:outline-terracotta">
           <Icon name="search" className="size-5 shrink-0 text-ink-muted" />
           <input
             ref={inputRef}
             id={inputId}
             type="search"
             value={value}
-            onChange={(event) => onChange(event.target.value)}
-            onKeyDown={(event) => event.key === "Escape" && value && onChange("")}
+            {...inputProps}
             placeholder="Search by name, dots, style or occasion"
-            autoComplete="off"
             enterKeyHint="search"
             className="h-13 w-full min-w-0 bg-transparent text-base placeholder:text-ink-muted focus:outline-none [&::-webkit-search-cancel-button]:appearance-none"
           />
@@ -48,6 +55,7 @@ export default function SearchBox({ value, onChange, suggestions }) {
               <Icon name="close" />
             </button>
           )}
+          {list}
         </div>
       </form>
       {!value && suggestions.length > 0 && (

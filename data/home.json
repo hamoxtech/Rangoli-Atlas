@@ -76,5 +76,11 @@
       "nineteen-dot-six-pointed-star"
     ]
   },
-  "guide": "nine-dot-knot"
+  "guide": "nine-dot-knot",
+  "seasonal": {
+    "collection": "30-days-of-margazhi-kolam",
+    "title": "Celebrate Margazhi, one Kolam at a time.",
+    "description": "Discover 30 days of beautiful Margazhi Kolam designs, from simple traditional patterns to intricate festive artwork.",
+    "cta": "Explore 30 Days of Margazhi"
+  }
 }

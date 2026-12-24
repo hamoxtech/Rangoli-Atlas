@@ -7,6 +7,7 @@ import FavouriteButton from "@/components/designs/FavouriteButton";
 import ShareButton from "@/components/designs/ShareButton";
 import ArtworkImage from "@/components/ui/ArtworkImage";
 import Breadcrumbs from "@/components/ui/Breadcrumbs";
+import DesignSeriesPanel, { SeriesEyebrow } from "@/components/series/DesignSeriesPanel";
 import { BUTTON_BASE, BUTTON_VARIANTS } from "@/components/ui/ButtonLink";
 import Container from "@/components/ui/Container";
 import Icon from "@/components/ui/Icon";
@@ -14,6 +15,7 @@ import JsonLd from "@/components/ui/JsonLd";
 import SectionHeading from "@/components/ui/SectionHeading";
 import { DOT_ARRANGEMENTS, LICENSES } from "@/constants/designs";
 import {
+  getSeriesForDesign,
   getCategory,
   getDesign,
   getCollectionsForDesign,
@@ -89,6 +91,7 @@ export default async function DesignPage({ params }) {
   const occasions = design.occasions.map(getOccasion);
   const guide = getDesignGuide(design.slug);
   const related = getRelatedDesigns(design, 4).map(toDesignSummary);
+  const series = getSeriesForDesign(design.slug).map((membership) => ({ ...membership, slug: design.slug, title: design.title }));
   const path = designPath(design.slug);
   const crumbs = [
     { label: "Home", href: "/" },
@@ -113,6 +116,9 @@ export default async function DesignPage({ params }) {
       <Container className="pt-5 pb-12 sm:pt-8 lg:grid lg:grid-cols-12 lg:grid-rows-[auto_1fr] lg:gap-x-14 lg:pb-16">
         <header className="lg:col-span-5 lg:col-start-8 lg:row-start-1">
           <Breadcrumbs items={crumbs} />
+          {series.map((membership) => (
+            <SeriesEyebrow key={membership.collection.slug} membership={membership} />
+          ))}
           <h1 className="mt-3 text-[2.5rem] leading-[1.05] text-balance sm:text-5xl">{design.title}</h1>
         </header>
 
@@ -164,6 +170,10 @@ export default async function DesignPage({ params }) {
               <Icon name="arrowRight" className="size-4" />
             </a>
           )}
+
+          {series.map((membership) => (
+            <DesignSeriesPanel key={membership.collection.slug} membership={membership} />
+          ))}
 
           <p className="mt-6 border-t border-rule pt-4 text-sm leading-relaxed text-ink-muted">
             By {design.credit.author} ·{" "}

@@ -11,6 +11,7 @@ const PATHS = {
   arrowRight: "M5 12h14m-5-5 5 5-5 5",
   download: "M12 4v11m-5-5 5 5 5-5M5 20h14",
   share: "M12 15V4m-4 4 4-4 4 4M6 12v7h12v-7",
+  check: "M5 12.5l4.5 4.5L19 7.5",
   expand: "M14 4h6v6M10 20H4v-6M20 4l-6.5 6.5M4 20l6.5-6.5",
 };
 

@@ -43,6 +43,7 @@ export default function ExplorePage() {
   // to it, and the hint would make all those pages download the index.)
   const records = getExploreRecords();
   const config = getExploreConfig();
+  const firstPage = <StaticFirstPage records={records} config={config} />;
 
   return (
     <>
@@ -53,8 +54,8 @@ export default function ExplorePage() {
       />
       <Container className="py-8 sm:py-12">
         {/* useSearchParams needs a Suspense boundary to keep this page static. */}
-        <Suspense fallback={<StaticFirstPage records={records} config={config} />}>
-          <ExploreGallery config={config} />
+        <Suspense fallback={firstPage}>
+          <ExploreGallery config={config} fallback={firstPage} />
         </Suspense>
       </Container>
     </>

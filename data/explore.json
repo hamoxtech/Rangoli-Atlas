@@ -5,20 +5,68 @@
       "id": "category",
       "label": "Category",
       "options": [
-        { "id": "pulli-kolam", "label": "Pulli Kolam", "match": { "category": "pulli-kolam" } },
-        { "id": "sikku-kolam", "label": "Sikku Kolam", "match": { "category": "sikku-kolam" } },
-        { "id": "freehand", "label": "Freehand Rangoli", "match": { "category": "freehand-rangoli" } },
-        { "id": "colour-rangoli", "label": "Colour Rangoli", "match": { "category": "colour-rangoli" } },
-        { "id": "festival", "label": "Festival designs", "match": { "occasionKind": "festival" } }
+        {
+          "id": "pulli-kolam",
+          "label": "Pulli Kolam",
+          "match": {
+            "category": "pulli-kolam"
+          }
+        },
+        {
+          "id": "sikku-kolam",
+          "label": "Sikku Kolam",
+          "match": {
+            "category": "sikku-kolam"
+          }
+        },
+        {
+          "id": "freehand",
+          "label": "Freehand Rangoli",
+          "match": {
+            "category": "freehand-rangoli"
+          }
+        },
+        {
+          "id": "colour-rangoli",
+          "label": "Colour Rangoli",
+          "match": {
+            "category": "colour-rangoli"
+          }
+        },
+        {
+          "id": "festival",
+          "label": "Festival designs",
+          "match": {
+            "occasionKind": "festival"
+          }
+        }
       ]
     },
     {
       "id": "difficulty",
       "label": "Difficulty",
       "options": [
-        { "id": "beginner", "label": "Beginner", "match": { "difficulty": "beginner" } },
-        { "id": "intermediate", "label": "Intermediate", "match": { "difficulty": "intermediate" } },
-        { "id": "advanced", "label": "Advanced", "match": { "difficulty": "advanced" } }
+        {
+          "id": "beginner",
+          "label": "Beginner",
+          "match": {
+            "difficulty": "beginner"
+          }
+        },
+        {
+          "id": "intermediate",
+          "label": "Intermediate",
+          "match": {
+            "difficulty": "intermediate"
+          }
+        },
+        {
+          "id": "advanced",
+          "label": "Advanced",
+          "match": {
+            "difficulty": "advanced"
+          }
+        }
       ]
     },
     {
@@ -26,31 +74,126 @@
       "label": "Dots across",
       "hint": "Dots in the widest row, the usual way to name a kolam (a “5-dot kolam”).",
       "options": [
-        { "id": "3", "label": "3 dots", "match": { "gridSize": 3 } },
-        { "id": "5", "label": "5 dots", "match": { "gridSize": 5 } },
-        { "id": "7", "label": "7 dots", "match": { "gridSize": 7 } },
-        { "id": "9", "label": "9 dots", "match": { "gridSize": 9 } },
-        { "id": "11", "label": "11 dots", "match": { "gridSize": 11 } },
-        { "id": "other", "label": "Other", "match": { "gridSizeOther": true } }
+        {
+          "id": "3",
+          "label": "3 dots",
+          "match": {
+            "gridSize": 3
+          }
+        },
+        {
+          "id": "5",
+          "label": "5 dots",
+          "match": {
+            "gridSize": 5
+          }
+        },
+        {
+          "id": "7",
+          "label": "7 dots",
+          "match": {
+            "gridSize": 7
+          }
+        },
+        {
+          "id": "9",
+          "label": "9 dots",
+          "match": {
+            "gridSize": 9
+          }
+        },
+        {
+          "id": "11",
+          "label": "11 dots",
+          "match": {
+            "gridSize": 11
+          }
+        },
+        {
+          "id": "other",
+          "label": "Other",
+          "match": {
+            "gridSizeOther": true
+          }
+        }
       ]
     },
     {
       "id": "palette",
       "label": "Colour",
       "options": [
-        { "id": "white", "label": "White-only", "match": { "palette": "white" } },
-        { "id": "colour", "label": "Coloured", "match": { "palette": "colour" } }
+        {
+          "id": "white",
+          "label": "White-only",
+          "match": {
+            "palette": "white"
+          }
+        },
+        {
+          "id": "colour",
+          "label": "Coloured",
+          "match": {
+            "palette": "colour"
+          }
+        }
       ]
     }
   ],
   "sorts": [
-    { "id": "recommended", "label": "Recommended" },
-    { "id": "easiest", "label": "Easiest first" },
-    { "id": "hardest", "label": "Hardest first" },
-    { "id": "dots-asc", "label": "Fewest dots" },
-    { "id": "dots-desc", "label": "Most dots" },
-    { "id": "name", "label": "Name (A–Z)" },
-    { "id": "newest", "label": "Newest" }
+    {
+      "id": "recommended",
+      "label": "Recommended"
+    },
+    {
+      "id": "easiest",
+      "label": "Easiest first"
+    },
+    {
+      "id": "hardest",
+      "label": "Hardest first"
+    },
+    {
+      "id": "dots-asc",
+      "label": "Fewest dots"
+    },
+    {
+      "id": "dots-desc",
+      "label": "Most dots"
+    },
+    {
+      "id": "name",
+      "label": "Name (A–Z)"
+    },
+    {
+      "id": "newest",
+      "label": "Newest"
+    }
   ],
-  "suggestions": ["Pongal", "Diamond", "Single line", "25 dots", "Kolangal"]
+  "suggestions": [
+    "Pongal",
+    "Diamond",
+    "Single line",
+    "25 dots",
+    "Kolangal"
+  ],
+  "startWith": [
+    {
+      "collection": "30-days-of-margazhi-kolam"
+    },
+    {
+      "collection": "beginner"
+    },
+    {
+      "category": "pulli-kolam"
+    },
+    {
+      "category": "sikku-kolam"
+    },
+    {
+      "category": "colour-rangoli"
+    },
+    {
+      "occasion": "pongal"
+    }
+  ]
 }

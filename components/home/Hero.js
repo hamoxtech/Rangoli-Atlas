@@ -1,5 +1,5 @@
 import Link from "next/link";
-import Icon from "@/components/ui/Icon";
+import HeroSearch from "@/components/home/HeroSearch";
 import ButtonLink from "@/components/ui/ButtonLink";
 import ArtworkImage from "@/components/ui/ArtworkImage";
 import Container from "@/components/ui/Container";
@@ -23,23 +23,7 @@ export default function Hero({ design, categoryName, designCount }) {
             Discover traditional and contemporary designs, learn the patterns behind them and
             download them free for inspiration and practice. No account needed.
           </p>
-          {/* A plain GET form: works before JavaScript loads; Explore reads ?q=. */}
-          <form action="/designs" method="get" role="search" className="mt-8 flex max-w-lg border border-ink/25 bg-paper-raised focus-within:border-terracotta">
-            <label htmlFor="hero-search" className="sr-only">
-              Search designs
-            </label>
-            <input
-              id="hero-search"
-              type="search"
-              name="q"
-              placeholder="Try peacock, Pongal or 9 dots"
-              className="min-h-12 min-w-0 flex-1 bg-transparent px-4 text-base placeholder:text-ink-muted focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-terracotta"
-            />
-            <button type="submit" className="inline-flex min-h-12 items-center gap-2 px-4 font-semibold text-terracotta hover:text-maroon">
-              <Icon name="search" className="size-5" />
-              <span className="sr-only sm:not-sr-only">Search</span>
-            </button>
-          </form>
+          <HeroSearch />
           <div className="mt-4 flex flex-col gap-3 sm:flex-row">
             <ButtonLink href="/designs">Explore Designs</ButtonLink>
             <ButtonLink href="/categories" variant="secondary">

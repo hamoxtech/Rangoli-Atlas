@@ -22,7 +22,9 @@
     "test:a11y": "node tests/browser/a11y.ui.mjs",
     "test:journeys": "node tests/browser/journeys.ui.mjs",
     "test:scale": "node tests/scale/build-at-scale.mjs 30 100 500",
-    "test:speed": "node tests/scale/filter-speed.mjs"
+    "test:speed": "node tests/scale/filter-speed.mjs",
+    "test:series": "node tests/browser/series.ui.mjs",
+    "test:search": "node tests/browser/search.ui.mjs"
   },
   "dependencies": {
     "next": "16.5.3",

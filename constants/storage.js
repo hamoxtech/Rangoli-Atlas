@@ -1,6 +1,8 @@
 /** localStorage keys. Versioned so the shape can change without clashes. */
 export const STORAGE_KEYS = {
   favourites: "rangoli-atlas:favourites:v1",
+  // Days marked completed, per series: { [collectionSlug]: [designSlug, …] }.
+  progress: "rangoli-atlas:progress:v1",
 };
 
 /**
