@@ -18,7 +18,7 @@ export default function OccasionCollections({ occasions }) {
           {occasions.map((occasion) => (
             <li key={occasion.slug} className="bg-paper">
               <Link
-                href={`/occasions/${occasion.slug}`}
+                href={occasion.href}
                 className="group flex h-full items-center gap-4 p-4 hover:bg-paper-raised sm:p-5 lg:flex-col lg:items-start"
               >
                 <div className="aspect-square w-24 shrink-0 overflow-hidden bg-paper-deep sm:w-28 lg:w-full">

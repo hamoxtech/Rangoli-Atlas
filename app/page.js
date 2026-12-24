@@ -11,19 +11,12 @@ import SubmitDesignCta from "@/components/home/SubmitDesignCta";
 import JsonLd from "@/components/ui/JsonLd";
 import { SITE } from "@/constants/site";
 import { getCategory, getCollection, getDesigns, getHomeContent, toDesignSummary } from "@/lib/data";
-import { absoluteUrl, pageMetadata } from "@/lib/metadata";
+import { organizationJsonLd, pageMetadata, websiteJsonLd } from "@/lib/metadata";
 
 export const metadata = pageMetadata({ description: SITE.description, path: "/" });
 
-/** Tells search engines the site's name (shown above results). */
-const WEBSITE_JSON_LD = {
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  name: SITE.name,
-  url: absoluteUrl("/"),
-  description: SITE.description,
-  inLanguage: "en-IN",
-};
+/** The site's name (shown above results) and its publisher. */
+const HOME_JSON_LD = { "@context": "https://schema.org", "@graph": [websiteJsonLd(), organizationJsonLd()] };
 
 /**
  * Order: hero and search → styles → featured → seasonal series →
@@ -39,7 +32,7 @@ export default function HomePage() {
 
   return (
     <>
-      <JsonLd data={WEBSITE_JSON_LD} />
+      <JsonLd data={HOME_JSON_LD} />
       <Hero
         design={heroDesign}
         categoryName={getCategory(heroDesign.category).name}

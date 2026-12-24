@@ -17,7 +17,8 @@ import {
   getUpcomingCategories,
 } from "@/lib/data";
 import { formatDesignCount } from "@/lib/format";
-import { pageMetadata } from "@/lib/metadata";
+import JsonLd from "@/components/ui/JsonLd";
+import { collectionPageJsonLd, pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata({
   title: "Kolam and Rangoli styles",
@@ -34,6 +35,7 @@ export default function CategoriesPage() {
 
   return (
     <>
+      <JsonLd data={collectionPageJsonLd({ path: "/categories", name: metadata.title, description: metadata.description, crumbs: [{ label: "Home", href: "/" }, { label: "Categories", href: "/categories" }] })} />
       <PageHeader
         eyebrow="Categories"
         title="Ways of drawing on the threshold"

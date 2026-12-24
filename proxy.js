@@ -19,6 +19,12 @@ const LISTINGS = {
   collections: sizes(plan.collections),
 };
 const DESIGNS = new Set(designs.map((design) => design.slug));
+/** Occasions served by a collection (occasions.json "landing"): old URL → collection. */
+const LANDINGS = new Map(
+  plan.occasions
+    .filter((page) => page.landing && LISTINGS.collections.has(page.landing.collection))
+    .map((page) => [page.slug, `/collections/${page.landing.collection}`]),
+);
 
 /**
  * Real 404s for detail and listing URLs that don't exist: unknown slugs,
@@ -36,6 +42,8 @@ export function proxy(request) {
   const [, section, slug, ...rest] = request.nextUrl.pathname.split("/").filter((part, index) => index === 0 || part !== "");
   if (section === "kolam") {
     if (rest.length === 0 && DESIGNS.has(slug)) return NextResponse.next();
+  } else if (section === "occasions" && LANDINGS.has(slug)) {
+    return NextResponse.redirect(new URL(LANDINGS.get(slug), request.url), 308);
   } else {
     const total = LISTINGS[section]?.get(slug);
     if (total !== undefined && parsePageSegment(rest.length > 0 ? rest : undefined, total) !== null) return NextResponse.next();

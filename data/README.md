@@ -226,6 +226,22 @@ styles not listed there get an option named after the style.
 `slug`, `name`, `summary`, `kind` (`daily`, `festival`, `season` or
 `ceremony`) and `order`. An occasion gets a page once a design uses it.
 
+Optional `landing: { "collection": slug }` makes a collection the
+occasion's only page (Margazhi → `30-days-of-margazhi-kolam`): no
+`/occasions/<slug>` page is built, every link to the occasion goes to the
+collection, and the old URL redirects there permanently. The build fails if
+a design is tagged with the occasion but is missing from that collection.
+See SEO.md, section 1.
+
+## Search titles and descriptions (`seo`, optional)
+
+Styles, occasions and collections can carry
+`"seo": { "title": "…", "description": "…" }` to replace their generated
+search title and description on page 1 of their listing. Titles: 70
+characters or fewer, without "Rangoli Atlas" (the layout adds
+" | Rangoli Atlas"). Descriptions: 160 or fewer. Describe only what the page
+holds. Writing rules are in SEO.md, section 2.
+
 ## Collections (`collections.json`)
 
 A collection is a page at `/collections/<slug>` that groups designs across
@@ -250,6 +266,10 @@ styles: easy designs, festival designs, floral, geometric, regional.
   `floating-flowers` or `wedding-entrance`) or `guide: true` (designs with a
   step-by-step guide in `guides.json`).
   Use `designs` (an ordered list of slugs) instead for a hand-picked set.
+- Optional `about`: headed sections of plain paragraphs,
+  `[{ "heading": "…", "body": ["…"] }]`, shown below the designs (page 1).
+  For useful background, such as what Margazhi is and how to use the
+  collection; keep cultural statements to what is widely documented.
 - Optional `cover`: the slug of one of the collection's own designs, used as
   its picture on /categories (the build fails if it isn't in the collection).
 - Optional `featured: true` shows the collection in "Across every style" on

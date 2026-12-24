@@ -4,9 +4,9 @@ import { formatDifficulty, formatLoops } from "@/lib/format";
 
 const labels = (ids = [], list) => ids.map((id) => list.find((item) => item.id === id)?.label ?? id).join(", ");
 
-function Fact({ label, children }) {
+function Fact({ label, children, wide = false }) {
   return (
-    <div className="border-t border-rule py-3">
+    <div className={`border-t border-rule py-3${wide ? " col-span-2" : ""}`}>
       <dt className="eyebrow">{label}</dt>
       <dd className="mt-1 text-ink">{children}</dd>
     </div>
@@ -70,8 +70,7 @@ export default function DesignFacts({ design, category, occasions, collections =
       {design.motifs?.length > 0 && <Fact label={design.motifs.length > 1 ? "Motifs" : "Motif"}>{labels(design.motifs, MOTIFS)}</Fact>}
       {design.regions?.length > 0 && <Fact label="Tradition">{labels(design.regions, REGIONS)}</Fact>}
       {design.colours?.length > 0 && (
-        <div className="col-span-2">
-          <Fact label="Colours">
+        <Fact wide label="Colours">
             <ul className="mt-1 flex flex-wrap gap-x-4 gap-y-2">
               {design.colours.map((colour) => (
                 <li key={colour.hex + colour.name} className="inline-flex items-center gap-2">
@@ -81,7 +80,6 @@ export default function DesignFacts({ design, category, occasions, collections =
               ))}
             </ul>
           </Fact>
-        </div>
       )}
       {design.artworkType && <Fact label="Artwork">{labels([design.artworkType], ARTWORK_TYPES)}</Fact>}
       {drawingTime && (
@@ -91,8 +89,7 @@ export default function DesignFacts({ design, category, occasions, collections =
         </Fact>
       )}
       {collections.length > 0 && (
-        <div className="col-span-2">
-          <Fact label="In collections">
+        <Fact wide label="In collections">
             {collections.map((collection, index) => (
               <span key={collection.slug}>
                 {index > 0 && ", "}
@@ -100,19 +97,20 @@ export default function DesignFacts({ design, category, occasions, collections =
               </span>
             ))}
           </Fact>
-        </div>
       )}
       {occasions.length > 0 && (
-        <div className="col-span-2">
-          <Fact label={occasions.length > 1 ? "Occasions" : "Occasion"}>
+        <Fact wide label={occasions.length > 1 ? "Occasions" : "Occasion"}>
             {occasions.map((occasion, index) => (
               <span key={occasion.slug}>
                 {index > 0 && ", "}
-                <Link href={`/occasions/${occasion.slug}`} className={linkClass}>{occasion.name}</Link>
+                {occasion.href ? (
+                  <Link href={occasion.href} className={linkClass}>{occasion.name}</Link>
+                ) : (
+                  occasion.name
+                )}
               </span>
             ))}
           </Fact>
-        </div>
       )}
     </dl>
   );

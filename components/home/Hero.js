@@ -41,7 +41,7 @@ export default function Hero({ design, categoryName, designCount }) {
             href={designPath(design.slug)}
             className="block border border-rule bg-paper-raised p-3 transition-colors hover:border-ink/30 sm:p-4"
           >
-            <ArtworkImage image={design.artwork} preload sizes="(min-width: 1024px) 45vw, 100vw" />
+            <ArtworkImage image={design.artwork} preload sizes="(min-width: 1024px) 45vw, calc(100vw - 4rem)" />
           </Link>
           <figcaption className="mt-3 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 text-sm">
             <Link href={designPath(design.slug)} className="font-display text-xl hover:text-terracotta">

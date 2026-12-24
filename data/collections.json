@@ -6,8 +6,8 @@
     "tagline": "One month. Thirty designs. A beautiful tradition.",
     "description": "One kolam for each day of Margazhi, from small pulli kolams to large sikku kolams, each with its dot grid and step-by-step guide.",
     "intro": [
-      "In the Tamil month of Margazhi, from mid-December to mid-January, many homes draw a fresh kolam at the doorstep every morning, often larger and more careful than on ordinary days.",
-      "This collection gives you one design for each of thirty days. It starts with small pulli kolams and simple single-line sikku kolams, and builds towards large grids for the last week. Every design has its dot grid and numbered drawing steps."
+      "Thirty kolams, one for each morning of Margazhi, from small pulli kolams to the largest grids in the atlas.",
+      "It starts with small pulli kolams and simple single-line sikku kolams, and builds towards large grids for the last five days. Every design has its dot grid and numbered drawing steps."
     ],
     "tips": [
       "Set out the dots the night before, so the morning is only for the lines.",
@@ -95,6 +95,40 @@
       "sixty-one-dot-diamond",
       "eighty-one-dot-star-lattice",
       "sixty-one-dot-great-star"
+    ],
+    "seo": {
+      "title": "30 Days of Margazhi Kolam – Daily Traditional Designs",
+      "description": "Explore 30 days of Margazhi Kolam designs featuring traditional Pulli Kolam and Sikku Kolam patterns. Daily inspiration, each with a step-by-step guide."
+    },
+    "about": [
+      {
+        "heading": "What is Margazhi?",
+        "body": [
+          "Margazhi is a month of the Tamil calendar. It runs from about mid-December to mid-January, and the exact dates shift a little from year to year.",
+          "It is the cool season in Tamil Nadu and a month of early-morning devotion. Andal's Thiruppavai, a poem of thirty verses, is sung in many temples and homes through the month, often one verse each morning."
+        ]
+      },
+      {
+        "heading": "Kolam in Margazhi",
+        "body": [
+          "Kolam is drawn at the threshold all year round, but Margazhi is the month it is best known for. Many households clean the entrance before sunrise and draw a larger, more careful kolam than on ordinary days.",
+          "Some place a pumpkin flower on a small mound at the centre of the kolam, and some neighbourhoods hold kolam contests during the month."
+        ]
+      },
+      {
+        "heading": "What is in this collection",
+        "body": [
+          "Thirty designs in six groups of five days: simple pulli kolams, single-line sikku kolams, petal and flower shapes, coloured loops and stars, larger grids, and finally the most elaborate kolams in the atlas.",
+          "They are original designs drawn for Rangoli Atlas in the pulli and sikku styles, not copies of historical kolams. Each one is free to download and has a dot grid and drawing steps traced from the finished design."
+        ]
+      },
+      {
+        "heading": "Using it if you are new to kolam",
+        "body": [
+          "Start at day 1 even if Margazhi has already begun: the first five days use grids of three to seven dots across. Open a design, set out its dot grid, then follow the numbered steps one line at a time.",
+          "Practise on paper with a pencil before using rice flour or chalk at the door, and repeat a day until it feels easy. The order is a suggestion; the later days will wait."
+        ]
+      }
     ]
   },
   {
@@ -114,6 +148,10 @@
     ],
     "match": {
       "difficulty": "beginner"
+    },
+    "seo": {
+      "title": "Easy Rangoli and Kolam Designs for Beginners",
+      "description": "Simple Kolam and Rangoli designs for beginners: small dot grids, short lines and easy shapes, many with step-by-step guides. Free to download and draw."
     }
   },
   {
@@ -144,6 +182,10 @@
     ],
     "match": {
       "guide": true
+    },
+    "seo": {
+      "title": "How to Draw Kolam – Step-by-Step Guides with Dot Grids",
+      "description": "Learn to draw Kolam step by step: each design shows its dot grid and numbered drawing steps traced from the finished pattern, from 9 dots upwards."
     }
   },
   {
@@ -315,6 +357,10 @@
     ],
     "match": {
       "motif": "peacock"
+    },
+    "seo": {
+      "title": "Peacock Rangoli Designs – Fanned Tails and Colourful Patterns",
+      "description": "Peacock Rangoli designs: a fanned tail, a dancing peacock, a mirrored pair and a peacock in a lotus circle, in greens and blues. Free to download."
     }
   },
   {

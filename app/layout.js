@@ -29,10 +29,16 @@ export const metadata = {
   metadataBase: new URL(SITE.url),
   title: {
     default: SITE_TITLE,
-    template: `%s · ${SITE.name}`,
+    template: `%s | ${SITE.name}`,
   },
   description: SITE.description,
   applicationName: SITE.name,
+  ...((SITE.verification.google || SITE.verification.bing) && {
+    verification: {
+      ...(SITE.verification.google && { google: SITE.verification.google }),
+      ...(SITE.verification.bing && { other: { "msvalidate.01": SITE.verification.bing } }),
+    },
+  }),
   appleWebApp: {
     capable: true,
     title: SITE.shortName,
@@ -56,7 +62,7 @@ export const viewport = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`${display.variable} ${body.variable} antialiased`}>
+    <html lang={SITE.language} className={`${display.variable} ${body.variable} antialiased`}>
       <body className="flex min-h-dvh flex-col">
         <a
           href="#main"

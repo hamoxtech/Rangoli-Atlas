@@ -7,7 +7,8 @@ import Breadcrumbs from "@/components/ui/Breadcrumbs";
 import ButtonLink from "@/components/ui/ButtonLink";
 import Container from "@/components/ui/Container";
 import LinkList from "@/components/ui/LinkList";
-import { formatSeriesDay, getSeriesChapters, otherListings, toDesignSummary } from "@/lib/data";
+import ProseSections from "@/components/ui/ProseSections";
+import { formatSeriesDay, getSeriesChapters, linksWithin, otherListings, toDesignSummary } from "@/lib/data";
 import { designPath } from "@/lib/routes";
 
 /**
@@ -121,6 +122,12 @@ export default function SeriesLanding({ collection, crumbs }) {
           ))}
         </div>
 
+        {collection.about?.length > 0 && (
+          <div className="mt-16 border-t border-rule pt-12">
+            <ProseSections sections={collection.about} />
+          </div>
+        )}
+
         <div className="mt-16 grid gap-10 border-t border-rule pt-12 lg:grid-cols-12 lg:gap-14">
           {collection.tips?.length > 0 && (
             <section aria-labelledby="tips-heading" className="lg:col-span-5">
@@ -134,7 +141,8 @@ export default function SeriesLanding({ collection, crumbs }) {
               </ul>
             </section>
           )}
-          <div className="lg:col-span-7">
+          <div className="space-y-10 lg:col-span-7">
+            <LinkList id="style-links" title="Styles in this collection" links={linksWithin(collection.designs).styles} />
             <LinkList id="collection-links" title="Other collections" links={otherListings("collections", collection.slug)} />
           </div>
         </div>

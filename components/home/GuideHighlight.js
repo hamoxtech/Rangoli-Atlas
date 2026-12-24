@@ -39,7 +39,9 @@ export default function GuideHighlight({ design, guide, allGuidesHref }) {
             {allGuidesHref && <TextLink href={allGuidesHref}>All step-by-step guides</TextLink>}
           </div>
         </div>
-        <Link href={href} className="group grid grid-cols-2 gap-3 sm:grid-cols-4 sm:gap-4 lg:col-span-7" aria-label={`Open the guide for ${design.title}`}>
+        <Link href={href} className="group grid grid-cols-2 gap-3 sm:grid-cols-4 sm:gap-4 lg:col-span-7">
+          {/* Starts the link's name; the captions below complete it. */}
+          <span className="sr-only">Open the guide for {design.title}:</span>
           <figure>
             <ArtworkImage image={guide.dotGrid} sizes="(min-width: 1024px) 14vw, (min-width: 640px) 24vw, 50vw" />
             <figcaption className="mt-2 text-sm text-ink-muted">Dot grid</figcaption>

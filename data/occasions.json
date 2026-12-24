@@ -4,14 +4,21 @@
     "name": "Daily entrance kolams",
     "summary": "Quick, simple designs for the threshold, drawn each morning.",
     "order": 1,
-    "kind": "daily"
+    "kind": "daily",
+    "seo": {
+      "title": "Daily Kolam Designs for the Entrance"
+    }
   },
   {
     "slug": "pongal",
     "name": "Pongal",
     "summary": "The Tamil harvest festival in mid-January, when kolams grow larger and more elaborate.",
     "order": 2,
-    "kind": "festival"
+    "kind": "festival",
+    "seo": {
+      "title": "Pongal Rangoli Designs – Traditional & Colourful Ideas",
+      "description": "Explore Pongal Rangoli designs featuring traditional pots, sugarcane, cows and harvest themes. Find simple and colourful festive inspiration."
+    }
   },
   {
     "slug": "tamil-new-year",
@@ -25,14 +32,20 @@
     "name": "Diwali",
     "summary": "The festival of lights, when designs welcome guests and frame the lamps.",
     "order": 4,
-    "kind": "festival"
+    "kind": "festival",
+    "seo": {
+      "title": "Diwali Rangoli and Deepavali Kolam Designs with Lamps"
+    }
   },
   {
     "slug": "margazhi",
     "name": "Margazhi",
     "summary": "The Tamil month from mid-December to mid-January, known for large morning kolams.",
     "order": 5,
-    "kind": "season"
+    "kind": "season",
+    "landing": {
+      "collection": "30-days-of-margazhi-kolam"
+    }
   },
   {
     "slug": "karthigai-deepam",
@@ -53,21 +66,30 @@
     "name": "Weddings & ceremonies",
     "summary": "Larger designs for weddings, housewarmings and other family occasions.",
     "order": 8,
-    "kind": "ceremony"
+    "kind": "ceremony",
+    "seo": {
+      "title": "Wedding Rangoli and Marriage Kolam Designs"
+    }
   },
   {
     "slug": "mattu-pongal",
     "name": "Mattu Pongal",
     "summary": "The day after Pongal, when cattle are bathed, their horns painted and garlanded.",
     "order": 9,
-    "kind": "festival"
+    "kind": "festival",
+    "seo": {
+      "title": "Mattu Pongal Rangoli – Cow and Calf Designs"
+    }
   },
   {
     "slug": "onam",
     "name": "Onam",
     "summary": "The harvest festival of Kerala, when homes lay a pookalam of flower petals.",
     "order": 10,
-    "kind": "festival"
+    "kind": "festival",
+    "seo": {
+      "title": "Onam Pookalam and Flower Rangoli Designs"
+    }
   },
   {
     "slug": "ganesh-chaturthi",

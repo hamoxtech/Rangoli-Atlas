@@ -149,10 +149,10 @@ await check("designs outside the series have no series panel", async () => {
 await check("tracker: mark, count, persist after reload, unmark from the design page, reset", async () => {
   await send("Storage.clearDataForOrigin", { origin: BASE, storageTypes: "local_storage" });
   await open(URL_);
-  await waitFor(`!document.querySelector('#days article button[aria-pressed]').disabled`, "ready");
+  await waitFor(`!document.querySelector('#days article button[data-track$="complete_day"]').disabled`, "ready");
   eq(await progressText(), "0 / 30 designs completed", "starts at 0");
   for (const n of [1, 2, 3]) {
-    await click(`#days li:nth-child(${n}) article button[aria-label*="mark as completed"]`);
+    await click(`#days li:nth-child(${n}) article button[data-track$="complete_day"]`);
   }
   eq(await progressText(), "3 / 30 designs completed", "3 marked");
   eq(await path(), `/collections/${SERIES.slug}`, "toggles did not navigate");
@@ -175,7 +175,7 @@ await check("visiting a design never marks it completed", async () => {
   await send("Storage.clearDataForOrigin", { origin: BASE, storageTypes: "local_storage" });
   for (const slug of DAYS.slice(0, 3)) await open(`${BASE}/kolam/${slug}`);
   await open(URL_);
-  await waitFor(`!document.querySelector('#days article button[aria-pressed]').disabled`, "ready");
+  await waitFor(`!document.querySelector('#days article button[data-track$="complete_day"]').disabled`, "ready");
   eq(await progressText(), "0 / 30 designs completed", "still 0");
 });
 

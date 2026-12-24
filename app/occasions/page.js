@@ -1,9 +1,10 @@
 import Container from "@/components/ui/Container";
 import PageHeader from "@/components/ui/PageHeader";
 import TaxonomyCard from "@/components/ui/TaxonomyCard";
-import { getDesignsByOccasion, getPublishedOccasions } from "@/lib/data";
+import { getLinkedOccasions } from "@/lib/data";
 import { formatDesignCount } from "@/lib/format";
-import { pageMetadata } from "@/lib/metadata";
+import JsonLd from "@/components/ui/JsonLd";
+import { collectionPageJsonLd, pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata({
   title: "Kolam and Rangoli designs by occasion",
@@ -12,10 +13,12 @@ export const metadata = pageMetadata({
 });
 
 export default function OccasionsPage() {
-  const occasions = getPublishedOccasions();
+  // Includes occasions served by a collection (Margazhi → 30 Days of Margazhi).
+  const occasions = getLinkedOccasions();
 
   return (
     <>
+      <JsonLd data={collectionPageJsonLd({ path: "/occasions", name: metadata.title, description: metadata.description, crumbs: [{ label: "Home", href: "/" }, { label: "Occasions", href: "/occasions" }] })} />
       <PageHeader
         eyebrow="Occasions"
         title="A design for every day"
@@ -27,10 +30,10 @@ export default function OccasionsPage() {
             <li key={occasion.slug}>
               <TaxonomyCard
                 headingLevel={2}
-                href={`/occasions/${occasion.slug}`}
+                href={occasion.href}
                 title={occasion.name}
                 summary={occasion.summary}
-                meta={formatDesignCount(getDesignsByOccasion(occasion.slug).length)}
+                meta={formatDesignCount(occasion.count)}
               />
             </li>
           ))}

@@ -25,6 +25,7 @@ import { DIFFICULTY_LEVELS } from "../constants/designs.js";
 import { buildPulli, describeRows, idukkuPulli, listJoin, nerPulli, renderPulli, renderPulliGuide } from "./kolam/pulli.mjs";
 import { diyaShape, paisleyShape, peacockShape, pongalPotShape, sugarcaneShape, sunShape, wreathShape } from "./rangoli/motifs.mjs";
 import { LAYERS, OUTLINE, POWDERS, recolour, renderRadial, say } from "./rangoli/radial.mjs";
+import { mergeRepeats } from "./rangoli/phrases.mjs";
 
 const ROOT = fileURLToPath(new URL("../", import.meta.url));
 const SOURCES = `${ROOT}assets/source-images/`;
@@ -311,7 +312,7 @@ function radialRecord([slug, title, spec, options]) {
   const draft = renderRadial(spec);
   const n = Math.max(...spec.layers.map(([, params]) => params.n ?? 0));
   const groundWords = spec.ground === GROUND.riceWash ? "a pale floor" : "a dark floor";
-  const phrases = draft.phrases;
+  const phrases = mergeRepeats(draft.phrases);
   const alt = `A circular colour rangoli on ${groundWords}, from the outside in: ${listJoin(phrases)}, each shape outlined in ${spec.outline ? "a dark line" : "white"}`;
   const layerCount = spec.layers.length;
   const record = {

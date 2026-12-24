@@ -13,6 +13,8 @@ const BASE = process.env.APP_URL ?? "http://localhost:3000";
 const load = (name) => JSON.parse(readFileSync(new URL(`../../data/${name}.json`, import.meta.url), "utf8"));
 const designs = load("designs");
 const guides = load("guides");
+const collections = load("collections");
+const occasionsData = load("occasions");
 const { planPages } = await import(new URL("../../lib/catalogue.js", import.meta.url));
 const plan = planPages({ designs, categories: load("categories"), occasions: load("occasions"), collections: load("collections"), guides: load("guides") });
 const internalLinks = new Map(); // href -> first page linking to it
@@ -57,9 +59,22 @@ for (const path of urls) {
   check(at("200"), page.status === 200, String(page.status));
   const html = page.body;
   const title = attr(html, /<title>([^<]*)<\/title>/);
+  const entities = [];
+  const walk = (node) => {
+    if (Array.isArray(node)) return node.forEach(walk);
+    if (!node || typeof node !== "object") return;
+    if (node["@type"]) entities.push(node);
+    Object.values(node).forEach(walk);
+  };
+  for (const m of html.matchAll(/<script type="application\/ld\+json">([^<]*)<\/script>/g)) {
+    try { walk(JSON.parse(m[1])); } catch { /* reported below */ }
+  }
+  const ofType = (type) => entities.filter((n) => n["@type"] === type);
+  check(at("no ratings, reviews or prices in structured data"), !entities.some((n) => ["aggregateRating", "review", "offers", "price"].some((key) => key in n)));
   const description = meta(html, "description");
   const canonical = attr(html, /<link rel="canonical" href="([^"]+)"/);
   check(at("title"), Boolean(title));
+  check(at("title names the site once"), path === "/" ? title.startsWith("Rangoli Atlas – ") : title.endsWith(" | Rangoli Atlas") && title.indexOf("Rangoli Atlas") === title.length - 13, title);
   check(at("description length"), description && description.length >= 50 && description.length <= 160, `${description?.length}`);
   check(at("canonical is itself"), pathOf(canonical) === path, canonical);
   check(at("og:url = canonical"), pathOf(meta(html, "og:url")) === path);
@@ -122,10 +137,27 @@ for (const path of urls) {
     check(at("related design links"), (html.match(/href="\/kolam\/[^"]+"/g) ?? []).filter((h) => !h.includes(`/${slug}"`)).length >= 4);
     if (guides[slug]) check(at("guide steps in HTML"), guides[slug].steps.every((s) => html.includes(s.image.src)));
   }
+  // Home: the site and its publisher, linked by id.
+  if (path === "/") {
+    const [site] = ofType("WebSite");
+    const [org] = ofType("Organization");
+    check(at("WebSite + Organization"), Boolean(site && org && site.publisher?.["@id"] === org["@id"] && org.logo?.url));
+  }
+  // Hubs and listings: a CollectionPage for this URL with its breadcrumb trail.
+  if (/^\/(categories|occasions|collections)(\/|$)/.test(path)) {
+    const [collectionPage] = ofType("CollectionPage");
+    check(at("CollectionPage for this URL"), collectionPage && pathOf(collectionPage.url) === path && collectionPage.description === description && collectionPage.breadcrumb?.["@type"] === "BreadcrumbList");
+  }
+  // Margazhi and other series: each day's page says which day it is and links back.
+  const series = slug && collections.find((c) => c.series && c.designs.includes(slug));
+  if (series) {
+    const day = series.designs.indexOf(slug) + 1;
+    check(at("series day in description"), description.startsWith(`${series.series.unit} ${day} of ${series.name}.`), description);
+    check(at("links back to its series"), html.includes(`href="/collections/${series.slug}"`));
+  }
   // Listing pages: ItemList matches the designs linked on the page.
   if (/^\/(categories|occasions|collections)\/[^/]+$/.test(path)) {
-    const graph = [...html.matchAll(/<script type="application\/ld\+json">([^<]*)<\/script>/g)].flatMap((m) => JSON.parse(m[1])["@graph"] ?? []);
-    const list = graph.find((n) => n["@type"] === "ItemList");
+    const list = ofType("ItemList")[0];
     const linked = new Set([...html.matchAll(/href="\/kolam\/([^"]+)"/g)].map((m) => m[1]));
     check(at("ItemList lists the designs on the page"), list && list.itemListElement.length > 0 && list.itemListElement.every((item) => linked.has(pathOf(item.url).split("/")[2])));
     check(at("intro text"), (html.match(/<header[\s\S]*?<\/header>/g) ?? []).some((h) => /<p[^>]*>[^<]{40,}/.test(h)));
@@ -147,13 +179,23 @@ check(`all ${internalLinks.size} internal links resolve`, dead.length === 0, dea
 // Unpublished listing pages (no designs, or duplicates) are real 404s and never linked or listed.
 const unpublished = [
   ...plan.categories.filter((p) => !p.published).map((p) => `/categories/${p.slug}`),
-  ...plan.occasions.filter((p) => !p.published).map((p) => `/occasions/${p.slug}`),
+  ...plan.occasions.filter((p) => !p.published && !p.landing).map((p) => `/occasions/${p.slug}`),
   ...plan.collections.filter((p) => !p.published).map((p) => `/collections/${p.slug}`),
 ];
 for (const path of unpublished) {
   check(`${path} is a real 404`, (await get(path)).status === 404);
   check(`${path} not linked`, !internalLinks.has(path), internalLinks.get(path));
   check(`${path} not in sitemap`, !urls.includes(path));
+}
+// Occasions served by a collection (Margazhi → 30 Days of Margazhi): one page, not two.
+for (const page of plan.occasions.filter((p) => p.landing)) {
+  const path = `/occasions/${page.slug}`;
+  const response = await fetch(new URL(path, BASE), { redirect: "manual" });
+  const target = `/collections/${page.landing.collection}`;
+  check(`${path} redirects permanently to ${target}`, response.status === 308 && pathOf(response.headers.get("location")) === target, `${response.status} ${response.headers.get("location")}`);
+  check(`${path} not linked`, !internalLinks.has(path), internalLinks.get(path));
+  check(`${path} not in sitemap`, !urls.includes(path));
+  check(`${target} is in the sitemap`, urls.includes(target));
 }
 for (const path of ["/favourites", "/offline"]) {
   const page = await get(path);

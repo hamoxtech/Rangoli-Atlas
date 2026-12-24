@@ -17,7 +17,7 @@ import {
   linksWithin,
   toDesignSummary,
 } from "@/lib/data";
-import { breadcrumbJsonLd, designShareImage, itemListJsonLd, pageMetadata, withCount } from "@/lib/metadata";
+import { collectionPageJsonLd, designShareImage, pageMetadata, withCount } from "@/lib/metadata";
 import { designPath } from "@/lib/routes";
 
 /**
@@ -45,8 +45,8 @@ export async function generateMetadata({ params }) {
   const { pages } = paginate(designs, page);
   const cover = category.image?.design ? getDesign(category.image.design) : designs[0];
   return pageMetadata({
-    title: `${category.name} designs${pageSuffix(page, pages)}`,
-    description: withCount(category.summary, designs.length, `${category.name} designs`, page > 1 ? 145 : 160) + (page > 1 ? ` Page ${page} of ${pages}.` : ""),
+    title: `${category.seo?.title ?? `${category.name} designs`}${pageSuffix(page, pages)}`,
+    description: page === 1 && category.seo?.description ? category.seo.description : withCount(category.summary, designs.length, `${category.name} designs`, page > 1 ? 145 : 160) + (page > 1 ? ` Page ${page} of ${pages}.` : ""),
     path: pagePath(basePath, page),
     ...(cover && { image: designShareImage(cover) }),
   });
@@ -74,10 +74,14 @@ export default async function CategoryPage({ params }) {
   return (
     <>
       <JsonLd
-        data={{
-          "@context": "https://schema.org",
-          "@graph": [breadcrumbJsonLd(crumbs), itemListJsonLd(`${category.name} designs`, current.items, designPath, current.start)],
-        }}
+        data={collectionPageJsonLd({
+          path: pagePath(basePath, page),
+          name: `${category.name} designs`,
+          description: (await generateMetadata({ params })).description,
+          crumbs,
+          items: current.items,
+          start: current.start,
+        })}
       />
       <PageHeader breadcrumbs={crumbs} eyebrow={family.name} title={category.name} description={category.description}>
         {category.aliases?.length > 0 && (

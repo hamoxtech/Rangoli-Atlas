@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import SubgroupLinks from "@/components/ui/SubgroupLinks";
 import SeriesLanding from "@/components/series/SeriesLanding";
+import ProseSections from "@/components/ui/ProseSections";
 import DesignGrid from "@/components/designs/DesignGrid";
 import Container from "@/components/ui/Container";
 import JsonLd from "@/components/ui/JsonLd";
@@ -16,7 +17,7 @@ import {
   otherListings,
   toDesignSummary,
 } from "@/lib/data";
-import { breadcrumbJsonLd, designShareImage, itemListJsonLd, pageMetadata, withCount } from "@/lib/metadata";
+import { collectionPageJsonLd, designShareImage, pageMetadata, withCount } from "@/lib/metadata";
 import { designPath } from "@/lib/routes";
 
 /** Only collections that pass the publishing rules in lib/catalogue.js, split into /page/N when large. */
@@ -39,8 +40,8 @@ export async function generateMetadata({ params }) {
   const { collection, page, basePath } = await load(params);
   const { pages } = paginate(collection.designs, page);
   return pageMetadata({
-    title: `${collection.title}${pageSuffix(page, pages)}`,
-    description: withCount(collection.description, collection.count, "designs", page > 1 ? 145 : 160) + (page > 1 ? ` Page ${page} of ${pages}.` : ""),
+    title: `${collection.seo?.title ?? collection.title}${pageSuffix(page, pages)}`,
+    description: page === 1 && collection.seo?.description ? collection.seo.description : withCount(collection.description, collection.count, "designs", page > 1 ? 145 : 160) + (page > 1 ? ` Page ${page} of ${pages}.` : ""),
     path: pagePath(basePath, page),
     image: designShareImage(collection.designs[0]),
   });
@@ -58,10 +59,14 @@ export default async function CollectionPage({ params }) {
   const [lead, ...more] = collection.intro;
   const jsonLd = (
     <JsonLd
-      data={{
-        "@context": "https://schema.org",
-        "@graph": [breadcrumbJsonLd(crumbs), itemListJsonLd(collection.title, current.items, designPath, current.start)],
-      }}
+      data={collectionPageJsonLd({
+        path: pagePath(path, page),
+        name: collection.title,
+        description: (await generateMetadata({ params })).description,
+        crumbs,
+        items: current.items,
+        start: current.start,
+      })}
     />
   );
 
@@ -91,6 +96,11 @@ export default async function CollectionPage({ params }) {
           </h2>
           <DesignGrid designs={current.items.map(toDesignSummary)} columns={3} eagerCount={2} />
           <Pagination basePath={path} page={page} pages={current.pages} label={`${collection.name} pages`} />
+          {page === 1 && collection.about?.length > 0 && (
+            <div className="mt-16 border-t border-rule pt-12">
+              <ProseSections sections={collection.about} />
+            </div>
+          )}
         </section>
         <aside className="space-y-10 lg:col-span-4">
           <SubgroupLinks id="part-links" title="Inside this collection" groups={getCollectionSubgroups(collection)} />

@@ -32,7 +32,7 @@ export default function CompletedToggle({ series, slug, title, dayLabel, variant
         onClick={handleClick}
         disabled={!isReady}
         aria-pressed={done}
-        aria-label={variant === "card" ? `${dayLabel}: ${title}, mark as completed` : undefined}
+        aria-label={variant === "card" ? `${done ? "Completed" : "Mark done"}: ${dayLabel}, ${title}` : undefined}
         data-track={done ? "uncomplete_day" : "complete_day"}
         data-track-design={slug}
         className={`relative z-10 inline-flex items-center transition-colors disabled:opacity-50 ${base} ${

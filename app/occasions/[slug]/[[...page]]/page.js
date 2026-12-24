@@ -18,7 +18,7 @@ import {
   toDesignSummary,
 } from "@/lib/data";
 import { formatDesignCount } from "@/lib/format";
-import { breadcrumbJsonLd, designShareImage, itemListJsonLd, pageMetadata, firstThatFits } from "@/lib/metadata";
+import { collectionPageJsonLd, designShareImage, pageMetadata, firstThatFits } from "@/lib/metadata";
 import { designPath } from "@/lib/routes";
 
 /** Only occasions with designs get pages (lib/catalogue.js), split into /page/N when large. */
@@ -52,9 +52,9 @@ export async function generateMetadata({ params }) {
   return pageMetadata({
     // Named after what is actually here: "Pongal Kolam designs" while only
     // kolams exist, "Pongal Rangoli and Kolam designs" once both do.
-    title: `${occasion.name} ${familyWording(designs)} designs${pageSuffix(page, pages)}`,
+    title: `${occasion.seo?.title ?? `${occasion.name} ${familyWording(designs)} designs`}${pageSuffix(page, pages)}`,
     description:
-      firstThatFits([
+      page === 1 && occasion.seo?.description ? occasion.seo.description : firstThatFits([
         `${occasion.summary} ${formatDesignCount(designs.length)} in ${styleNames(designs)}, free to download and draw.`,
         `${occasion.summary} ${formatDesignCount(designs.length)} in ${familyWording(designs)}, free to download and draw.`,
         `${occasion.summary} ${formatDesignCount(designs.length)}, free to download and draw.`,
@@ -78,10 +78,14 @@ export default async function OccasionPage({ params }) {
   return (
     <>
       <JsonLd
-        data={{
-          "@context": "https://schema.org",
-          "@graph": [breadcrumbJsonLd(crumbs), itemListJsonLd(`${occasion.name} designs`, current.items, designPath, current.start)],
-        }}
+        data={collectionPageJsonLd({
+          path: pagePath(basePath, page),
+          name: `${occasion.name} ${familyWording(occasionDesigns)} designs`,
+          description: (await generateMetadata({ params })).description,
+          crumbs,
+          items: current.items,
+          start: current.start,
+        })}
       />
       <PageHeader
         breadcrumbs={crumbs}

@@ -126,14 +126,24 @@ The site is built to grow to thousands of designs without code changes
 
 ## SEO
 
+Strategy, landing pages per search topic, writing rules, the seasonal
+calendar and the manual Search Console steps are in **[SEO.md](SEO.md)**.
+
 - Every page builds its metadata with `pageMetadata()` in `lib/metadata.js`:
   its own title, description, canonical URL, Open Graph and Twitter/X tags
   and a 1200×630 PNG preview (`npm run images`).
-- Structured data: `WebSite` on the home page; `BreadcrumbList` on every
-  page below it; `ImageObject` (name, caption, creator, credit, licence) on
-  design pages; `ItemList` of the designs shown on style, occasion and
-  collection pages. Only facts from the data: no ratings, reviews or
+- Titles: `<page> | Rangoli Atlas`; listing pages can override their title
+  and description with an `seo` block in the data (validated: no site name,
+  70/160 characters). Designs in a series lead with their day.
+- Structured data: `WebSite` + `Organization` on the home page;
+  `CollectionPage` (with `BreadcrumbList` and an `ItemList` of the designs
+  shown) on style, occasion and collection pages and their hubs;
+  `BreadcrumbList` + `ImageObject` (name, caption, creator, credit,
+  licence) on design pages. Only facts from the data: no ratings, reviews or
   invented authorship.
+- An occasion can name a collection as its `landing` page (Margazhi → 30
+  Days of Margazhi): it gets no page of its own, links go to the collection
+  and the old URL redirects there (308).
 - **Which listing pages exist** is decided in one place, `lib/catalogue.js`:
   styles and occasions need at least one design; collections need three, and
   must not repeat another page's designs. Pages that don't qualify are not
@@ -142,14 +152,12 @@ The site is built to grow to thousands of designs without code changes
 - `/sitemap.xml` (with each design's artwork for Google Images) and
   `/robots.txt` are generated from the data. Saved designs and the offline
   page are `noindex`.
-- **Images:** artwork is SVG: vector, 2–10 KB, sharp at any size, with a
-  descriptive slug filename and a `<title>`/`<desc>` taken from the design's
-  data. Converting it to WebP/AVIF would make it 4–7× larger (measured), so
-  SVG is served as-is with fixed dimensions (no layout shift) and lazy
-  loading below the first row. Raster artwork, if added, goes through the
-  Next.js image optimiser as AVIF/WebP at responsive sizes. Link previews are
-  palette-compressed 1200×630 PNGs (10–20 KB), since social sites don't show
-  SVG.
+- **Images:** published artwork is watermarked WebP made from the originals
+  in `assets/` (see ARTWORK.md), named after the design's slug, with its
+  alt text, title and credit embedded as image metadata. Cards use 600 px
+  thumbnails through the Next.js image optimiser (AVIF/WebP at responsive
+  sizes), with fixed dimensions (no layout shift) and lazy loading below the
+  first row. Link previews are 1200×630 PNGs.
 - All content is server-rendered: design pages, guides and related links are
   in the static HTML. `npm run test:seo` checks every sitemap page (metadata,
   one h1, heading order, alt text, structured data), follows every internal
@@ -189,6 +197,8 @@ is wrong. See [`data/README.md`](data/README.md).
 | `NEXT_PUBLIC_ANALYTICS_PROVIDER` | `plausible` or `ga4`; analytics is off unless set |
 | `NEXT_PUBLIC_ANALYTICS_ID`  | Plausible site domain or GA4 measurement ID     |
 | `NEXT_PUBLIC_ANALYTICS_SRC` | Optional script URL (e.g. self-hosted Plausible) |
+| `NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION` | Search Console HTML-tag code (see SEO.md) |
+| `NEXT_PUBLIC_BING_SITE_VERIFICATION` | Bing Webmaster Tools meta-tag code |
 
 ### Analytics (off by default)
 

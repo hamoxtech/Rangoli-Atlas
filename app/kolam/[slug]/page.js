@@ -23,11 +23,12 @@ import {
   getDesigns,
   getExploreLinks,
   getOccasion,
+  occasionHref,
   getRelatedDesigns,
   toDesignSummary,
 } from "@/lib/data";
 import { formatDifficulty } from "@/lib/format";
-import { absoluteUrl, breadcrumbJsonLd, designShareImage, pageMetadata } from "@/lib/metadata";
+import { absoluteUrl, breadcrumbJsonLd, creatorJsonLd, designShareImage, pageMetadata } from "@/lib/metadata";
 import { designPath } from "@/lib/routes";
 import { SITE } from "@/constants/site";
 import { downloadFor, imageFormat, watermarkPolicy } from "@/lib/artwork";
@@ -41,14 +42,20 @@ export function generateStaticParams() {
 async function loadDesign(params) {
   const design = getDesign((await params).slug);
   if (!design) notFound();
-  return { design, category: getCategory(design.category) };
+  const category = getCategory(design.category);
+  const seriesPlaces = getSeriesForDesign(design.slug).map(({ collection, day }) => ({ unit: collection.series.unit, day, name: collection.name }));
+  return {
+    design,
+    category,
+    description: designDescription(design, category.name, formatDifficulty(design.difficulty), seriesPlaces),
+  };
 }
 
 export async function generateMetadata({ params }) {
-  const { design, category } = await loadDesign(params);
+  const { design, category, description } = await loadDesign(params);
   return pageMetadata({
     title: designTitle(design, category.name),
-    description: designDescription(design, category.name, formatDifficulty(design.difficulty)),
+    description,
     path: designPath(design.slug),
     image: designShareImage(design),
     type: "article",
@@ -77,7 +84,7 @@ function structuredData({ design, category, crumbs, description }) {
         height: design.artwork.height,
         genre: category.name,
         keywords: [category.name, ...(category.aliases ?? []), ...(design.tags ?? [])].join(", "),
-        creator: { "@type": "Organization", name: design.credit.author },
+        creator: creatorJsonLd(design.credit.author),
         creditText: design.credit.author,
         datePublished: design.addedOn,
         ...(license?.url && { license: license.url, acquireLicensePage: absolute("/about") }),
@@ -87,8 +94,8 @@ function structuredData({ design, category, crumbs, description }) {
 }
 
 export default async function DesignPage({ params }) {
-  const { design, category } = await loadDesign(params);
-  const occasions = design.occasions.map(getOccasion);
+  const { design, category, description } = await loadDesign(params);
+  const occasions = design.occasions.map((slug) => ({ ...getOccasion(slug), href: occasionHref(slug) }));
   const guide = getDesignGuide(design.slug);
   const related = getRelatedDesigns(design, 4).map(toDesignSummary);
   const series = getSeriesForDesign(design.slug).map((membership) => ({ ...membership, slug: design.slug, title: design.title }));
@@ -109,7 +116,7 @@ export default async function DesignPage({ params }) {
           design,
           category,
           crumbs,
-          description: designDescription(design, category.name, formatDifficulty(design.difficulty)),
+          description,
         })}
       />
 

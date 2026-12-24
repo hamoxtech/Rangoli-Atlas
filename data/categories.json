@@ -18,7 +18,10 @@
       "Draw the lines that join or circle the dots, working outwards from the centre.",
       "Check that the pattern is balanced before closing the last lines."
     ],
-    "order": 1
+    "order": 1,
+    "seo": {
+      "title": "Pulli Kolam Designs – Dot Kolam from 3 to 11 Dots"
+    }
   },
   {
     "slug": "sikku-kolam",
@@ -39,7 +42,10 @@
       "Curve around the outer dots and cross straight over at every meeting point.",
       "Keep going until the line returns to where it started."
     ],
-    "order": 2
+    "order": 2,
+    "seo": {
+      "title": "Sikku Kolam Designs – Knotted Line Kolam Patterns"
+    }
   },
   {
     "slug": "freehand-kolam",
@@ -117,6 +123,9 @@
       "Cut flower heads short; float the largest first and space the rest around them.",
       "For a toran, tie leaves and flowers to the cord in a repeating order before hanging it."
     ],
-    "order": 7
+    "order": 7,
+    "seo": {
+      "title": "Flower Decoration Designs – Urli, Toran and Kalash"
+    }
   }
 ]

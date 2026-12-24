@@ -4,7 +4,7 @@ import PageHeader from "@/components/ui/PageHeader";
 import TaxonomyCard from "@/components/ui/TaxonomyCard";
 import { getCollections } from "@/lib/data";
 import { formatDesignCount } from "@/lib/format";
-import { breadcrumbJsonLd, pageMetadata } from "@/lib/metadata";
+import { collectionPageJsonLd, pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata({
   title: "Rangoli and Kolam collections",
@@ -21,7 +21,7 @@ export default function CollectionsPage() {
   const collections = getCollections();
   return (
     <>
-      <JsonLd data={{ "@context": "https://schema.org", ...breadcrumbJsonLd(CRUMBS) }} />
+      <JsonLd data={collectionPageJsonLd({ path: "/collections", name: metadata.title, description: metadata.description, crumbs: CRUMBS })} />
       <PageHeader
         breadcrumbs={CRUMBS}
         eyebrow="Collections"
