@@ -95,6 +95,18 @@ html:has(dialog[open]) {
   color: var(--ink-muted);
 }
 
+/* Install card (components/pwa/InstallPrompt.js): a short rise into place.
+   Switched off by the reduced-motion rule below. */
+@keyframes install-card-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.75rem);
+  }
+}
+.install-card {
+  animation: install-card-in 220ms ease-out;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

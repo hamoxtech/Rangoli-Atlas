@@ -42,6 +42,7 @@ export function loadContent(root = ROOT) {
     home: read("home"),
     explore: read("explore"),
     guides: read("guides"),
+    about: read("about"),
   };
 }
 

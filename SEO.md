@@ -109,8 +109,8 @@ Rules for writing them:
 Collection pages can carry an `about` list of headed sections
 (`[{ "heading": "…", "body": ["paragraph", …] }]`), shown under the designs.
 The Margazhi collection uses it to explain the month, the kolam custom,
-what the collection holds (including that the designs are original, not
-copies of historical kolams) and how a beginner can use it.
+what the collection holds (including that the designs follow the styles
+rather than reproducing particular historical kolams) and how a beginner can use it.
 
 Before adding cultural or historical statements:
 

@@ -28,6 +28,7 @@ npm test        # unit tests: Explore logic (every filter combination), content 
                 #   publishing rules, pagination, schema
 npm run test:ui # Explore and design pages in a real browser (see tests/browser/explore.ui.mjs)
 npm run test:seo # metadata, sitemap, structured data in the served HTML (needs npm start)
+npm run test:install # install card: timing, Maybe Later, installed, iOS steps
 npm run test:pwa # manifest, install, service worker, real offline (starts its own server)
 npm run test:a11y     # 360–1440 px: overflow, tap targets, contrast, alt, keyboard, reduced motion
 npm run test:journeys # navigation, share, download, Saved designs, listings (SCALE_URL: pagination)
@@ -179,6 +180,12 @@ dependencies, as in the Next.js PWA guide:
 - Caches are capped (60 pages, 300 files) and offline copies older than 30
   days are dropped. Change `VERSION` in `sw.js` to clear them after a
   breaking change.
+- **Install card** (`components/pwa/InstallPrompt.js`, rules in
+  `lib/install-prompt.js`): "Keep Rangoli Atlas close!" appears only after
+  3 pages (or 2 designs) and 30 seconds in one visit, and only where the
+  browser offers installing, or as Share → Add to Home Screen steps in iPhone
+  and iPad Safari. "Maybe Later" hides it for 30 days; it never shows once
+  installed or when running as the app. `npm run test:install` covers it.
 - The worker registers only in production builds. `npm run test:pwa` checks
   installability and real offline behaviour with the server stopped.
 

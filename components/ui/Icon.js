@@ -13,6 +13,12 @@ const PATHS = {
   share: "M12 15V4m-4 4 4-4 4 4M6 12v7h12v-7",
   check: "M5 12.5l4.5 4.5L19 7.5",
   expand: "M14 4h6v6M10 20H4v-6M20 4l-6.5 6.5M4 20l6.5-6.5",
+  grid: "M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z",
+  levels: "M5 20v-5M12 20V11M19 20V5",
+  calendar: "M5 6h14v14H5zM5 10.5h14M9 3.5v4M15 3.5v4M9 14.5h.01M12 14.5h.01M15 14.5h.01",
+  message: "M5 5h14v10H10l-5 4.5V5Z",
+  phone: "M8.5 3h7A1.5 1.5 0 0 1 17 4.5v15a1.5 1.5 0 0 1-1.5 1.5h-7A1.5 1.5 0 0 1 7 19.5v-15A1.5 1.5 0 0 1 8.5 3ZM11 18h2",
+  addBox: "M5 5h14v14H5zM12 9v6M9 12h6",
 };
 
 export default function Icon({ name, className = "size-5", filled = false }) {

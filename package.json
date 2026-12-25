@@ -24,7 +24,8 @@
     "test:scale": "node tests/scale/build-at-scale.mjs 30 100 500",
     "test:speed": "node tests/scale/filter-speed.mjs",
     "test:series": "node tests/browser/series.ui.mjs",
-    "test:search": "node tests/browser/search.ui.mjs"
+    "test:search": "node tests/browser/search.ui.mjs",
+    "test:install": "node tests/browser/install.ui.mjs"
   },
   "dependencies": {
     "next": "16.5.3",

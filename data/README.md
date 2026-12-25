@@ -319,6 +319,16 @@ or a file under `/artwork/`, with `"placeholder": true` for temporary art
 ## Homepage (`home.json`)
 
 - `hero.design` — the design shown in the hero.
+- `hero.description` — hero text. `hero.descriptionWithoutSeries` is used
+  instead when the seasonal series (`seasonal.collection`) isn't complete, so
+  the page never promises 30 days that don't exist.
+- `intro` — "A collection for everyone": `title` and `items`, each with
+  `icon` (grid, levels, calendar, message, check, heart, search, download,
+  share, phone), `title`, `text` and at most one target: `href` (a site
+  path), `collection` (linked only if published), `series` (the item is
+  dropped unless every day is published) or `contact: true` (linked to the
+  About contact section only when `NEXT_PUBLIC_CONTACT_EMAIL` is set).
+  `{count}` becomes the published total rounded down ("100+").
 - `browse` — tiles in order. `{ "category": slug }`, `{ "collection": slug }`
   (optional `image`), or a custom tile with `title`, `summary`, `href` and
   `image`. Styles and collections without a page are skipped.
@@ -326,6 +336,12 @@ or a file under `/artwork/`, with `"placeholder": true` for temporary art
 - `occasions` — occasion slugs. Each tile uses its first design's artwork.
 - `beginner` — heading, intro and steps. Designs are every `beginner` design.
 
+
+## About page (`about.json`)
+
+`title`, `tagline`, `intro` (paragraphs), `artwork` (design slugs: the
+first is large), `features` (same item format as the homepage `intro`) and
+`community` (`title`, `body` paragraphs). Validated at build time.
 
 ## Explore (`explore.json`)
 

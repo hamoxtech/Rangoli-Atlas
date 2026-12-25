@@ -2,6 +2,7 @@ import { Cormorant_Garamond, Mukta } from "next/font/google";
 import SiteFooter from "@/components/layout/SiteFooter";
 import SiteHeader from "@/components/layout/SiteHeader";
 import Analytics from "@/components/analytics/Analytics";
+import InstallPrompt from "@/components/pwa/InstallPrompt";
 import ServiceWorkerRegister from "@/components/pwa/ServiceWorkerRegister";
 import { SITE, THEME_COLOR } from "@/constants/site";
 import { DEFAULT_SHARE_IMAGE, SITE_TITLE } from "@/lib/metadata";
@@ -76,6 +77,7 @@ export default function RootLayout({ children }) {
         </main>
         <SiteFooter />
         <ServiceWorkerRegister />
+        <InstallPrompt />
         <Analytics />
       </body>
     </html>

@@ -3,6 +3,14 @@ export const STORAGE_KEYS = {
   favourites: "rangoli-atlas:favourites:v1",
   // Days marked completed, per series: { [collectionSlug]: [designSlug, …] }.
   progress: "rangoli-atlas:progress:v1",
+  // Install card: { dismissedAt?: ms, installed?: true }.
+  installPrompt: "rangoli-atlas:install-prompt:v1",
+};
+
+/** sessionStorage keys (this visit only). */
+export const SESSION_KEYS = {
+  // Pages seen this visit, for the install card: { start: ms, pages: [path…] }.
+  visit: "rangoli-atlas:visit:v1",
 };
 
 /**

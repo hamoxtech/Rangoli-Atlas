@@ -7,7 +7,7 @@ import { formatDots, formatLoops } from "@/lib/format";
 import { SITE } from "@/constants/site";
 import { designPath } from "@/lib/routes";
 
-export default function Hero({ design, categoryName, designCount }) {
+export default function Hero({ design, categoryName, description }) {
   return (
     <section aria-labelledby="hero-heading" className="border-b border-rule">
       <Container className="grid items-center gap-10 py-10 sm:py-16 lg:grid-cols-12 lg:gap-14 lg:py-20">
@@ -17,12 +17,9 @@ export default function Hero({ design, categoryName, designCount }) {
             {SITE.tagline}
           </p>
           <h1 id="hero-heading" className="mt-4 text-[2.9rem] leading-[0.98] sm:text-6xl lg:text-[4.6rem]">
-            A curated <em className="text-terracotta not-italic">atlas</em> of Rangoli and Kolam.
+            Explore. Pick. <em className="text-terracotta not-italic">Create.</em>
           </h1>
-          <p className="mt-6 max-w-lg text-lg leading-relaxed text-ink-muted">
-            Discover traditional and contemporary designs, learn the patterns behind them and
-            download them free for inspiration and practice. No account needed.
-          </p>
+          <p className="mt-6 max-w-lg text-lg leading-relaxed text-ink-muted">{description}</p>
           <HeroSearch />
           <div className="mt-4 flex flex-col gap-3 sm:flex-row">
             <ButtonLink href="/designs">Explore Designs</ButtonLink>
@@ -30,10 +27,6 @@ export default function Hero({ design, categoryName, designCount }) {
               Browse styles
             </ButtonLink>
           </div>
-          <p className="mt-6 text-sm text-ink-muted">
-            {designCount} designs so far, each free to download. The atlas grows as artists share their
-            work.
-          </p>
         </div>
 
         <figure className="lg:col-span-6">

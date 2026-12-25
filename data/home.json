@@ -1,6 +1,8 @@
 {
   "hero": {
-    "design": "forty-one-dot-diamond"
+    "design": "forty-one-dot-diamond",
+    "description": "Discover Kolam and Rangoli designs for every occasion and skill level. From simple everyday patterns to intricate traditional artwork, find inspiration, explore different styles and celebrate Margazhi with 30 days of beautiful patterns.",
+    "descriptionWithoutSeries": "Discover Kolam and Rangoli designs for every occasion and skill level. From simple everyday patterns to intricate traditional artwork, find inspiration and explore different styles."
   },
   "browse": [
     {
@@ -82,5 +84,34 @@
     "title": "Celebrate Margazhi, one Kolam at a time.",
     "description": "Discover 30 days of beautiful Margazhi Kolam designs, from simple traditional patterns to intricate festive artwork.",
     "cta": "Explore 30 Days of Margazhi"
+  },
+  "intro": {
+    "title": "A collection for everyone.",
+    "items": [
+      {
+        "icon": "grid",
+        "title": "{count} Designs",
+        "text": "Browse a growing collection of Kolams, Rangolis and patterns.",
+        "href": "/designs"
+      },
+      {
+        "icon": "levels",
+        "title": "Easy to Advanced",
+        "text": "Find designs that match your experience and creativity.",
+        "collection": "beginner"
+      },
+      {
+        "icon": "calendar",
+        "title": "30 Days of Margazhi",
+        "text": "Discover a special collection of patterns celebrating the Margazhi season.",
+        "series": "30-days-of-margazhi-kolam"
+      },
+      {
+        "icon": "message",
+        "title": "Your Suggestions Matter",
+        "text": "Have an idea or a category you'd like to see? We'd love to hear from you.",
+        "contact": true
+      }
+    ]
   }
 }

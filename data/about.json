@@ -1,0 +1,26 @@
+{
+  "title": "About Rangoli Atlas",
+  "tagline": "Discover. Create. Celebrate.",
+  "intro": [
+    "Rangoli Atlas is a curated collection of Kolam and Rangoli designs, created to make discovering traditional patterns and creative inspirations easier for everyone.",
+    "From simple everyday Kolams to intricate Sikku patterns and colourful Rangolis, explore designs across different styles, occasions and skill levels."
+  ],
+  "artwork": ["forty-one-dot-diamond", "marigold-lotus-mandala", "peacock-with-fanned-tail"],
+  "features": {
+    "title": "What you'll find here",
+    "items": [
+      { "icon": "grid", "title": "A growing collection", "text": "Explore {count} Kolam and Rangoli designs in one place.", "href": "/designs" },
+      { "icon": "levels", "title": "Something for every skill level", "text": "From beginner-friendly patterns to more intricate designs.", "collection": "beginner" },
+      { "icon": "calendar", "title": "Festival inspiration", "text": "Discover designs for Pongal, Diwali, Margazhi and other occasions.", "href": "/occasions" },
+      { "icon": "check", "title": "30 Days of Margazhi", "text": "A special collection featuring 30 patterns to celebrate the Margazhi season.", "series": "30-days-of-margazhi-kolam" }
+    ]
+  },
+  "community": {
+    "title": "Growing with the community",
+    "body": [
+      "Rangoli is more than a design. It's a tradition, a creative expression and a part of everyday celebrations.",
+      "We're building this collection to make discovering and exploring these designs easier. Have a suggestion, a category you'd like us to add or an idea to improve the website? We'd love to hear from you.",
+      "Explore, get inspired and help us make Rangoli Atlas better."
+    ]
+  }
+}
